@@ -192,7 +192,8 @@ const state = {
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
-  reapplying: false, open: {}, promptHash: null   // 지금 prompt.md의 해시
+  reapplying: false, open: {}, promptHash: null,  // 지금 prompt.md의 해시
+  newJudged: 0, reused: 0                          // 진단 줄: 이번에 새로 판단한 글 / 저장된 결과를 그대로 쓴 글
 };
 function persist() {
   const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludes, dismissed } = state;
@@ -262,6 +263,14 @@ function renderLast() {
   const min = Math.floor((Date.now() - t) / 60000);
   el.textContent = '마지막 수집: ' + (min < 60 ? Math.max(min, 0) + '분 전'
     : new Date(t).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }));
+}
+
+/* 진단 줄: ai.js가 적은 '내장 AI 상태' 뒤에 판단 건수를 붙여요 */
+let DIAG_BASE = '';
+function renderDiag() {
+  const el = document.getElementById('diag');
+  const stat = state.promptHash === null ? '' : `새로 판단 ${state.newJudged}건 / 저장된 결과 ${state.reused}건`;
+  el.textContent = [DIAG_BASE, stat].filter(Boolean).join(' · ');
 }
 
 function renderTagBox() {
@@ -404,6 +413,7 @@ function render() {
   }
   updateArrows();
   updateMore();
+  renderDiag();
 }
 
 /* ────────────────────────── LLM (Chrome 내장 AI 판단) ──────────────────────────
@@ -424,6 +434,8 @@ async function runLlm() {
   state.promptHash = promptHash;
   const targets = judgeTargets();
   const pending = targets.filter((d) => !judgedNow(d));
+  state.newJudged = 0;
+  state.reused = targets.length - pending.length;
   if (!pending.length) { ready.catch(() => {}); set({ llm: 'on', llmError: null }); return; }   // 이미 판단한 글은 캐시 사용
 
   set({ llm: 'judging', llmError: null, llmMsg: 'AI 모델을 준비하고 있어요',
@@ -444,6 +456,7 @@ async function runLlm() {
         const answer = await AI.ask(session, en, schema);
         const ko = await KoTranslate.fieldsToKorean(answer, ['reason']);
         state.llmCache[d.id] = { relevant: ko.relevant === true, price: ko.price || '', discount: ko.discount || '', reason: ko.reason || '', promptHash };
+        state.newJudged += 1;
       } catch (err) {
         console.warn('판단하지 못한 글:', d.title, err);   // 이 글은 판단 없이 그대로 보여줘요
       }
@@ -493,7 +506,10 @@ window.addEventListener('resize', () => { updateArrows(); updateMore(); });
 document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore(); });
 
 /* ────────────────────────── 시작 ────────────────────────── */
-if (self.AI) AI.showDiagnosis(document.getElementById('diag'));   // 내장 AI 상태 한 줄 (수업용 진단)
+if (self.AI) {   // 내장 AI 상태 한 줄 (수업용 진단)
+  const diagEl = document.getElementById('diag');
+  AI.showDiagnosis(diagEl).then(() => { DIAG_BASE = diagEl.textContent; renderDiag(); }).catch(() => {});
+}
 
 const getJson = (url) => fetch(url, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
 Promise.all([getJson(CONFIG_URL), getJson(DATA_URL)])
@@ -510,6 +526,11 @@ Promise.all([getJson(CONFIG_URL), getJson(DATA_URL)])
     LOAD_ERROR = location.protocol === 'file:'
       ? '파일을 직접 열면 데이터를 읽을 수 없어요. 터미널에서 python -m http.server 8000 을 실행하고 http://localhost:8000 으로 열어주세요'
       : '키워드(config.json)나 할인 소식(data/data.json)을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요';
+  })
+  .then(() => loadPromptHash())
+  .then((hash) => {   // 처음 열 때도 이 prompt.md로 저장해 둔 결과가 몇 건인지 보여줘요
+    state.promptHash = hash;
+    state.reused = judgeTargets().filter(judgedNow).length;
   })
   .finally(() => { renderLast(); render(); });
 </script>
