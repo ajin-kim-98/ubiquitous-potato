@@ -192,7 +192,7 @@ const state = {
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
-  reapplying: false, open: {}
+  reapplying: false, open: {}, promptHash: null   // 지금 prompt.md의 해시
 };
 function persist() {
   const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludes, dismissed } = state;
@@ -230,7 +230,9 @@ function sortedKeywords() {
   return list;
 }
 function isExcludedFor(d, kw) { return (state.excludes[kw] || []).some((w) => d.title.includes(w)); }
-function isHiddenByLlm(d) { const j = state.llmCache[d.id]; return state.llm !== 'idle' && !!j && j.relevant === false; }
+/* 지금 prompt.md로 판단한 결과만 써요. 해시가 다르면 예전 기준이라 없는 셈 쳐요. */
+function judgedNow(d) { const j = state.llmCache[d.id]; return j && j.promptHash === state.promptHash ? j : null; }
+function isHiddenByLlm(d) { const j = judgedNow(d); return state.llm !== 'idle' && !!j && j.relevant === false; }
 function dealsFor(kw) {
   const items = DEALS.filter((d) => matchesKw(d, kw) && !isExcludedFor(d, kw) && !isHiddenByLlm(d));
   // 종료일이 없는 글(대부분)은 뒤로, 같으면 최근 글이 위로
@@ -329,7 +331,7 @@ function renderSuggestion() {
 
 function renderCard(d) {
   const open = !!state.open[d.id];
-  const j = state.llm !== 'idle' ? state.llmCache[d.id] : null;
+  const j = state.llm !== 'idle' ? judgedNow(d) : null;
   const meta = [d.src, d.shop, d.start].filter(Boolean).join(' · ');
   return `<article class="card">
     <span class="label">${esc(meta)}</span>
@@ -417,23 +419,25 @@ async function runLlm() {
   const key = state.keywords.slice().sort().join('|');
   if (state.llmKey !== key) { state.llmCache = {}; state.llmKey = key; }
 
+  // 3) 저장된 결과가 없거나, prompt.md 해시가 다른(판단 기준이 바뀐) 글만 모델에게 보내요
+  const promptHash = await loadPromptHash();
+  state.promptHash = promptHash;
   const targets = judgeTargets();
-  const pending = targets.filter((d) => !(d.id in state.llmCache));
+  const pending = targets.filter((d) => !judgedNow(d));
   if (!pending.length) { ready.catch(() => {}); set({ llm: 'on', llmError: null }); return; }   // 이미 판단한 글은 캐시 사용
 
   set({ llm: 'judging', llmError: null, llmMsg: 'AI 모델을 준비하고 있어요',
         judged: targets.length - pending.length, judgeTotal: targets.length });
   try {
     await ready;
-    // 3) 판단 기준 만들기: 키워드를 영어로 바꿔 prompt.md의 "User's interests" 줄에 넣어요
-    const promptHash = await loadPromptHash();   // 판단 결과와 함께 저장해서, prompt.md가 바뀌면 알아챌 수 있게
+    // 4) 판단 기준 만들기: 키워드를 영어로 바꿔 prompt.md의 "User's interests" 줄에 넣어요
     const interests = await KoTranslate.toEnglish(state.keywords.slice());
     const prompt = await AI.loadPrompt(PROMPT_URL, { interests });
     const schema = await AI.loadSchema(SCHEMA_URL);
     const session = await AI.createSession(prompt);
     set({ llmMsg: null });
 
-    // 4) 한 건씩 물어보기
+    // 5) 한 건씩 물어보기
     for (const d of pending) {
       try {
         const en = await KoTranslate.toEnglish(d.title);
