@@ -113,6 +113,10 @@
   .orig { font-size: 13px; font-weight: 500; line-height: 1.5; }
   .card:hover .orig { color: var(--primary-text); text-decoration: underline; }
   .above { position: relative; z-index: 1; }
+  .ox { display: flex; gap: 4px; }
+  .ox button { width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: var(--surface); color: var(--subtle); font-size: 13px; font-weight: 500; line-height: 1.5; transition: background-color .15s; }
+  .ox button:hover { background: var(--surface-hover); color: var(--ink); }
+  .ox button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
   .sim-btn { display: flex; align-items: center; gap: 2px; height: 28px; padding: 0 4px; margin-right: -4px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.5; }
   .sim-btn:hover { color: var(--ink); }
   .sim { margin: 0; padding: 8px 0 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.55; }
@@ -197,6 +201,7 @@ const state = {
   llmCache: saved.llmCache || {},                              // { dealId: { relevant, price, discount, reason(한국어), promptHash } }
   llmKey: saved.llmKey || '',                                  // 판단할 때 쓴 키워드 목록 (바뀌면 캐시를 버려요)
   excludeWords: saved.excludeWords || [...new Set(Object.values(saved.excludes || {}).flat())],   // 제외어 (제목에 있으면 빼요)
+  labels: saved.labels || {},                                  // 정답지: { dealId: true(O, 관심 있음) | false(X) }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
@@ -204,8 +209,8 @@ const state = {
   newJudged: 0, reused: 0                          // 진단 줄: 이번에 새로 판단한 글 / 저장된 결과를 그대로 쓴 글
 };
 function persist() {
-  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, dismissed } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, dismissed })); } catch (e) {}
+  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, dismissed } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, dismissed })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
@@ -366,6 +371,10 @@ function renderCard(d) {
     ${j && j.reason ? `<p class="reason">AI 판단: ${esc(j.reason)}</p>` : ''}
     <div class="card-foot">
       <span class="orig">원문 보기</span>
+      <div class="ox above" role="group" aria-label="내 판단">
+        <button type="button" data-act="label" data-id="${esc(d.id)}" data-v="o" aria-pressed="${state.labels[d.id] === true}" aria-label="관심 있는 글이에요">O</button>
+        <button type="button" data-act="label" data-id="${esc(d.id)}" data-v="x" aria-pressed="${state.labels[d.id] === false}" aria-label="관심 없는 글이에요">X</button>
+      </div>
       ${d.similar.length ? `<button type="button" class="sim-btn above" data-act="similar" data-id="${d.id}" aria-expanded="${open}">비슷한 기사 ${d.similar.length}개${icon.chev(open)}</button>` : ''}
     </div>
     ${open ? `<ul class="sim above">${d.similar.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul>` : ''}
@@ -505,6 +514,11 @@ document.addEventListener('click', (e) => {
   const k = chip && chip.dataset.k;
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
+  else if (act === 'label') {   // 같은 버튼을 다시 누르면 표시를 지워요
+    const v = el.dataset.v === 'o', labels = { ...state.labels };
+    if (labels[el.dataset.id] === v) delete labels[el.dataset.id]; else labels[el.dataset.id] = v;
+    set({ labels });
+  }
   else if (act === 'ex-remove') set({ excludeWords: state.excludeWords.filter((w) => w !== el.dataset.w) });
   else if (act === 'clear') set({ selected: [] });
   else if (act === 'more') set({ expanded: !state.expanded });
