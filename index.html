@@ -53,6 +53,7 @@
   .ex-input { width: 280px; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: var(--bg); color: var(--ink); font-size: 13px; line-height: 1.5; }
   .ex-input::placeholder { color: var(--subtle); }
   .ex-input:focus { outline: none; box-shadow: 0 0 0 2px var(--ink); }
+  .funnels { display: flex; flex-direction: column; gap: 4px; }
   .funnel { margin: 0; font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--muted); }
 
   .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
@@ -258,6 +259,12 @@ function dealsFor(kw) {
   else items.sort((a, b) => b.published - a.published);
   return items;
 }
+/* 정답지 점수: 내가 O/X로 표시한 글 중, 지금 prompt.md로 AI가 같은 답을 낸 글 수 (AI가 아직 판단하지 않은 글은 불일치로 셈) */
+function answerScore() {
+  const ids = Object.keys(state.labels);
+  const match = ids.filter((id) => { const j = state.llmCache[id]; return j && j.promptHash === state.promptHash && j.relevant === state.labels[id]; }).length;
+  return { total: ids.length, match };
+}
 function judgeTargets() { return DEALS.filter(passesKeywordFilter); }
 function currentSuggestion() {
   if (state.llm !== 'on' || state.reapplying) return null;
@@ -398,7 +405,10 @@ function renderBoard() {
   const aiCount = DEALS.filter((d) => passesKeywordFilter(d) && !isHiddenByLlm(d)).length;
   const funnel = `수집 ${DEALS.length}건 → 키워드 ${kwCount}건 → ` + (state.llm === 'idle' ? 'AI 거르기 전' : `AI ${aiCount}건`);
   return `<section class="board-wrap" aria-label="할인 소식">
-    <p class="funnel" role="status">${esc(funnel)}</p>
+    <div class="funnels">
+      <p class="funnel" role="status">${esc(funnel)}</p>
+      <p class="funnel">${esc((({ total, match }) => `정답지 ${total}건 중 AI와 일치 ${match}건`)(answerScore()))}</p>
+    </div>
     <div class="row">
       <div class="select">
         <select aria-label="소식 정렬" data-act="deal-sort">
