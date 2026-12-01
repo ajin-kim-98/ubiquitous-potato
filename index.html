@@ -260,11 +260,18 @@ function dealsFor(kw) {
   else items.sort((a, b) => b.published - a.published);
   return items;
 }
-/* 정답지 점수: 내가 O/X로 표시한 글 중, 지금 prompt.md로 AI가 같은 답을 낸 글 수 (AI가 아직 판단하지 않은 글은 불일치로 셈) */
+/* 필터 전체(키워드 → AI)의 답: 키워드 필터에서 빠지면 X, 통과하면 AI 판단을 따라요 (AI가 아직 판단하지 않았으면 null) */
+function pipelineSays(d) {
+  if (!passesKeywordFilter(d)) return false;
+  const j = judgedNow(d);
+  return j ? j.relevant : null;
+}
+/* 정답지: 지금 목록에 있는 글 중 내가 O/X로 표시한 글 */
+function labeledDeals() { return DEALS.filter((d) => d.id in state.labels); }
+/* 정답지 점수: 표시한 글 중 필터 전체의 답이 내 답과 같은 글 수 (판단 전인 글은 불일치로 셈) */
 function answerScore() {
-  const ids = Object.keys(state.labels);
-  const match = ids.filter((id) => { const j = state.llmCache[id]; return j && j.promptHash === state.promptHash && j.relevant === state.labels[id]; }).length;
-  return { total: ids.length, match };
+  const list = labeledDeals();
+  return { total: list.length, match: list.filter((d) => pipelineSays(d) === state.labels[d.id]).length };
 }
 function judgeTargets() { return DEALS.filter(passesKeywordFilter); }
 function currentSuggestion() {
