@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Update Tracker — 핫딜 트래커</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --primary: #73F3C3;
+    --primary-hover: #5FE8B5;
+    --on-primary: #191F28;
+    --primary-soft: #E8FDF5;
+    --primary-text: #0B7A55;
+    --bg: #FFFFFF;
+    --surface: #F2F4F6;
+    --surface-hover: #E5E8EB;
+    --ink: #191F28;
+    --muted: #4E5968;
+    --subtle: #8B95A1;
+    --error: #C8363B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', sans-serif; -webkit-font-smoothing: antialiased; }
+  button, input, select { font-family: inherit; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  a { color: var(--ink); }
+  a:hover { color: var(--primary-text); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 40px 24px 64px; box-sizing: content-box; display: flex; flex-direction: column; gap: 24px; }
+  header { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .brand { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  h1 { margin: 0; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; }
+  .last { margin: 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
+
+  .box { background: var(--surface); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; overflow: hidden; }
+  .tags.collapsed { max-height: 72px; }
+  .chip { display: flex; align-items: center; gap: 2px; height: 32px; padding: 0 4px 0 12px; border-radius: 8px; background: var(--bg); transition: background-color .15s, box-shadow .15s, transform .15s; }
+  .chip.sel { background: var(--primary); }
+  .chip-k, .chip-ex { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+  .chip-ex { padding-left: 6px; color: var(--muted); }
+
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .group.end { justify-content: flex-end; gap: 12px; }
+  .btn { height: 44px; padding: 0 16px; border: 0; border-radius: 12px; font-size: 15px; line-height: 1.6; transition: background-color .15s; }
+  .btn-pri { background: var(--primary); color: var(--on-primary); font-weight: 500; }
+  .btn-pri:hover:not(:disabled) { background: var(--primary-hover); }
+  .btn-sec { background: var(--surface); color: var(--ink); }
+  .btn-sec.on-surface { background: var(--bg); }
+  .btn-sec:hover:not(:disabled) { background: var(--surface-hover); }
+  .btn-danger { color: var(--error); font-weight: 500; }
+  .btn-icon { width: 44px; padding: 0; display: flex; align-items: center; justify-content: center; }
+  .btn-text { height: 44px; display: flex; align-items: center; gap: 4px; padding: 0 8px; border: 0; background: transparent; color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .btn-text:hover { color: var(--ink); }
+  .chev { transition: transform .15s; }
+  .chev.up { transform: rotate(180deg); }
+
+  .select { position: relative; }
+  .select select { appearance: none; -webkit-appearance: none; height: 44px; padding: 0 40px 0 16px; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink); font-size: 15px; line-height: 1.6; cursor: pointer; transition: background-color .15s; }
+  .select.on-surface select { background: var(--bg); }
+  .select select:hover { background: var(--surface-hover); }
+  .select svg { position: absolute; right: 12px; top: 12px; pointer-events: none; }
+
+  .status { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .bar { width: 160px; height: 4px; border-radius: 2px; background: var(--bg); overflow: hidden; }
+  .bar > div { height: 4px; background: var(--ink); transition: width .12s linear; }
+  .note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .note.err { color: var(--error); }
+  .price { font-size: 15px; font-weight: 800; line-height: 1.5; }
+  .reason { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
+
+  .sug { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .sug-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
+  .sug-cause { margin: 0; font-size: 15px; line-height: 1.6; }
+  .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
+  .board-wrap { display: flex; flex-direction: column; gap: 16px; }
+  .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
+  .board::-webkit-scrollbar { display: none; }
+  .col { flex: 0 0 320px; width: 320px; background: var(--surface); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .col-head { display: flex; align-items: baseline; gap: 8px; padding: 0 4px; }
+  .col-head h2 { margin: 0; font-size: 18px; font-weight: 800; line-height: 1.4; letter-spacing: -0.01em; }
+  .label { font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--muted); }
+  .cards { display: flex; flex-direction: column; gap: 8px; }
+  .col-empty { margin: 0; padding: 8px 4px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
+  .card { position: relative; background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card h3 { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .card-link { color: var(--ink); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-link:hover { color: var(--ink); }
+  .card-link::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+  .card-link:focus-visible { outline: none; }
+  .card-link:focus-visible::after { box-shadow: 0 0 0 2px var(--ink); }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .orig { font-size: 13px; font-weight: 500; line-height: 1.5; }
+  .card:hover .orig { color: var(--primary-text); text-decoration: underline; }
+  .above { position: relative; z-index: 1; }
+  .sim-btn { display: flex; align-items: center; gap: 2px; height: 28px; padding: 0 4px; margin-right: -4px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.5; }
+  .sim-btn:hover { color: var(--ink); }
+  .sim { margin: 0; padding: 8px 0 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.55; }
+  .sim a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  .sim a:hover { color: var(--primary-text); }
+
+  .sk { background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .sk div { height: 16px; border-radius: 4px; background: var(--surface); }
+
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <h1>Update Tracker</h1>
+      <p class="last" id="last"></p>
+      <p class="last" id="diag"></p>
+    </div>
+  </header>
+  <div id="app" style="display: contents"></div>
+</main>
+
+<!-- Chrome 내장 AI 연결: 번역(translator-ko.js)을 먼저, 언어 모델(ai.js)을 다음에 불러와요 -->
+<script src="js/translator-ko.js"></script>
+<script src="js/ai.js"></script>
+<script>
+/* ──────────────────────────────────────────────────────────
+ * 데이터: GitHub Actions가 모아 둔 data/data.json을 읽어요 (지금은 수업용 가상 샘플).
+ * data.json 항목 → 화면용 형식 { id, src, shop, title, url, price, published(ms), start: 'MM.DD', end, similar }
+ * 어떤 키워드 열에 들어갈지는 제목에 키워드가 들어 있는지로 정해요 (matchesKw).
+ * 키워드는 config.json의 keywords를 그대로 따라요. 바꾸려면 config.json을 고쳐 commit해요.
+ * ────────────────────────────────────────────────────────── */
+const CONFIG_URL = 'config.json';
+const DATA_URL = 'data/data.json';
+const PROMPT_URL = 'ai/prompt.md';
+const SCHEMA_URL = 'ai/schema.json';
+
+let DEALS = [];
+let DATA_UPDATED = null;
+let LOAD_ERROR = null;
+
+function toDeal(it, i) {
+  const t = Date.parse(it.published);
+  const dt = isNaN(t) ? null : new Date(t);
+  return {
+    id: it.id || 'd' + i,
+    src: it.source || '',
+    shop: it.shop || '',
+    title: it.title || '',
+    url: /^https?:\/\//i.test(it.link || '') ? it.link : '#',
+    price: it.price || '',
+    published: dt ? dt.getTime() : 0,
+    start: dt ? (dt.getMonth() + 1) + '.' + String(dt.getDate()).padStart(2, '0') : '',
+    end: null,
+    similar: []
+  };
+}
+const matchesKw = (d, k) => d.title.toLowerCase().includes(k.toLowerCase());
+
+/* 키워드 개선 에이전트 제안 (더미). canApply:false 는 repo 설정을 바꿔야 하는 제안이에요. */
+const SUGGESTIONS = [
+  { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
+    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' },
+  { id:'s-monitor-repo', kw:'모니터', canApply:false,
+    cause:'‘모니터’ 뉴스에 업계 동향 기사가 많이 걸러졌어요', title:'repo 설정에서 ‘모니터’를 ‘모니터 할인’으로 바꿔보세요',
+    evidence:['모니터 패널 가격 3개월 연속 하락','글로벌 모니터 출하량, 전년보다 늘어'] }
+];
+
+/* Prompt API(언어 모델)와 Translator API(번역)가 둘 다 있어야 판단할 수 있어요. */
+const LLM_SUPPORTED = !!(self.AI && AI.isSupported() && self.KoTranslate && KoTranslate.isSupported());
+const STORE_KEY = 'update-tracker:v3';   // 키워드를 config.json에서 읽게 바뀌어 v2 저장값과 섞이지 않게
+
+/* ────────────────────────── 상태 ────────────────────────── */
+const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } })();
+const state = {
+  keywords: [],                                                // config.json에서 읽은 키워드 (저장하지 않아요)
+  selected: saved.selected || [],                              // 선택한 키워드
+  kwSort: saved.kwSort || 'manual',                            // manual(config.json 순서) | asc | desc
+  dealSort: saved.dealSort || 'end',                           // end | start
+  expanded: !!saved.expanded,                                  // 태그 박스 펼침
+  llmCache: saved.llmCache || {},                              // { dealId: { relevant, price, discount, reason(한국어) } }
+  llmKey: saved.llmKey || '',                                  // 판단할 때 쓴 키워드 목록 (바뀌면 캐시를 버려요)
+  excludes: saved.excludes || {},                              // { 키워드: [제외어] }
+  dismissed: saved.dismissed || [],                            // 닫은 제안 id
+  // 저장하지 않는 상태
+  llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
+  reapplying: false, open: {}
+};
+function persist() {
+  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludes, dismissed } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludes, dismissed })); } catch (e) {}
+}
+function set(patch) { Object.assign(state, patch); persist(); render(); }
+
+/* ────────────────────────── 유틸 ────────────────────────── */
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const num = (d) => { if (!d) return 0; const [m, day] = d.split('.'); return +m * 100 + +day; };
+const obj = (w) => { const c = w.charCodeAt(w.length - 1); return c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 ? '을' : '를'; };
+const icon = {
+  x: '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  chev: (up) => `<svg aria-hidden="true" class="chev${up ? ' up' : ''}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`,
+  left: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>',
+  right: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+};
+
+function sortedKeywords() {
+  const list = state.keywords.slice();
+  if (state.kwSort === 'asc') list.sort((a, b) => a.localeCompare(b, 'ko'));
+  if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
+  return list;
+}
+function isExcludedFor(d, kw) { return (state.excludes[kw] || []).some((w) => d.title.includes(w)); }
+function isHiddenByLlm(d) { const j = state.llmCache[d.id]; return state.llm !== 'idle' && !!j && j.relevant === false; }
+function dealsFor(kw) {
+  const items = DEALS.filter((d) => matchesKw(d, kw) && !isExcludedFor(d, kw) && !isHiddenByLlm(d));
+  // 종료일이 없는 글(대부분)은 뒤로, 같으면 최근 글이 위로
+  if (state.dealSort === 'end') items.sort((a, b) => ((num(a.end) || 9999) - (num(b.end) || 9999)) || (b.published - a.published));
+  else items.sort((a, b) => b.published - a.published);
+  return items;
+}
+function judgeTargets() { return DEALS.filter((d) => state.keywords.some((k) => matchesKw(d, k))); }
+function currentSuggestion() {
+  if (state.llm !== 'on' || state.reapplying) return null;
+  for (const s of SUGGESTIONS) {
+    if (state.dismissed.includes(s.id)) continue;
+    if (!state.keywords.includes(s.kw)) continue;
+    if (s.word && (state.excludes[s.kw] || []).includes(s.word)) continue;
+    const evidence = s.evidence || DEALS.filter((d) => matchesKw(d, s.kw) && d.title.includes(s.word)).map((d) => d.title);
+    return { ...s, evidence: evidence.slice(0, 3) };
+  }
+  return null;
+}
+
+/* ────────────────────────── 렌더 ────────────────────────── */
+const app = document.getElementById('app');
+function renderLast() {
+  const el = document.getElementById('last');
+  const t = Date.parse(DATA_UPDATED);
+  if (isNaN(t)) { el.textContent = ''; return; }
+  const min = Math.floor((Date.now() - t) / 60000);
+  el.textContent = '마지막 수집: ' + (min < 60 ? Math.max(min, 0) + '분 전'
+    : new Date(t).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }));
+}
+
+function renderTagBox() {
+  if (!state.keywords.length) {
+    return `<section class="box" aria-label="키워드"><p class="empty-kw">config.json에 키워드를 넣으면 할인 소식을 모아볼 수 있어요</p></section>`;
+  }
+  const chips = sortedKeywords().map((k) => {
+    const sel = state.selected.includes(k);
+    const ex = state.excludes[k] || [];
+    return `<div class="chip${sel ? ' sel' : ''}" data-k="${esc(k)}">
+      <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
+      ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
+    </div>`;
+  }).join('');
+
+  let right = '';
+  if (state.llm === 'judging') {
+    const total = state.judgeTotal || 1;
+    const msg = state.llmMsg || `새 소식 ${state.judgeTotal}개를 살펴보고 있어요`;
+    right += `<div class="status" role="status"><span>${esc(msg)}</span><div class="bar"><div style="width:${Math.round(state.judged / total * 100)}%"></div></div></div>`;
+  } else if (state.reapplying) {
+    right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
+  }
+  if (state.llmError) right += `<p class="note err" role="alert">${esc(state.llmError)}</p>`;
+  if (!LLM_SUPPORTED) {
+    right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
+  } else if (state.llm === 'on') {
+    right += `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`;
+  } else {
+    right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${state.llm === 'judging' ? 'disabled' : ''}>관심사에 맞는 글만 보기</button>`;
+  }
+
+  return `<section class="box" aria-label="키워드">
+    <div class="tags${state.expanded ? '' : ' collapsed'}" id="tags">${chips}</div>
+    <div class="row">
+      <div class="group">
+        <button type="button" class="btn-text" id="more" data-act="more" aria-expanded="${state.expanded}" hidden>${state.expanded ? '접기' : '더보기'}${icon.chev(state.expanded)}</button>
+        <div class="select on-surface">
+          <select aria-label="키워드 정렬" data-act="kw-sort">
+            <option value="manual"${state.kwSort === 'manual' ? ' selected' : ''}>설정 순서</option>
+            <option value="asc"${state.kwSort === 'asc' ? ' selected' : ''}>가나다순</option>
+            <option value="desc"${state.kwSort === 'desc' ? ' selected' : ''}>가나다 역순</option>
+          </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+        </div>
+        ${state.selected.length ? `<button type="button" class="btn btn-sec on-surface" data-act="clear">선택 풀기</button>` : ''}
+      </div>
+      <div class="group end">${right}</div>
+    </div>
+  </section>`;
+}
+
+function renderSuggestion() {
+  const s = currentSuggestion();
+  if (!s) return '';
+  return `<section class="sug" aria-label="키워드 개선 제안">
+    <div class="sug-body">
+      <p class="sug-cause">${esc(s.cause)}</p>
+      <p class="sug-title">${esc(s.title)}</p>
+      <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+    </div>
+    <div class="group">
+      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${s.id}">닫기</button>
+      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${s.id}">적용하기</button>` : ''}
+    </div>
+  </section>`;
+}
+
+function renderCard(d) {
+  const open = !!state.open[d.id];
+  const j = state.llm !== 'idle' ? state.llmCache[d.id] : null;
+  const meta = [d.src, d.shop, d.start].filter(Boolean).join(' · ');
+  return `<article class="card">
+    <span class="label">${esc(meta)}</span>
+    <h3><a class="card-link" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.title)}</a></h3>
+    <span class="price">${d.price ? esc(d.price) : '가격 정보 없음'}</span>
+    ${d.end ? `<span class="label">${esc(d.start)} – ${esc(d.end)}</span>` : ''}
+    ${j && j.reason ? `<p class="reason">AI 판단: ${esc(j.reason)}</p>` : ''}
+    <div class="card-foot">
+      <span class="orig">원문 보기</span>
+      ${d.similar.length ? `<button type="button" class="sim-btn above" data-act="similar" data-id="${d.id}" aria-expanded="${open}">비슷한 기사 ${d.similar.length}개${icon.chev(open)}</button>` : ''}
+    </div>
+    ${open ? `<ul class="sim above">${d.similar.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul>` : ''}
+  </article>`;
+}
+
+function renderBoard() {
+  if (LOAD_ERROR) return `<p class="note err" role="alert">${esc(LOAD_ERROR)}</p>`;
+  if (!state.keywords.length) return '';
+  const kws = sortedKeywords().filter((k) => !state.selected.length || state.selected.includes(k));
+  const cols = kws.map((k) => {
+    const deals = dealsFor(k);
+    return `<section class="col" aria-label="${esc(k)}">
+      <div class="col-head"><h2>${esc(k)}</h2><span class="label">${deals.length}개</span></div>
+      <div class="cards">
+        ${deals.length ? deals.map(renderCard).join('') : '<p class="col-empty">이 키워드로 모은 소식이 아직 없어요. 15분마다 새로 모아요</p>'}
+      </div>
+    </section>`;
+  }).join('');
+  return `<section class="board-wrap" aria-label="할인 소식">
+    <div class="row">
+      <div class="select">
+        <select aria-label="소식 정렬" data-act="deal-sort">
+          <option value="end"${state.dealSort === 'end' ? ' selected' : ''}>끝나는 순</option>
+          <option value="start"${state.dealSort === 'start' ? ' selected' : ''}>최근 시작한 순</option>
+        </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+      </div>
+      <div class="group">
+        <button type="button" class="btn btn-sec btn-icon" id="prev" data-act="prev" aria-label="이전 키워드">${icon.left}</button>
+        <button type="button" class="btn btn-sec btn-icon" id="next" data-act="next" aria-label="다음 키워드">${icon.right}</button>
+      </div>
+    </div>
+    <div class="board" id="board">${cols}</div>
+  </section>`;
+}
+
+function updateArrows() {
+  const b = document.getElementById('board');
+  if (!b) return;
+  const max = b.scrollWidth - b.clientWidth;
+  document.getElementById('prev').disabled = b.scrollLeft <= 2;
+  document.getElementById('next').disabled = b.scrollLeft >= max - 2;
+}
+function updateMore() {
+  const tags = document.getElementById('tags');
+  const more = document.getElementById('more');
+  if (!tags || !more) return;
+  more.hidden = !(state.expanded || tags.scrollHeight > 80);
+}
+
+function render() {
+  const oldBoard = document.getElementById('board');
+  const scroll = oldBoard ? oldBoard.scrollLeft : 0;
+  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  const board = document.getElementById('board');
+  if (board) {
+    board.style.scrollBehavior = 'auto';
+    board.scrollLeft = scroll;
+    board.style.scrollBehavior = '';
+    board.addEventListener('scroll', updateArrows, { passive: true });
+  }
+  updateArrows();
+  updateMore();
+}
+
+/* ────────────────────────── LLM (Chrome 내장 AI 판단) ──────────────────────────
+ * 흐름: 제목(한국어) → KoTranslate.toEnglish → AI.ask(prompt.md + schema.json) → reason만 한국어로
+ * 반드시 버튼 클릭 직후, 어떤 await보다 먼저 prepare()를 불러야 모델 다운로드가 허용돼요.
+ * ────────────────────────────────────────────────────────── */
+async function runLlm() {
+  // 1) 클릭 직후 바로 모델 준비(다운로드) 시작 — await 전에 호출해야 해요
+  const onProgress = (loaded) => set({ llmMsg: `AI 모델을 받고 있어요 ${Math.round((loaded || 0) * 100)}%` });
+  const ready = Promise.all([AI.prepare(onProgress), KoTranslate.prepare(onProgress)]);
+
+  // 2) 키워드가 바뀌었으면 이전 판단은 버려요 (관심사가 달라졌으니까)
+  const key = state.keywords.slice().sort().join('|');
+  if (state.llmKey !== key) { state.llmCache = {}; state.llmKey = key; }
+
+  const targets = judgeTargets();
+  const pending = targets.filter((d) => !(d.id in state.llmCache));
+  if (!pending.length) { ready.catch(() => {}); set({ llm: 'on', llmError: null }); return; }   // 이미 판단한 글은 캐시 사용
+
+  set({ llm: 'judging', llmError: null, llmMsg: 'AI 모델을 준비하고 있어요',
+        judged: targets.length - pending.length, judgeTotal: targets.length });
+  try {
+    await ready;
+    // 3) 판단 기준 만들기: 키워드를 영어로 바꿔 prompt.md의 "User's interests" 줄에 넣어요
+    const interests = await KoTranslate.toEnglish(state.keywords.slice());
+    const prompt = await AI.loadPrompt(PROMPT_URL, { interests });
+    const schema = await AI.loadSchema(SCHEMA_URL);
+    const session = await AI.createSession(prompt);
+    set({ llmMsg: null });
+
+    // 4) 한 건씩 물어보기
+    for (const d of pending) {
+      try {
+        const en = await KoTranslate.toEnglish(d.title);
+        const answer = await AI.ask(session, en, schema);
+        const ko = await KoTranslate.fieldsToKorean(answer, ['reason']);
+        state.llmCache[d.id] = { relevant: ko.relevant === true, price: ko.price || '', discount: ko.discount || '', reason: ko.reason || '' };
+      } catch (err) {
+        console.warn('판단하지 못한 글:', d.title, err);   // 이 글은 판단 없이 그대로 보여줘요
+      }
+      set({ judged: state.judged + 1 });
+    }
+    if (session.destroy) session.destroy();
+    set({ llm: 'on', llmMsg: null });
+  } catch (err) {
+    console.error(err);
+    set({ llm: 'idle', llmMsg: null, llmError: err && err.message ? err.message : 'AI 판단 중 문제가 생겼어요' });
+  }
+}
+
+/* ────────────────────────── 이벤트 ────────────────────────── */
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-act]');
+  if (!el) return;
+  const act = el.dataset.act;
+  const chip = el.closest('.chip');
+  const k = chip && chip.dataset.k;
+
+  if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
+  else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
+  else if (act === 'clear') set({ selected: [] });
+  else if (act === 'more') set({ expanded: !state.expanded });
+  else if (act === 'llm-on') runLlm();
+  else if (act === 'llm-off') set({ llm: 'idle' });
+  else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
+  else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
+  else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
+  else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
+  else if (act === 'sug-apply') {
+    const s = SUGGESTIONS.find((x) => x.id === el.dataset.id);
+    const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
+    set({ excludes: ex, reapplying: true });
+    setTimeout(() => set({ reapplying: false }), 1400);
+  }
+});
+
+document.addEventListener('change', (e) => {
+  const act = e.target.dataset && e.target.dataset.act;
+  if (act === 'kw-sort') set({ kwSort: e.target.value });
+  if (act === 'deal-sort') set({ dealSort: e.target.value });
+});
+
+window.addEventListener('resize', () => { updateArrows(); updateMore(); });
+document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore(); });
+
+/* ────────────────────────── 시작 ────────────────────────── */
+if (self.AI) AI.showDiagnosis(document.getElementById('diag'));   // 내장 AI 상태 한 줄 (수업용 진단)
+
+const getJson = (url) => fetch(url, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([getJson(CONFIG_URL), getJson(DATA_URL)])
+  .then(([config, data]) => {
+    // config.json의 keywords: "다이슨" 또는 { keyword: "모니터", query: "모니터 할인" }
+    state.keywords = (config.keywords || [])
+      .map((k) => String((k && typeof k === 'object') ? (k.keyword || k.query || '') : k).trim())
+      .filter((k, i, a) => k && a.indexOf(k) === i);
+    state.selected = state.selected.filter((k) => state.keywords.includes(k));
+    DEALS = (data.items || []).map(toDeal);
+    DATA_UPDATED = data.updated || null;
+  })
+  .catch(() => {
+    LOAD_ERROR = location.protocol === 'file:'
+      ? '파일을 직접 열면 데이터를 읽을 수 없어요. 터미널에서 python -m http.server 8000 을 실행하고 http://localhost:8000 으로 열어주세요'
+      : '키워드(config.json)나 할인 소식(data/data.json)을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요';
+  })
+  .finally(() => { renderLast(); render(); });
+</script>
+</body>
+</html>
