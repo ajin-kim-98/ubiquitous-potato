@@ -141,9 +141,10 @@
   <div id="app" style="display: contents"></div>
 </main>
 
-<!-- Chrome 내장 AI 연결: 번역(translator-ko.js)을 먼저, 언어 모델(ai.js)을 다음에 불러와요 -->
+<!-- Chrome 내장 AI 연결: 번역(translator-ko.js) → 언어 모델(ai.js) → 키워드 개선 에이전트(agent-loop.js) 순서로 불러와요 -->
 <script src="js/translator-ko.js"></script>
 <script src="js/ai.js"></script>
+<script src="js/agent-loop.js"></script>
 <script>
 /* ──────────────────────────────────────────────────────────
  * 데이터: GitHub Actions가 모아 둔 data/data.json을 읽어요 (지금은 수업용 가상 샘플).
