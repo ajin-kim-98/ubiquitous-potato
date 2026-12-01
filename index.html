@@ -91,6 +91,9 @@
   .sug-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
   .sug-cause { margin: 0; font-size: 15px; line-height: 1.6; }
   .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .auto { display: flex; align-items: center; gap: 8px; height: 44px; font-size: 14px; line-height: 1.55; color: var(--ink); cursor: pointer; }
+  .auto input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); cursor: pointer; }
+  .auto input:disabled, .auto input:disabled + span { opacity: .4; cursor: default; }
   .agent-log { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.55; }
   .agent-log .why { display: block; color: var(--muted); }
   .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
@@ -196,6 +199,7 @@ const state = {
   llmCache: saved.llmCache || {},                              // { dealId: { relevant, price, discount, reason(한국어), promptHash } }
   llmKey: saved.llmKey || '',                                  // 판단할 때 쓴 키워드 목록 (바뀌면 캐시를 버려요)
   excludeWords: saved.excludeWords || [...new Set(Object.values(saved.excludes || {}).flat())],   // 제외어 (제목에 있으면 빼요)
+  agentAuto: !!saved.agentAuto,                                // 자동 모드: 승인 없이 실행
   labels: saved.labels || {},                                  // 정답지: { dealId: true(O, 관심 있음) | false(X) }
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
@@ -204,8 +208,8 @@ const state = {
   newJudged: 0, reused: 0                          // 진단 줄: 이번에 새로 판단한 글 / 저장된 결과를 그대로 쓴 글
 };
 function persist() {
-  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels })); } catch (e) {}
+  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, agentAuto } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, agentAuto })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
@@ -353,6 +357,8 @@ function agentLogLine(e) {
   const what = `제외어 ‘${e.value}’`;
   if (e.result === 'rejected') return head + `${what} 버린 제안 (${e.why || '검사를 통과하지 못했어요'})`;
   if (e.result === 'declined') return head + `${what} 거절했어요`;
+  if (e.result === 'reverted') return head + `${what} 자동 추가 · 점수 ${scoreText(e.before)} → ${scoreText(e.after)} · 점수가 떨어져서 되돌렸어요`;
+  if (e.auto) return head + `${what} 자동 추가 · 점수 ${scoreText(e.before)} → ${scoreText(e.after)}`;
   return head + `${what} 추가 · 점수 ${scoreText(e.before)} → ${scoreText(e.after)}`;
 }
 function renderAgent() {
@@ -376,7 +382,8 @@ function renderAgent() {
   const buttons = a.phase === 'waiting'
     ? `<button type="button" class="btn btn-sec on-surface" data-act="agent-no">거절하기</button>
        <button type="button" class="btn btn-sec on-surface" data-act="agent-yes">승인하기</button>`
-    : `<button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${busy || !LLM_SUPPORTED ? 'disabled' : ''}>에이전트 실행</button>`;
+    : `<label class="auto"><input type="checkbox" data-act="agent-auto" ${state.agentAuto ? 'checked' : ''} ${busy || !LLM_SUPPORTED ? 'disabled' : ''}><span>자동 모드</span></label>
+       <button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${busy || !LLM_SUPPORTED ? 'disabled' : ''}>에이전트 실행</button>`;
   return `<section class="sug" aria-label="키워드 개선 에이전트">
     <div class="sug-body">${body}${log}</div>
     <div class="group">${buttons}</div>
@@ -534,6 +541,7 @@ async function runLlm() {
 /* ────────────────────────── 키워드 개선 에이전트 루프 ──────────────────────────
  * 관찰(정답지 점수·깔때기 숫자·틀린 글) → AgentLoop.suggest가 행동 하나 고르기 → 승인 → 제외어 추가 → 키워드·AI 다시 판단
  * 멈추는 조건: 점수 9/10 이상 · 3회 채움 · action이 stop · 거절
+ * 자동 모드: 승인 없이 실행하고, 실행 뒤 점수가 떨어지면 그 제외어를 빼고(되돌리고) 멈춰요
  * ────────────────────────────────────────────────────────── */
 const AGENT_GOAL = 0.9;
 const AGENT_MAX_ROUNDS = 3;
@@ -559,6 +567,7 @@ async function runAgent() {
   const ready = Promise.all([AI.prepare(), KoTranslate.prepare()]);
   ready.catch(() => {});
   const log = [];
+  const auto = state.agentAuto;   // 실행 중에 체크를 바꿔도 이번 실행은 시작할 때 값을 따라요
   const finish = (stop) => setAgent({ phase: 'done', step: null, stop });
   setAgent({ phase: 'thinking', round: 0, step: null, log, stop: '' });
   try {
@@ -576,12 +585,21 @@ async function runAgent() {
       if (step.action === 'stop') { log.push(entry); return finish('에이전트가 멈추기로 했어요'); }
       if (step.rejected) { entry.result = 'rejected'; entry.why = step.why; log.push(entry); continue; }
 
-      if (!(await askApproval(step))) { entry.result = 'declined'; log.push(entry); return finish('제안을 거절해서 멈췄어요'); }
+      if (!auto && !(await askApproval(step))) { entry.result = 'declined'; log.push(entry); return finish('제안을 거절해서 멈췄어요'); }
+      entry.auto = auto;
       set({ excludeWords: state.excludeWords.concat(step.value) });
       setAgent({ phase: 'judging', step: null });
       await runLlm();   // 키워드 필터 → AI 판단 다시 실행
       entry.after = answerScore();
       entry.result = 'applied';
+      if (auto && entry.after.match < before.match) {   // 자동 모드에서 점수가 떨어지면 되돌려요
+        entry.result = 'reverted';
+        log.push(entry);
+        set({ excludeWords: state.excludeWords.filter((w) => w !== step.value) });
+        setAgent({ phase: 'judging' });
+        await runLlm();
+        return finish(`‘${step.value}’${obj(step.value)} 넣었더니 점수가 떨어져서 되돌리고 멈췄어요`);
+      }
       log.push(entry);
       if (reachedGoal(entry.after)) return finish(`점수 ${scoreText(entry.after)}로 목표(9/10)를 넘어서 멈췄어요`);
     }
@@ -631,6 +649,7 @@ document.addEventListener('change', (e) => {
   const act = e.target.dataset && e.target.dataset.act;
   if (act === 'kw-sort') set({ kwSort: e.target.value });
   if (act === 'deal-sort') set({ dealSort: e.target.value });
+  if (act === 'agent-auto') set({ agentAuto: e.target.checked });
 });
 
 window.addEventListener('resize', () => { updateArrows(); updateMore(); });
