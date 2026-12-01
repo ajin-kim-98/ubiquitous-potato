@@ -91,6 +91,8 @@
   .sug-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
   .sug-cause { margin: 0; font-size: 15px; line-height: 1.6; }
   .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .agent-log { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.55; }
+  .agent-log .why { display: block; color: var(--muted); }
   .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
 
   .board-wrap { display: flex; flex-direction: column; gap: 16px; }
@@ -179,15 +181,6 @@ function toDeal(it, i) {
 }
 const matchesKw = (d, k) => d.title.toLowerCase().includes(k.toLowerCase());
 
-/* 키워드 개선 에이전트 제안 (더미). canApply:false 는 repo 설정을 바꿔야 하는 제안이에요. */
-const SUGGESTIONS = [
-  { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
-    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' },
-  { id:'s-monitor-repo', kw:'모니터', canApply:false,
-    cause:'‘모니터’ 뉴스에 업계 동향 기사가 많이 걸러졌어요', title:'repo 설정에서 ‘모니터’를 ‘모니터 할인’으로 바꿔보세요',
-    evidence:['모니터 패널 가격 3개월 연속 하락','글로벌 모니터 출하량, 전년보다 늘어'] }
-];
-
 /* Prompt API(언어 모델)와 Translator API(번역)가 둘 다 있어야 판단할 수 있어요. */
 const LLM_SUPPORTED = !!(self.AI && AI.isSupported() && self.KoTranslate && KoTranslate.isSupported());
 const STORE_KEY = 'update-tracker:v3';   // 키워드를 config.json에서 읽게 바뀌어 v2 저장값과 섞이지 않게
@@ -204,15 +197,15 @@ const state = {
   llmKey: saved.llmKey || '',                                  // 판단할 때 쓴 키워드 목록 (바뀌면 캐시를 버려요)
   excludeWords: saved.excludeWords || [...new Set(Object.values(saved.excludes || {}).flat())],   // 제외어 (제목에 있으면 빼요)
   labels: saved.labels || {},                                  // 정답지: { dealId: true(O, 관심 있음) | false(X) }
-  dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, judgeTotal: 0, llmMsg: null, llmError: null,
-  reapplying: false, open: {}, promptHash: null,  // 지금 prompt.md의 해시
+  open: {}, promptHash: null,                      // 지금 prompt.md의 해시
+  agent: { phase: 'idle', round: 0, step: null, log: [], stop: '' },   // 에이전트 진행 상황 (저장하지 않아요)
   newJudged: 0, reused: 0                          // 진단 줄: 이번에 새로 판단한 글 / 저장된 결과를 그대로 쓴 글
 };
 function persist() {
-  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, dismissed } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels, dismissed })); } catch (e) {}
+  const { selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, llmCache, llmKey, excludeWords, labels })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
@@ -273,18 +266,14 @@ function answerScore() {
   const list = labeledDeals();
   return { total: list.length, match: list.filter((d) => pipelineSays(d) === state.labels[d.id]).length };
 }
-function judgeTargets() { return DEALS.filter(passesKeywordFilter); }
-function currentSuggestion() {
-  if (state.llm !== 'on' || state.reapplying) return null;
-  for (const s of SUGGESTIONS) {
-    if (state.dismissed.includes(s.id)) continue;
-    if (!state.keywords.includes(s.kw)) continue;
-    if (s.word && state.excludeWords.includes(s.word)) continue;
-    const evidence = s.evidence || DEALS.filter((d) => matchesKw(d, s.kw) && d.title.includes(s.word)).map((d) => d.title);
-    return { ...s, evidence: evidence.slice(0, 3) };
-  }
-  return null;
+function funnelCounts() {
+  return {
+    collected: DEALS.length,
+    keyword: DEALS.filter(passesKeywordFilter).length,
+    ai: DEALS.filter((d) => passesKeywordFilter(d) && !isHiddenByLlm(d)).length,
+  };
 }
+function judgeTargets() { return DEALS.filter(passesKeywordFilter); }
 
 /* ────────────────────────── 렌더 ────────────────────────── */
 const app = document.getElementById('app');
@@ -321,8 +310,6 @@ function renderTagBox() {
     const total = state.judgeTotal || 1;
     const msg = state.llmMsg || `새 소식 ${state.judgeTotal}개를 살펴보고 있어요`;
     right += `<div class="status" role="status"><span>${esc(msg)}</span><div class="bar"><div style="width:${Math.round(state.judged / total * 100)}%"></div></div></div>`;
-  } else if (state.reapplying) {
-    right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
   }
   if (state.llmError) right += `<p class="note err" role="alert">${esc(state.llmError)}</p>`;
   if (!LLM_SUPPORTED) {
@@ -358,19 +345,41 @@ function renderTagBox() {
   </section>`;
 }
 
-function renderSuggestion() {
-  const s = currentSuggestion();
-  if (!s) return '';
-  return `<section class="sug" aria-label="키워드 개선 제안">
-    <div class="sug-body">
-      <p class="sug-cause">${esc(s.cause)}</p>
-      <p class="sug-title">${esc(s.title)}</p>
-      <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-    </div>
-    <div class="group">
-      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${s.id}">닫기</button>
-      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${s.id}">적용하기</button>` : ''}
-    </div>
+/* ── 키워드 개선 에이전트 패널 ── 제안(승인/거절) + 회차별 기록 */
+const scoreText = (sc) => `${sc.match}/${sc.total}`;
+function agentLogLine(e) {
+  const head = `${e.round}회차 · `;
+  if (e.action === 'stop') return head + '멈추기로 했어요';
+  const what = `제외어 ‘${e.value}’`;
+  if (e.result === 'rejected') return head + `${what} 버린 제안 (${e.why || '검사를 통과하지 못했어요'})`;
+  if (e.result === 'declined') return head + `${what} 거절했어요`;
+  return head + `${what} 추가 · 점수 ${scoreText(e.before)} → ${scoreText(e.after)}`;
+}
+function renderAgent() {
+  const a = state.agent;
+  const busy = a.phase === 'thinking' || a.phase === 'waiting' || a.phase === 'judging';
+  let body = '';
+  if (a.phase === 'waiting' && a.step) {
+    const hit = DEALS.filter((d) => passesKeywordFilter(d) && d.title.toLowerCase().includes(a.step.value.toLowerCase()));
+    body = `<p class="sug-cause">${esc(a.step.reason || '이유를 받지 못했어요')}</p>
+      <p class="sug-title">제외어 ‘${esc(a.step.value)}’${obj(a.step.value)} 추가하면 ${hit.length}개가 빠져요</p>
+      <ul class="sug-ev">${hit.slice(0, 3).map((d) => `<li>${esc(d.title)}</li>`).join('')}</ul>`;
+  } else {
+    const msg = a.phase === 'thinking' ? `${a.round}회차: 다음 행동을 고르고 있어요`
+      : a.phase === 'judging' ? '제외어를 넣고 다시 판단하고 있어요'
+      : a.phase === 'done' ? a.stop
+      : LLM_SUPPORTED ? '정답지(O/X)를 보고 제외어를 하나씩 제안해요' : 'Chrome에서 열면 에이전트를 실행할 수 있어요';
+    body = `<p class="sug-cause" role="status">${esc(msg)}</p>`;
+  }
+  const log = a.log.length ? `<ol class="agent-log" aria-label="에이전트 기록">${a.log.map((e) =>
+    `<li>${esc(agentLogLine(e))}${e.reason ? `<span class="why">이유: ${esc(e.reason)}</span>` : ''}</li>`).join('')}</ol>` : '';
+  const buttons = a.phase === 'waiting'
+    ? `<button type="button" class="btn btn-sec on-surface" data-act="agent-no">거절하기</button>
+       <button type="button" class="btn btn-sec on-surface" data-act="agent-yes">승인하기</button>`
+    : `<button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${busy || !LLM_SUPPORTED ? 'disabled' : ''}>에이전트 실행</button>`;
+  return `<section class="sug" aria-label="키워드 개선 에이전트">
+    <div class="sug-body">${body}${log}</div>
+    <div class="group">${buttons}</div>
   </section>`;
 }
 
@@ -409,8 +418,7 @@ function renderBoard() {
       </div>
     </section>`;
   }).join('');
-  const kwCount = DEALS.filter(passesKeywordFilter).length;
-  const aiCount = DEALS.filter((d) => passesKeywordFilter(d) && !isHiddenByLlm(d)).length;
+  const { keyword: kwCount, ai: aiCount } = funnelCounts();
   const funnel = `수집 ${DEALS.length}건 → 키워드 ${kwCount}건 → ` + (state.llm === 'idle' ? 'AI 거르기 전' : `AI ${aiCount}건`);
   return `<section class="board-wrap" aria-label="할인 소식">
     <div class="funnels">
@@ -454,7 +462,7 @@ function render() {
   const exFocused = oldEx && document.activeElement === oldEx;
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  app.innerHTML = renderTagBox() + renderAgent() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';
@@ -523,6 +531,67 @@ async function runLlm() {
   }
 }
 
+/* ────────────────────────── 키워드 개선 에이전트 루프 ──────────────────────────
+ * 관찰(정답지 점수·깔때기 숫자·틀린 글) → AgentLoop.suggest가 행동 하나 고르기 → 승인 → 제외어 추가 → 키워드·AI 다시 판단
+ * 멈추는 조건: 점수 9/10 이상 · 3회 채움 · action이 stop · 거절
+ * ────────────────────────────────────────────────────────── */
+const AGENT_GOAL = 0.9;
+const AGENT_MAX_ROUNDS = 3;
+let agentAnswer = null;   // 승인/거절 버튼이 부르는 함수
+const reachedGoal = (sc) => sc.total > 0 && sc.match / sc.total >= AGENT_GOAL;
+function setAgent(patch) { set({ agent: { ...state.agent, ...patch } }); }
+function agentObservation() {
+  const labeled = labeledDeals();
+  return {
+    keywords: state.keywords.slice(),
+    excludes: state.excludeWords.slice(),
+    wrong: labeled.filter((d) => state.labels[d.id] === false && pipelineSays(d) !== false).map((d) => d.title),   // X인데 남은 글
+    keep: labeled.filter((d) => state.labels[d.id] === true).map((d) => d.title),
+    score: answerScore(),
+    counts: funnelCounts(),
+  };
+}
+function askApproval(step) {
+  return new Promise((resolve) => { agentAnswer = resolve; setAgent({ phase: 'waiting', step }); });
+}
+async function runAgent() {
+  // 클릭 직후, 어떤 await보다 먼저 모델 준비를 시작해요
+  const ready = Promise.all([AI.prepare(), KoTranslate.prepare()]);
+  ready.catch(() => {});
+  const log = [];
+  const finish = (stop) => setAgent({ phase: 'done', step: null, stop });
+  setAgent({ phase: 'thinking', round: 0, step: null, log, stop: '' });
+  try {
+    await ready;
+    await runLlm();   // 지금 제외어로 AI 판단부터 맞춰 둬요
+    if (state.llm !== 'on') return finish('AI 판단을 하지 못해서 멈췄어요');
+    for (let round = 1; round <= AGENT_MAX_ROUNDS; round++) {
+      const before = answerScore();
+      if (!before.total) return finish('글 옆 O/X로 정답지를 먼저 표시해 주세요');
+      if (reachedGoal(before)) return finish(`점수 ${scoreText(before)}로 목표(9/10)를 넘어서 멈췄어요`);
+
+      setAgent({ phase: 'thinking', round });
+      const step = await AgentLoop.suggest(agentObservation());
+      const entry = { round, action: step.action, value: step.value, reason: step.reason, before, after: before, result: '' };
+      if (step.action === 'stop') { log.push(entry); return finish('에이전트가 멈추기로 했어요'); }
+      if (step.rejected) { entry.result = 'rejected'; entry.why = step.why; log.push(entry); continue; }
+
+      if (!(await askApproval(step))) { entry.result = 'declined'; log.push(entry); return finish('제안을 거절해서 멈췄어요'); }
+      set({ excludeWords: state.excludeWords.concat(step.value) });
+      setAgent({ phase: 'judging', step: null });
+      await runLlm();   // 키워드 필터 → AI 판단 다시 실행
+      entry.after = answerScore();
+      entry.result = 'applied';
+      log.push(entry);
+      if (reachedGoal(entry.after)) return finish(`점수 ${scoreText(entry.after)}로 목표(9/10)를 넘어서 멈췄어요`);
+    }
+    finish('3번을 채워서 멈췄어요');
+  } catch (err) {
+    console.error(err);
+    finish('에이전트가 멈췄어요: ' + (err && err.message ? err.message : '알 수 없는 문제'));
+  }
+}
+
 /* ────────────────────────── 이벤트 ────────────────────────── */
 document.addEventListener('click', (e) => {
   const el = e.target.closest('[data-act]');
@@ -545,12 +614,8 @@ document.addEventListener('click', (e) => {
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
-  else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
-  else if (act === 'sug-apply') {
-    const s = SUGGESTIONS.find((x) => x.id === el.dataset.id);
-    set({ excludeWords: state.excludeWords.includes(s.word) ? state.excludeWords : state.excludeWords.concat(s.word), reapplying: true });
-    setTimeout(() => set({ reapplying: false }), 1400);
-  }
+  else if (act === 'agent-run') runAgent();
+  else if (act === 'agent-yes' || act === 'agent-no') { const done = agentAnswer; agentAnswer = null; if (done) done(act === 'agent-yes'); }
 });
 
 /* 제외어 입력: 엔터로 추가 (한글 조합 중 엔터는 무시) */
