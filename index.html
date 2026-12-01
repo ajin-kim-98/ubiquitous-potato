@@ -186,7 +186,7 @@ const state = {
   kwSort: saved.kwSort || 'manual',                            // manual(config.json 순서) | asc | desc
   dealSort: saved.dealSort || 'end',                           // end | start
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
-  llmCache: saved.llmCache || {},                              // { dealId: { relevant, price, discount, reason(한국어) } }
+  llmCache: saved.llmCache || {},                              // { dealId: { relevant, price, discount, reason(한국어), promptHash } }
   llmKey: saved.llmKey || '',                                  // 판단할 때 쓴 키워드 목록 (바뀌면 캐시를 버려요)
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
@@ -201,6 +201,18 @@ function persist() {
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
 /* ────────────────────────── 유틸 ────────────────────────── */
+/* prompt.md 내용의 지문(FNV-1a 32비트). 판단 기준이 바뀌었는지 비교하는 데만 써요 (보안용 아님). */
+function hashText(text) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+async function loadPromptHash() {
+  try {
+    const r = await fetch(PROMPT_URL, { cache: 'no-store' });
+    return r.ok ? hashText(await r.text()) : '';
+  } catch (e) { return ''; }
+}
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const num = (d) => { if (!d) return 0; const [m, day] = d.split('.'); return +m * 100 + +day; };
 const obj = (w) => { const c = w.charCodeAt(w.length - 1); return c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 ? '을' : '를'; };
@@ -414,6 +426,7 @@ async function runLlm() {
   try {
     await ready;
     // 3) 판단 기준 만들기: 키워드를 영어로 바꿔 prompt.md의 "User's interests" 줄에 넣어요
+    const promptHash = await loadPromptHash();   // 판단 결과와 함께 저장해서, prompt.md가 바뀌면 알아챌 수 있게
     const interests = await KoTranslate.toEnglish(state.keywords.slice());
     const prompt = await AI.loadPrompt(PROMPT_URL, { interests });
     const schema = await AI.loadSchema(SCHEMA_URL);
@@ -426,7 +439,7 @@ async function runLlm() {
         const en = await KoTranslate.toEnglish(d.title);
         const answer = await AI.ask(session, en, schema);
         const ko = await KoTranslate.fieldsToKorean(answer, ['reason']);
-        state.llmCache[d.id] = { relevant: ko.relevant === true, price: ko.price || '', discount: ko.discount || '', reason: ko.reason || '' };
+        state.llmCache[d.id] = { relevant: ko.relevant === true, price: ko.price || '', discount: ko.discount || '', reason: ko.reason || '', promptHash };
       } catch (err) {
         console.warn('판단하지 못한 글:', d.title, err);   // 이 글은 판단 없이 그대로 보여줘요
       }
