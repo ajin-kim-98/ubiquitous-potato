@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:28+09:00",
+  "updated": "2026-12-05T09:09+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -9,9 +9,105 @@
   "errors": [],
   "items": [
     {
+      "id": "pp-c4c196cbc1",
+      "source": "뽐뿌",
+      "title": "[롯데온] 리큐 얼룩제거 올인원 세탁세제 용기 2.7L+리필 2.1L 2개+허브마리 유연제 200ml 증정 (14,790원/무료)",
+      "shop": "롯데온",
+      "price": "14,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754202",
+      "published": "2026-12-05T08:47+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "pp-fc4cb429d6",
+      "source": "뽐뿌",
+      "title": "[CJ온] 오늘도착. 한일의료기 국산 카본 탄소 전기매트 (27,900원/무배)",
+      "shop": "CJ온",
+      "price": "27,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754201",
+      "published": "2026-12-05T08:42+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "pp-1d66d3b4ef",
+      "source": "뽐뿌",
+      "title": "[11번가] 대추 방울토마토 대과 2kg(카카오페이머니 6,650/무료)",
+      "shop": "11번가",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754200",
+      "published": "2026-12-05T08:33+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "pp-3be9c2a436",
+      "source": "뽐뿌",
+      "title": "[G마켓] 신라면 10봉+너구리 5봉+짜파게티 5봉 (14,530원/1.5만이상무료)",
+      "shop": "G마켓",
+      "price": "14,530원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754199",
+      "published": "2026-12-05T08:25+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "pp-e9567d1c4e",
+      "source": "뽐뿌",
+      "title": "[G마켓] 페레로로쉐 초콜릿 T5 12봉 총 60개입 (29,840원/무료)",
+      "shop": "G마켓",
+      "price": "29,840원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754198",
+      "published": "2026-12-05T08:18+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "gn-a7b1b63c7c",
+      "source": "뉴스",
+      "title": "[노트북을 열며] 정치 세력으로 변질된 사법부",
+      "shop": "굿모닝충청",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14UUVtam03QW1uZ3I2U0F6VDJtTEcwQkVzMF8yVEtjSEhfczNSUExDTjlGQ0c4MFJRYkZuaXZjOGZsWTdrVnZaYVFIalpyR0hTWkY1eWlDYzVxMUhBUE1kTUU4TWZ1Sk5oako3cG5fRUhBZw?oc=5",
+      "published": "2026-12-05T05:49+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "gn-00ae846b8f",
+      "source": "뉴스",
+      "title": "[노트북을 열며] 전작권 환수, 원하는 방향으로 가고 있는가",
+      "shop": "굿모닝충청",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YekVVT3ZzVkFxbnktX1oyTEJGZmhxVmNwTEMtdnQxMHNEbjA4NnRhMXFZcmY0N3dvc0VKNksxeWFNWEZjaTQ1S1M1a05pa2pJSnh3V0NMYUt1TXZqYlhrUm1MaFdDMkR4OFY4aExYdGZCUQ?oc=5",
+      "published": "2026-12-05T05:37+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
+      "id": "pp-0f3b1db5b1",
+      "source": "뽐뿌",
+      "title": "[롯데온]남성 클라이밍 라이트 바달 다운자켓1 1BYPAWU026_BK ( 77,750 / 무료배송)",
+      "shop": "롯데온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754197",
+      "published": "2026-12-05T04:23+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
       "id": "pp-4f1235d258",
       "source": "뽐뿌",
-      "title": "[CJ더마켓] 발아현미밥+잡곡밥+찰잡곡밥+흑미밥(210g 64개)(토스45925원/무배) 체감가 43583원",
+      "title": "[CJ더마켓] 햇반 발아현미밥+잡곡밥+찰잡곡밥+흑미밥(210g 64개)(토스45925원/무배) 체감가 43583원",
       "shop": "CJ더마켓",
       "price": "토스45925원",
       "category": "",
@@ -477,16 +573,16 @@
       "collected": "2026-12-04T17:44+09:00"
     },
     {
-      "id": "gn-a869e6f5df",
+      "id": "gn-c3da29312d",
       "source": "뉴스",
-      "title": "리뉴올PC NT550XCJ 노트북 스펙과 특징 살펴보기 : 테크/과학",
-      "shop": "재경일보",
+      "title": "리뉴올PC NT550XCJ 노트북 스펙과 특징 살펴보기",
+      "shop": "شبكة تواصل الإخبارية",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SYTZKYWZIQjhtTlMxYmg5eUVFam8ydDJkRko0N0dOcU1WWnAtY3Z1TWhSd2xlTWhTMWRZLUJiR3h3RGc1MWk1OUZaWQ?oc=5",
-      "published": "2026-12-04T16:46+09:00",
-      "collected": "2026-12-04T17:44+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNTVdUTjlUajJNQ29sZGI1UVE0cnlhdHRSSno2TDBISEFoSG1nMzctbG9mbHBuZ2VERUNTTlliZzg5NTB5Z3lhNi1OSjZxT1lKaDJn?oc=5",
+      "published": "2026-12-04T16:47+09:00",
+      "collected": "2026-12-05T09:09+09:00"
     },
     {
       "id": "gn-4a3280a138",
@@ -523,6 +619,18 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5QnIxbFhiR3lNSzJNZ3B2T3d0M1BreWhsbXFxRE9EMVQxTUNSTUF0bnlIZXJwRWlyMjV4X2dkaXRaVUFkZEhBX2RBS3pZenJpWTQ5d05WeFVGX2tFRWtDMmhPZjMxNkNpdURv?oc=5",
       "published": "2026-12-04T16:05+09:00",
       "collected": "2026-12-04T17:44+09:00"
+    },
+    {
+      "id": "gn-dab2b9b212",
+      "source": "뉴스",
+      "title": "전국 이마트 109개 매장 누빈 ‘태안 깐마늘’… 15.3톤 공급하며 김장철 소비 공략",
+      "shop": "태안신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3c1hQNi1FMnhfdWxzcDN3YlRQaXI2eTlOaUd0Q2lNemc5WEpUd3hsQVpNWG5Nb1ZpRE0wOXZGa1RWRzlqMXRjVjlsMjRLbmN5SjZSaDNGbGt1dkw0YktDcGtIb0FyRTNIYUozcmNn?oc=5",
+      "published": "2026-12-04T16:00+09:00",
+      "collected": "2026-12-05T09:09+09:00"
     },
     {
       "id": "gn-59b70c7ea1",
@@ -789,16 +897,16 @@
       "collected": "2026-12-04T17:44+09:00"
     },
     {
-      "id": "gn-4af9e0de69",
+      "id": "gn-37116d2491",
       "source": "뉴스",
-      "title": "[뉴스워커_이마트] 단백질 20g 음료가 980원…5000원 이하 푸드케어 도시락도 출시",
-      "shop": "뉴스워커",
+      "title": "단백질 음료도 초저가 경쟁…이마트, 1000원 미만 프로틴드링크 출시",
+      "shop": "전자신문",
       "price": "",
       "category": "이마트",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTm55OHM3bFJfTnZfdy1KNGw0X0wyWWRYVkl2LVRTMWxNd3JsbWctbVUtUDlNNGNyZzRlUy1La1psYmgySXhiNUZMcWZPdlN4SmhUMmVybkZuams2SDJqUDVsbXhYWjh3djVWOHhFUDTSAXRBVV95cUxNdG1lczJEeHlwTnlFMFR0ZTgyRks4Zk1yZWNUTzg1UGdJYkpZNlNKQ2p0WmFvV0EwQU5uYmliR09KZmFlWG5WRjZURHdrY3hjclREeC1ta1dPRThnR0tnR3hBa1VHNUV6Z09VcmlUX3JqUFFfXw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rRHFXTzNXR1VSZlBKOEY2cDM3Q2JCUW12NWJXLTZoUTNKNlZIRW9VQmxTN1JpTXhKY28tLURuLXhMSDBpdDVJVnVBN0c2UQ?oc=5",
       "published": "2026-12-04T10:35+09:00",
-      "collected": "2026-12-04T17:44+09:00"
+      "collected": "2026-12-05T09:09+09:00"
     },
     {
       "id": "gn-b48dec6e36",
@@ -811,18 +919,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LU3JfLVA5V0M1U2xBcGVtLUF5RTBsajRsUnFzSi1oa2l6am9Sdk5KZUd1eXI5bnQ5RVFsbWxqblhQbUZSMFpoUUZOY1lBalZiWklyWVV1dmwyZ3M0NlFBd21ubVl2M3o0TGRvVEpn?oc=5",
       "published": "2026-12-04T10:33+09:00",
       "collected": "2026-12-04T17:44+09:00"
-    },
-    {
-      "id": "gn-a68dfb4c2f",
-      "source": "뉴스",
-      "title": "신세계, 베이조스의 프로메테우스에 투자∙∙∙이마트가 키운 미국 투자법인",
-      "shop": "한국M&A경제신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hZUV3TnhuM29TRU93dHBNdHZFeG16SnRJX0lVamQwbmhMT054bkRJelNiMHY5b0x4Z29ERE1BU3FKNmNCVVdxRVJZblp1d3dJVGU3aXV6Y0JDZ0c0enVac3MyX2RwOXBkUUE?oc=5",
-      "published": "2026-12-04T10:30+09:00",
-      "collected": "2026-12-05T02:28+09:00"
     },
     {
       "id": "gn-60459dbaa9",
@@ -1077,6 +1173,18 @@
       "collected": "2026-12-04T00:00+09:00"
     },
     {
+      "id": "gn-75cab1afa6",
+      "source": "뉴스",
+      "title": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
+      "shop": "GeekNews",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TR1JRdE9DN1VnZkw5ME5icS0talRlN2hvdlJlM0gtbVZDcVNmNlFib3BKck9id2gtVUk0MmlhTTkxOW90SXUxRHhOaw?oc=5",
+      "published": "2026-12-03T19:34+09:00",
+      "collected": "2026-12-05T09:09+09:00"
+    },
+    {
       "id": "gn-3dc12fea2c",
       "source": "뉴스",
       "title": "200만원 티켓 대신 30만원 다이슨… 대한항공 마일리지의 배신",
@@ -1254,42 +1362,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vak51RzczbjU0TjN4emJPM2J1Q04xMjlKdk5jMGNYWV9fb2w4Wm5iRjAzZGNkVFJhc01ldkNZOWpzY1h1bXEtbFlzSGdBTTFxZERKV1VNc2tvYl9GbkJUNk9UbUI5aXRBZ1E?oc=5",
       "published": "2026-12-03T09:38+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-823c56495a",
-      "source": "뉴스",
-      "title": "360도 회전 투인원부터 280Hz 모니터까지, 레노버 신제품 3종",
-      "shop": "디스이즈게임",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNbkx0SmZYcHItOWdGM3JBcFZqUi04Y3hDd09oY3JuSzBtYkxLVmR5TnltUS16OXZDZnJwNlI3OTJMMW1hNlAzR3pycnI5SUMzMjZIYg?oc=5",
-      "published": "2026-12-03T09:18+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-953a57af6f",
-      "source": "뉴스",
-      "title": "레노버, AI 칩 넣은 접이식 노트북 국내 출시",
-      "shop": "AI 매터스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQUdmcGNocjRBREs2VUl5MHJ2REg2SGc5OEFBaXhaZzFQb1dnSXUyWE5GOUxPUHFLNnhFQjZWeUZLM05VLXB4OC05Y3lMdTExQ0xWUg?oc=5",
-      "published": "2026-12-03T09:16+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-7721d708ea",
-      "source": "뉴스",
-      "title": "삼성 안드로이드 노트북 출시 임박?…16인치 모델 국내 인증 통과",
-      "shop": "케이벤치",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yWUpMdXF1ZkNRblFlZTQtUXdKdVlpdm5qSnJGZVY4V0VlYmpBdl9ROGI3TFg1ZThmTnpXb1U3Q2hrNXk1NEh1aA?oc=5",
-      "published": "2026-12-03T09:12+09:00",
       "collected": "2026-12-04T00:00+09:00"
     },
     {
