@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:44+09:00",
+  "updated": "2026-12-07T06:32+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,270 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-a33c510104",
+      "source": "뉴스",
+      "title": "[노트북 너머] 집안싸움에 흐려지는 민생",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbTJzaTFaZFhGMjkyai00QXNudEwycC1MVXRWeTFTa3N5MDd3SlZXcEZvZ3VZWTJvQmlUY1F3TTE1c3QyTDFsV2tEWmdMeUsxSks4WQ?oc=5",
+      "published": "2026-12-07T06:00+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-0ffc3f2d17",
+      "source": "뉴스",
+      "title": "j5create USB-C 240W 더블브레이드 케이블 JUCX26L10/JUCX26L20 [써보니]",
+      "shop": "위클리포스트",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oWHhQVER1NlBJa3dPRmI3OG5CWVQzNmVDcmE1a3dYeUs4QTEwSjhaT2dxUGpZUVNiTG12dDMzVHZuZm92MmhVamNTNVVsMDVNOUsyVUZfZk1rekZVU1RTc01rYXdSMGRZeUFZ?oc=5",
+      "published": "2026-12-07T06:00+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-653ef1e87a",
+      "source": "뉴스",
+      "title": "[노트북을 열며] 김건희 내란 연루 의혹 반드시 재수사 해야",
+      "shop": "굿모닝충청",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55V3FwaDhiVC1Xcm5qQ2Z2dDdHTkMwNVVyNDEzdl9lRTFBeXJSdjJxUzRLVGVJdlUyMWs4d0gxWjZfNFQwTUJHQVZiSHhDZHRILWZ4eVZzWm1JOUJWeFM1RzRUaGJyMG9ZS3FLcnlLTllFZw?oc=5",
+      "published": "2026-12-07T04:31+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-beff404a0c",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 골드 390포 외 코어, 맥스, 아임비타(43,253원/무료)",
+      "shop": "종근당건강몰",
+      "price": "43,253원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754498",
+      "published": "2026-12-07T03:13+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-717c3d313d",
+      "source": "뉴스",
+      "title": "2026 가성비 노트북 가방 추천 실속형 BEST 5 : 소비자",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MS0dITDlKcGcyNkJtOWdpTzdjdlZrdUo4STMxTXNoeHJNQ2N2bmw1RU1uVjlWTGl0RW96T1pvVm5iLThuVmlZaldEbw?oc=5",
+      "published": "2026-12-07T02:31+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-7e11edb417",
+      "source": "뽐뿌",
+      "title": "[깨끗한나라몰][끌올] 역대가 촉앤감 프리미엄 와이드30m90롤(토스 38400/무배) 체감가 35674원",
+      "shop": "깨끗한나라몰",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754497",
+      "published": "2026-12-07T02:20+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-62b37c3405",
+      "source": "뽐뿌",
+      "title": "[네이버] 베지밀 A&B 48팩 등 모음전 (20,900원~ / 무배)",
+      "shop": "네이버",
+      "price": "20,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754496",
+      "published": "2026-12-07T02:00+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-3f7498471c",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 빙그레 엑설런트 오리지널 아이스크림 6개 (28,149원/무배)",
+      "shop": "오늘의집",
+      "price": "28,149원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754495",
+      "published": "2026-12-07T01:20+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-dc856b14c6",
+      "source": "뽐뿌",
+      "title": "[G마켓]위트빅스 통밀 시리얼 오리지널 1.2kg 2개 + 쏘굿 아몬드 밀크 1L (16,380원/무료)",
+      "shop": "G마켓",
+      "price": "16,380원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754494",
+      "published": "2026-12-07T01:01+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-e41958a36c",
+      "source": "뽐뿌",
+      "title": "[11번가] 메가커피 아이스아메리카노 (1,600원/무료)",
+      "shop": "11번가",
+      "price": "1,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754493",
+      "published": "2026-12-07T00:50+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-36b5368985",
+      "source": "뉴스",
+      "title": "이마트24, 빵-김밥 등 ‘유물Z’ 7종 내놔",
+      "shop": "동아일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FLWtEYk51RDNvU01fdXdHVUZsQ1F6Qlh2OHN6UXJ6UXBmUGNpdVVDQnBqS2lYTTZVMjFDelI3VHVDRDk3NHNNSlNyb1ZEdVVqdFZoUXBhaGhDeEtQdTFvZEJyQlgyd9IBZkFVX3lxTE1FLWtEYk51RDNvU01fdXdHVUZsQ1F6Qlh2OHN6UXJ6UXBmUGNpdVVDQnBqS2lYTTZVMjFDelI3VHVDRDk3NHNNSlNyb1ZEdVVqdFZoUXBhaGhDeEtQdTFvZEJyQlgydw?oc=5",
+      "published": "2026-12-07T00:30+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-ad46591715",
+      "source": "뽐뿌",
+      "title": "[지마켓]진라면 매운맛 20개 (10800원/무료)",
+      "shop": "지마켓",
+      "price": "10800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754492",
+      "published": "2026-12-07T00:22+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-395f19a85a",
+      "source": "뽐뿌",
+      "title": "[카카오톡선물하기] 본죽 단팥죽 20% 할인 (8,400원/e쿠폰)",
+      "shop": "카카오톡선물하기",
+      "price": "8,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754491",
+      "published": "2026-12-07T00:21+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-fa48a50dba",
+      "source": "뽐뿌",
+      "title": "[G마켓] 진라면20개+열라면20개 18,900원, 스낵면 40개 17,890원, 오뚜기 누룽지 3kg 14,300원 (다양/무료)",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754490",
+      "published": "2026-12-07T00:20+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-4d0073f15a",
+      "source": "뽐뿌",
+      "title": "[지마켓] 신대장 떡볶이 1인분 230g 10팩 (13,380원/무료)",
+      "shop": "지마켓",
+      "price": "13,380원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754489",
+      "published": "2026-12-07T00:19+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-d8f4746d8e",
+      "source": "뽐뿌",
+      "title": "[지마켓] 국내산 골드키위 2kg 34과 내외 소과 (6,190원/무료)",
+      "shop": "지마켓",
+      "price": "6,190원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754487",
+      "published": "2026-12-07T00:09+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-582ba1880b",
+      "source": "뽐뿌",
+      "title": "[옥션] 국내산 돼지 모듬내장 2kg (8,750원/무배)",
+      "shop": "옥션",
+      "price": "8,750원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754486",
+      "published": "2026-12-07T00:09+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-18b9e3671c",
+      "source": "뉴스",
+      "title": "[노트북을 열며] 텍사스도 달라졌는데",
+      "shop": "중앙일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ES1J2TFpYa2pXYWpsVXJYMWJtcHJmOUdVMzhKNzFfbVg1ZmlWVld0dDlsR3FlUk1PdVROR1ZYa015OWlwNURWNnRXZUZMNVBfSzNIWFpB?oc=5",
+      "published": "2026-12-07T00:08+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-594ffd21d5",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 26년산 햅쌀 수향미 골든퀸3호 특등급 10kg (38,347원/무배)",
+      "shop": "오늘의집",
+      "price": "38,347원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754485",
+      "published": "2026-12-07T00:07+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-b04938b125",
+      "source": "뽐뿌",
+      "title": "[토스쇼핑] 할리스 시그니처 아메리카노, 550ml, 24개(20,280원/무배)",
+      "shop": "토스쇼핑",
+      "price": "20,280원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754484",
+      "published": "2026-12-07T00:06+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "pp-840a2d9a15",
+      "source": "뽐뿌",
+      "title": "[G마켓] 폴햄 겨울 밴딩 슬랙스(17,970원/3만 무배)",
+      "shop": "G마켓",
+      "price": "17,970원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754483",
+      "published": "2026-12-07T00:05+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
+      "id": "gn-65d3f9f782",
+      "source": "뉴스",
+      "title": "이마트24, 전통 유물 모티브 ‘유물Z’ 출시",
+      "shop": "서울신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmRBd0tMNmpiSnJkZmhEM0tMdlVKV0RoQmgtVTBfWjdlRHA5WW1pRk1OWm03YkJzdHdhRS15RFFpNjNSaFlpQjNOOVdaaWVrR2h5bnUwYTNfSmlIRzdaTXE5em1ITEZyUEdIN0RCOWlyNTNaWG9QN0JXYVI1U0Y3Xw?oc=5",
+      "published": "2026-12-06T23:43+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
     {
       "id": "gn-a73d70fa05",
       "source": "뉴스",
@@ -237,6 +501,18 @@
       "collected": "2026-12-06T22:44+09:00"
     },
     {
+      "id": "gn-d8ff7ff403",
+      "source": "뉴스",
+      "title": "이마트 에브리데이, 통합 PL 매출 117% 증가…영업이익도 32.9%↑",
+      "shop": "m.thepowernews.co.kr",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YUXhCYjBobmt4QjY4RVMtcnB3a3NvUDB0WEVVY1dRbndicE1OM0d0YWduVWVpT2prVlJneG9fOUdNRk5lVUdsYXd1a2liZF9MZ3k3aXFoS1hSZmdveW85M3Q0MTlkd3NhQVYyT0hFWWJoT0dPME50SGtxSDNyQQ?oc=5",
+      "published": "2026-12-06T16:38+09:00",
+      "collected": "2026-12-07T06:32+09:00"
+    },
+    {
       "id": "gn-4ff7835e67",
       "source": "뉴스",
       "title": "한국레노버, 360도 회전 노트북부터 280Hz 게이밍 모니터까지 신제품 출시",
@@ -343,6 +619,18 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oM3YwdXpQd3pWSTNfSXhHNU8wdW41U1RoNDA1eHpiUzhjaVgzTTdLSEE0NlZKTkZNSjJHLU9nTGlCNW5fbm5Rd3RQcV9UWnkwUjVWQzRrTnJ2ZF82RUcyV1A0ejFEaWfSAWtBVV95cUxNOUczX0lCcFhFSURSRkFyZF9IaldwVXNSSWdqSjVtZ2R0NGEybkpEcW93RWN1cFd1ZUhpRGljQk9hWUwwOHMwRmhDN3UyTlJfbGZDcm5iNWRBQnBxbmNBck1iYWo3SHN3Qy1Ndw?oc=5",
       "published": "2026-12-06T13:20+09:00",
       "collected": "2026-12-06T22:44+09:00"
+    },
+    {
+      "id": "gn-1736d9d87a",
+      "source": "뉴스",
+      "title": "[잘먹잘살+]G마켓·세븐일레븐·이마트24·GS리테일·CU·쿠팡",
+      "shop": "비즈니스플러스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWUzQtYnJXR19fZERDc2NHd2g0bWFBQjRHdklkV05Tem55OFJGZkwtSnBiZUdtYjNoU3JFQlVvU1FPQzdxWXltd3g2bmdZQnJXT1luN243QWNFa3VlY1hwZzExeWh3TjVWcGJwQ3I4Zw?oc=5",
+      "published": "2026-12-06T13:15+09:00",
+      "collected": "2026-12-07T06:32+09:00"
     },
     {
       "id": "pp-80638591b9",
@@ -717,18 +1005,6 @@
       "collected": "2026-12-06T22:44+09:00"
     },
     {
-      "id": "gn-9db6126ca8",
-      "source": "뉴스",
-      "title": "[똑똑한소비] 이마트, 롯데백화점, 신세계백화점, 쿠팡, 현대그린푸드, GS리테일, CU, 이마트24, 세븐일레븐, G마켓, 한섬, 판토모나",
-      "shop": "에너지경제신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tSV9FU3VZMjA1Ykh3dVoyaWMwbmVHVnNYVHhxN0RwbFA2eEdodDRwQ2NJOXpZNmdyd05uTk81MjFYMllrNG13QldsQkRXZU9ncmd5WkFDOEhfdmc?oc=5",
-      "published": "2026-12-06T10:00+09:00",
-      "collected": "2026-12-06T22:44+09:00"
-    },
-    {
       "id": "gn-68a9effa02",
       "source": "뉴스",
       "title": "노트북 7 NT751X 시리즈 주요 사양 및 특징 살펴보기 : 테크/과학",
@@ -738,42 +1014,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0td05Xd1RVQ0liMXhpeHZkNWo3ZUpqNHRmQnQ3SGtQWktwbE1wQzFGM09TeEVtY1VVWTdSNDJCb0RwTkhVLTh2MjRhQQ?oc=5",
       "published": "2026-12-06T09:43+09:00",
-      "collected": "2026-12-06T13:07+09:00"
-    },
-    {
-      "id": "gn-dc754098b4",
-      "source": "뉴스",
-      "title": "이마트와 통합·대량 상품 매입한 SSM 에브리데이, 실적 '쑥쑥'",
-      "shop": "ER 이코노믹리뷰",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xTUVjU0NVZW1GOGtSREFRYzJuQnVLcW82OU1UcGoxNFBWSElfZ3cxb2lEV0NRX2U3TklSTW9Hc1p2WlVMRmxEQmZpRXVMV04zSDFEWWFPN1Q3aDBNNEhrVXZLMU1FNG1ZVFhBaw?oc=5",
-      "published": "2026-12-06T09:43+09:00",
-      "collected": "2026-12-06T13:07+09:00"
-    },
-    {
-      "id": "gn-38e2ae668b",
-      "source": "뉴스",
-      "title": "이마트 에브리데이, 이마트와 통합 매입 시너지…자체 브랜드 매출 117%↑",
-      "shop": "서울경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Zb2xPYTB6VUdCU2ZpTlhZb25kVkFVTC1OMGs1X0hOQXVpTUwxaG0xSXJvUEpGb0lTUHNGMkRzRXlHb2xLTGN6d2stenR1aTFvSnfSAVNBVV95cUxNYTNqc2RaS180RW9KdGM1V0RkSElZY3lGVVFxN2dSZjJVV3g4OERUX3hGbC0yckMweHhBb1prZkw1Ti1xdVRtYWVkNmpLY1FyOXJuZw?oc=5",
-      "published": "2026-12-06T09:43+09:00",
-      "collected": "2026-12-06T22:44+09:00"
-    },
-    {
-      "id": "gn-168cafa6dd",
-      "source": "뉴스",
-      "title": "이마트 에브리데이, 이마트와 시너지 본격화...\"매출 117% 증가\"",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01ZWxaT29rNWozbTZrcTc3WV9nQmg4d2xCWFVPWW4wZEdIdFBkZnd4eGVMbHUxMGpPTVJDRVJjYzNjSzk3Yl9vcUVIUHlfLU9JUnFxVlpZaEROai1HbmZGWlZjVGFFa2hTOHfSAW9BVV95cUxOWWZ2OVQ1dS1qb2tZZk90Z2FNZWtMNkZpN2h2UTNUX0NzNkJHYVBjUVBHXy1BWjRRdkZUekhzYVV1bUJPOHhTZUMtRlVpVU0tcTdMcGpLQkRWZzl3V1BvWjBlS2pYajhZMTFPbXlXanc?oc=5",
-      "published": "2026-12-06T09:41+09:00",
       "collected": "2026-12-06T13:07+09:00"
     },
     {
@@ -1015,6 +1255,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754322",
       "published": "2026-12-05T22:30+09:00",
       "collected": "2026-12-06T02:10+09:00"
+    },
+    {
+      "id": "gn-5ee10c2dad",
+      "source": "뉴스",
+      "title": "엔비디아 황 CEO 청문회 회의록 공개, 의심 여성과 만났을 때 노트북 등 방치",
+      "shop": "NHKニュース",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yY1VTX2ExSmZBckFBdGhzODE2NDY4TVkzOVVmTUxLOEs3OG1EME5hV1BMUnlGRFZ2djNpOFA1bkVWaGJpVTRyNmN3eDgyOXVuN2xpNmJnbGlsSHZ5RmoyX3A0TGJpOXc?oc=5",
+      "published": "2026-12-05T20:50+09:00",
+      "collected": "2026-12-07T06:32+09:00"
     },
     {
       "id": "pp-ed075bcdbd",
@@ -2061,18 +2313,6 @@
       "collected": "2026-12-04T00:00+09:00"
     },
     {
-      "id": "gn-75cab1afa6",
-      "source": "뉴스",
-      "title": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
-      "shop": "GeekNews",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TR1JRdE9DN1VnZkw5ME5icS0talRlN2hvdlJlM0gtbVZDcVNmNlFib3BKck9id2gtVUk0MmlhTTkxOW90SXUxRHhOaw?oc=5",
-      "published": "2026-12-03T19:34+09:00",
-      "collected": "2026-12-05T09:09+09:00"
-    },
-    {
       "id": "gn-3dc12fea2c",
       "source": "뉴스",
       "title": "200만원 티켓 대신 30만원 다이슨… 대한항공 마일리지의 배신",
@@ -2082,66 +2322,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNQzk5N1p0SDU0WXlrVXBuODFwbkZYek9RUVQzRlNRYkNqU0I4M0pqTVp1djZDOW9HdzRFSVlmZ3NINkI5UE1lSkVRNXRLZ0EtZG9yVDNiTDZiLXVKTXhmYWkwcU9BSlpfaklsck80RQ?oc=5",
       "published": "2026-12-03T18:10+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-925063ebf8",
-      "source": "뉴스",
-      "title": "중고 M1 맥북 MAX 16인치 A2485 구매 가이드 및 특징 살펴보기",
-      "shop": "شبكة تواصل الإخبارية",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVUdtUzV1eDV3Yk9CcTgwb0MxZHFvR29vLWZEcThzNTZlY01fMHF2OVpLY2tzNnZNWXRzRFNtZ3ZyXzFnOEk4VDE1dTR4NDd0TGRz?oc=5",
-      "published": "2026-12-03T16:48+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-2ff55b7db7",
-      "source": "뉴스",
-      "title": "한국레노버, PC·모니터 3종 출시",
-      "shop": "한스경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4Qkl0TVNqR181UmI1ZlJMdGdrVVZGYkJ6eXVTUEI3ZjhvZnBvbktaekVUVllwVnVPSE0yRHMxenhfaWw1RkJIaTJHMFZmNkZXd1dvdndhck1EZW9zdWlWWUIzbk1FaHRWcW1TYQ?oc=5",
-      "published": "2026-12-03T16:32+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-32339b3505",
-      "source": "뉴스",
-      "title": "[노트북을 열며] 선거철만 요란한 '행정수도 완성'…국민의힘 약속은 어디에?",
-      "shop": "굿모닝충청",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zSXhoZ1pXSmRheHAtalBNR3FLMmJ2NV85LXhwbjc5YzFCZ2Vtb09VaEJ5VVYzSWI0X3pzc1dkX1B5Q1M1NFdfVm42ZHpTRE5MaXFyXzBzc1RLMGVKanJJRjBVSEFwWUUwd21hNzBYdUV6QQ?oc=5",
-      "published": "2026-12-03T15:29+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-f2ae98f7a1",
-      "source": "뉴스",
-      "title": "한국레노버, 투인원 노트북·올인원 PC·게이밍 모니터 신제품 출시",
-      "shop": "로이슈",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wWnJ6VU9JZHpYQnVXOUphVTR4SEh1MTJrOVBvaUZHMkZ5blNUdFd6b09qdkU4azVWVTBDTmJ2MVNQSGE2aTdVWFJRS1lRT09UTjJESzBCdlBmVWVHc01vcWVhRkNxU2ROVUVqMXBuTElfSDBIMzZHZ1JR?oc=5",
-      "published": "2026-12-03T15:20+09:00",
-      "collected": "2026-12-04T00:00+09:00"
-    },
-    {
-      "id": "gn-730eb9b73c",
-      "source": "뉴스",
-      "title": "한국레노버, 투인원 노트북부터 게이밍 모니터까지 라인업 확대",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWG9ZbkJEa09jSV9SVnFkVXFqd3VqSFRDcjlvdFlLby1nc2tWOHN3R0N4VEZ3WUxtTXdKblpOX1Z5aWpfREpHbGV5TkFMa1BVVVo4aE5aRlBBQQ?oc=5",
-      "published": "2026-12-03T13:18+09:00",
       "collected": "2026-12-04T00:00+09:00"
     },
     {
