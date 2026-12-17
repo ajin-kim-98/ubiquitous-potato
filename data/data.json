@@ -1,13 +1,42 @@
 {
-  "updated": "2026-12-18T00:46+09:00",
+  "updated": "2026-12-18T05:03+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-1e0b665522",
+      "source": "뉴스",
+      "title": "[노트북 너머] K-팹리스의 다음 고객은 누구인가",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wRGtSYng1aWJrVjhLR0pjaG5YcTRDaTRrZ3pVSkZ5dm55OFVMdHRqLTRDUHJRbS1UQUdabEM5czRReENNYXZ0VzlISWFIZ0JnZjMyb0Vna3BKYjdLR2ctOFpoT0tXUnFweDVIRWlB?oc=5",
+      "published": "2026-12-18T05:00+09:00",
+      "collected": "2026-12-18T05:03+09:00"
+    },
+    {
+      "id": "gn-7757b1d63d",
+      "source": "뉴스",
+      "title": "Mistral 5 Nano vs Gemma 4 12B: 노트북용 모델일까, 아니면 H100일까?",
+      "shop": "OrcaRouter",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tZDRqLXhHbUZ4NmNEaEU1dXZmcTJwNHVHSXhWSG1ZWThwdm9VcTN0SF9GWkJmSGRibWZpZTFXMWE4WVFtZlREaWZjRy1rdVZ1emNnbEw1bTJYOFpobG0wQXY0SnZfOE8wam44VkJvdUU?oc=5",
+      "published": "2026-12-18T02:01+09:00",
+      "collected": "2026-12-18T05:03+09:00"
+    },
     {
       "id": "pp-1ec090895a",
       "source": "뽐뿌",
@@ -153,6 +182,18 @@
       "collected": "2026-12-18T00:46+09:00"
     },
     {
+      "id": "gn-fb0410830c",
+      "source": "뉴스",
+      "title": "스포티파이, 내 오디오 올려 폰·노트북·TV서 듣는다…10명 공유돼도 수익화는 안 된다",
+      "shop": "위키트리",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vTzByV3pkcEFSbUdISlZuUnFRN3hwNE9Ea1NfSzZkaTVqRVU3bF9oN1p3ZGNxWnRVWlk3SThmNS10RW1VVUxrb0x4VVBhbUVXb25XVFJ3?oc=5",
+      "published": "2026-12-18T00:05+09:00",
+      "collected": "2026-12-18T05:03+09:00"
+    },
+    {
       "id": "gn-8a3b0a953c",
       "source": "뉴스",
       "title": "군포시, (주)이마트 산본점·아이메디컴(주) 등 성금품 기탁받아",
@@ -213,6 +254,18 @@
       "collected": "2026-12-18T00:46+09:00"
     },
     {
+      "id": "gn-0bb1899b04",
+      "source": "뉴스",
+      "title": "쿠팡이츠 장보기, 노브랜드 156곳 입점…이마트 계열 라인업 확대",
+      "shop": "뉴스웍스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WNTM0cUkxcHlsdnRrMFBuc0RsRDRhQUpwTVFFQVlNZVI5cUxka0lWTkhCcjlSa1U4dXd5MEdiZE14NnYtSUs3OFROS01rb0lOUWM4Wm0yZXBBQUxZWjFIWl9pQ2REa3p4Y3NMa3NFY9IBc0FVX3lxTFA0UWRYRTA5TG8wc3hfSDdpWGJNTGtmbGtIdTFGTUdmS3FIZVNhb2VUWnhYRndjdG9UcGVGclEyWjg0N05UaFNadEZMUjItNW9NRTRDdUg3cE1BaUJFUW9NakRlSmxONEFXbl83aU5ZcEFPVnc?oc=5",
+      "published": "2026-12-17T23:00+09:00",
+      "collected": "2026-12-18T05:03+09:00"
+    },
+    {
       "id": "gn-8309bc2e6e",
       "source": "뉴스",
       "title": "디엔 메이 산(Dien May Xanh)과 HP가 노트북 구매 경험 향상을 위한 협력 계약을 체결했습니다.",
@@ -235,6 +288,18 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VdlBwWUtHVmNTbjF6Q0V6S0pQSU0yWjdfeVlkZTNla19lUkwtcXlRUzBIMVFWVGp3bEFhaEgxdC1RVW9GbjZ1SjJvUHVzc0xuUnFwbmtYWS04SEJLSFB6ZzZ1dTY4VVpVZzRYNkxn?oc=5",
       "published": "2026-12-17T21:57+09:00",
       "collected": "2026-12-18T00:46+09:00"
+    },
+    {
+      "id": "gn-d0dd89ab6b",
+      "source": "뉴스",
+      "title": "이마트, 이달에만 점포 3곳 개점…'스타필드' 결합해 오프라인 확장",
+      "shop": "뉴스웍스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pOU5SbUppZzRValFjV3dfOEFHeGlXVVJJcF9TaWxPVnh5SG5nYkV0Qi13RHk2bXl6RGtSMU5aR0hQT3RHRkw4eTMwcU5vUFFPNy1NNXJmbGZsU2h0R3RnancySnBzOTlxekxnV25fRdIBc0FVX3lxTE0yTU9hMjVYeW1mcjZsSkJCNHVCQ3VlOTJBcDZkYU5DQXcxSUkwRy1vRlhBc1ZRNVVEQXVlUHJlSm1VMWdENWRJdlBLTkhQUEoyNFNQSkUyVDhBWXNhNmFnbHluQTkzQW00M3RSa2NiMmhTNHc?oc=5",
+      "published": "2026-12-17T21:17+09:00",
+      "collected": "2026-12-18T05:03+09:00"
     },
     {
       "id": "gn-87f5cb0bfb",
@@ -585,6 +650,18 @@
       "collected": "2026-12-17T18:02+09:00"
     },
     {
+      "id": "gn-088d38ce2c",
+      "source": "뉴스",
+      "title": "사무용 무소음 마우스 추천 TOP 10…엑셀 작업엔 M650, 노트북엔 M240",
+      "shop": "게임인",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hWENsb0Vick0wZmVHY0gxS3JWS08xQ0Z4NENHcExtSXhybW5aelB2RTJfU0Y5dDFIbmFFOS02d2liM1ZpRVV6bUwwMk1SRjdlY1RzMEdrWGg4MV9XMXpKaFJyb2dPYU80alE?oc=5",
+      "published": "2026-12-17T16:49+09:00",
+      "collected": "2026-12-18T05:03+09:00"
+    },
+    {
       "id": "gn-b9e5f02a44",
       "source": "뉴스",
       "title": "이마트, 11월 매출 제자리걸음···할인점 부진 속 트레이더스가 버팀목",
@@ -657,16 +734,16 @@
       "collected": "2026-12-17T18:02+09:00"
     },
     {
-      "id": "gn-9b29146508",
+      "id": "gn-6270aa3f6d",
       "source": "뉴스",
       "title": "좋은 호텔인지 알려면 객실 비품부터 보라… 바이레도·다이슨·발뮤다를 갖춘 천안 엣스테이",
-      "shop": "한국IT산업뉴스",
+      "shop": "패트론타임스",
       "price": "",
       "category": "다이슨",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZFFWVlpsQ0UxRnhyWFdwR0I4a3ZnLTloZmg5SklrMmRJaUJ1SVl5QzUwRlFFa09MXzJHUHJ0b2RrdHRoYXJVNDJYUVdqdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQWxSRU1Pa1VBOHUxQUdzMDVFVWJObDhIeXNFQ0RNVW9yUk5tcXpzWkgtVXVPd0NUS0E2dnFoQUpHYm1tLWpXY21odmRkMDFFTnFv?oc=5",
       "published": "2026-12-17T16:11+09:00",
-      "collected": "2026-12-18T00:46+09:00"
+      "collected": "2026-12-18T05:03+09:00"
     },
     {
       "id": "gn-e93532301a",
@@ -919,30 +996,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82VFgtaklvYzJCdk1Ia2twbmwwRDJWUkZBVU9vdjA2dGZsU0NOOUlNOTAwSXBYUGVvQ2NhV29XN0E1cDJYdTJnXzdFOUk4eHc3VVQ2bEY0VFY0c2Rta04wOGowM0VPcUNKRUhvNQ?oc=5",
       "published": "2026-12-17T14:31+09:00",
       "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "gn-186da6573f",
-      "source": "뉴스",
-      "title": "이마트 '와우샵' 초저가 상품에 G마켓 '스타배송' 결합...온오프라인 시너지 확대",
-      "shop": "월요신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSVc3ck5xQzNQTzlTSmZ3TkxFYUV6d2NOWXZ2V2lCT2VDN3lZZWJKMmhjYzFlZkUxaDY1ZHY0NHJIblduWU1wX3I1b0xNckxIMWVBNVBTeGg2QWE0LTI1bkdPWVBob2sxUkE?oc=5",
-      "published": "2026-12-17T14:25+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "gn-86213b5802",
-      "source": "뉴스",
-      "title": "군포시, (주)이마트 산본점·아이메디컴(주)·(주)휴네시온·(주)다원에스아이에서 이웃돕기 성금·품 기탁받아",
-      "shop": "경기헤럴드",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tTlJEdlV4cWdmbDhOSmI3NklleGFiTVpNczdaUWdlREE4YmJtZG96cE9Pc2hsU2ttd25iMVJ5VzBtY3ZSSF9yQkhqeWtOdFRKNHdB?oc=5",
-      "published": "2026-12-17T14:19+09:00",
-      "collected": "2026-12-18T00:46+09:00"
     },
     {
       "id": "gn-99f4b73d62",
@@ -1230,54 +1283,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757144",
       "published": "2026-12-17T11:13+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "gn-138cdfbcad",
-      "source": "뉴스",
-      "title": "[AI 활용팁] 제미나이 노트북으로 수업 노트를 오디오 다큐로 바꾸기",
-      "shop": "AI 매터스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqcFl0ZHBKb1NXMVRfSUo2QkRiOFJvMHZLMXRGVkpJdTMzNExoTE1DNjdOR0VlVE1iRlA4QURNbEM4cE9HQzBLV3VmVTlYbzQ?oc=5",
-      "published": "2026-12-17T10:48+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "gn-3c8aef53cf",
-      "source": "뉴스",
-      "title": "한양대서 노트북으로 ‘진짜 양자컴퓨터’ 돌려봤다...GPU-QPU 하이브리드 실습 교육 열려",
-      "shop": "교수신문",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mdnZEM18xdU92SlNSc0ZNWFJLWTRxZXlBNFBYcC1pZFVTN2NzUWN6STQ4UWRFZUhEN0xLZm0ydC03YWZCbDlFa01GOXROVVIxX2lwRS05bFI3azlBNTlVT3NXRmg0ZEE?oc=5",
-      "published": "2026-12-17T10:27+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "gn-837f8dc9ee",
-      "source": "뉴스",
-      "title": "전주병원·호성전주병원 '2026 송년의 밤'…우수부서·영경인·특별공로상 시상",
-      "shop": "프레시안",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03Qm1ZOXRfU0EyaDZ4ZnNVX1JtQmo5cUlfWlJjdHRvNDdJaHZlM3JHd181Y2RwTVpWSDBqUHZtMXlVNkdhWmdYcEhlWnM1YWx1VlZNc3FLZEl2QTUtY1JieEhETkVJX2dONXc4?oc=5",
-      "published": "2026-12-17T10:06+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "gn-210bb331ed",
-      "source": "뉴스",
-      "title": "AMD 젠6 '메두사 포인트' 노트북, 효율 20~50% 개선 전망",
-      "shop": "디지털포커스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tWEEydW1fbDFWNlpMYU9SLTVzLW93emhsU0drUFViQXF4Q0NNUE5tMUdFc1l0QXgwUnJlR2ZXVjJsek9BN1EyX0Z1V1ppVFlNbjgtZUFfSkZ5RXNzS2hSaXpTX3Q4WFM1dzFmMEJXU1c?oc=5",
-      "published": "2026-12-17T09:52+09:00",
       "collected": "2026-12-17T11:49+09:00"
     },
     {
