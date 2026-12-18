@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:10+09:00",
+  "updated": "2026-12-19T08:45+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,42 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-2f197ea545",
+      "source": "뉴스",
+      "title": "[주말 장보기] 이마트 방어회 반값·롯데마트 한우 50% 할인…크리스마스 선물 행사도 풍성",
+      "shop": "키즈맘",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UmREWTF1amNZQm8xU0syOUtGd0RBTW1jUElSby1HTW1jM05MZFF0djJDZmdOVWFGUWExaExBeGU4dl9VNHdNN3k1dWxJdVlWb1JLV0RteUUxX2F6M1phbTl2d2xqc0dW?oc=5",
+      "published": "2026-12-19T08:34+09:00",
+      "collected": "2026-12-19T08:45+09:00"
+    },
+    {
+      "id": "gn-b3dfd14944",
+      "source": "뉴스",
+      "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+      "shop": "지디넷코리아",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hSjgyenQ2a1JsQW93VURWSElROG1MbzJnbFJOeWZrbEVtZHVqRGw4T2NpdUdMQmJfYV9GUUdKYlZINU1CeHJPeXZ0YWF4NXRTbUFlUjZB?oc=5",
+      "published": "2026-12-19T08:21+09:00",
+      "collected": "2026-12-19T08:45+09:00"
+    },
+    {
+      "id": "pp-730ad06252",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 쿤달 네이처 샴푸 500ml 2개 (11,900원/무료)",
+      "shop": "오늘의집",
+      "price": "11,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757551",
+      "published": "2026-12-19T08:18+09:00",
+      "collected": "2026-12-19T08:45+09:00"
+    },
     {
       "id": "pp-960d3ec20d",
       "source": "뽐뿌",
@@ -19,6 +55,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757550",
       "published": "2026-12-19T02:01+09:00",
       "collected": "2026-12-19T05:10+09:00"
+    },
+    {
+      "id": "gn-2788ea991a",
+      "source": "뉴스",
+      "title": "애호가들은 노트북을 데스크톱 대체용으로 사용할 때의 주요 단점을 파악했습니다.",
+      "shop": "GameGPU",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmpjZmhsZWpkZ2NfZkNYMjk4NWRWdUl5cC1NSEdkakQ3V09MeVQxalhKMW9rdEhSMWJpTmxVRVlzbnFXV1IycHd2WE9EYy1FUXdoV2pZbXZjZFNVcU43aDVjd19pU0xWbzZHZEFaMXlzWW5yQkhhdTJkM2ZWMGdVSDk2Q1o0YzVDaHllQnBKU094ekdFNzNEUWdYdTBQQWhmVjBvVkNHX28zdmtDZ1lETl9DNi0xZTNW?oc=5",
+      "published": "2026-12-19T01:56+09:00",
+      "collected": "2026-12-19T00:42+09:00"
     },
     {
       "id": "pp-bbb85eeb34",
@@ -237,16 +285,16 @@
       "collected": "2026-12-19T00:42+09:00"
     },
     {
-      "id": "gn-2788ea991a",
+      "id": "gn-7dbabb8b0e",
       "source": "뉴스",
-      "title": "애호가들은 노트북을 데스크톱 대체용으로 사용할 때의 주요 단점을 파악했습니다.",
-      "shop": "GameGPU",
+      "title": "이마트 제주점, ‘사랑담음 김장김치 나눔행사’ 원도심 이웃 온기 전해",
+      "shop": "제주환경일보",
       "price": "",
-      "category": "노트북",
+      "category": "이마트",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmpjZmhsZWpkZ2NfZkNYMjk4NWRWdUl5cC1NSEdkakQ3V09MeVQxalhKMW9rdEhSMWJpTmxVRVlzbnFXV1IycHd2WE9EYy1FUXdoV2pZbXZjZFNVcU43aDVjd19pU0xWbzZHZEFaMXlzWW5yQkhhdTJkM2ZWMGdVSDk2Q1o0YzVDaHllQnBKU094ekdFNzNEUWdYdTBQQWhmVjBvVkNHX28zdmtDZ1lETl9DNi0xZTNW?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SM1F6OEtscEtGYUg0VWI4M2g2RERkOERadk1fb0ZqcW5RbzhxV0NXN1M4bGwtM3JRQ09XQ2ZEYzlvU2FNWEJiU0NudHktRFNRd0lTaDBETm9BQk45eGhKVXNoRlhJbV94?oc=5",
       "published": "2026-12-18T23:18+09:00",
-      "collected": "2026-12-19T00:42+09:00"
+      "collected": "2026-12-19T08:45+09:00"
     },
     {
       "id": "pp-c497087e01",
@@ -282,18 +330,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MZDBXMVpvWGg0bVBHZEUxMXAxZ3RHYW9CczNQQ0k4QlBMTTRrMXd6cGYtd0E4cEFBVVJBQkN2cEE1Y3l1SzFkeDNjLTBndi1wQV8tdmhwN0FLWk9hY0RuLUp5NWtmVGlo0gFuQVVfeXFMUF9DZlRNY1V1WWZ6MDBwMU9aYndpRWRIOTBsVXFscjdGUkJxOEtMS0k2Q2NxTERhTkU4SU9iN1A1M3FzRm52Y3Y5QjFNcG5qQVl3WkdxWVctQmxRX2g4M294a1ByMlNQaS05LXdtSUE?oc=5",
       "published": "2026-12-18T20:51+09:00",
-      "collected": "2026-12-19T00:42+09:00"
-    },
-    {
-      "id": "gn-d72c3a1ee6",
-      "source": "뉴스",
-      "title": "이마트 제주점, ‘사랑담음 김장김치 나눔행사’로 원도심 이웃에 온기 전해",
-      "shop": "지금제주",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1dl9adUpQa2FSdWItX1owQWVRbWx2d29TOXo2d1RYU3dVTU1VampuaENtenV4RGdjWUd4YUFkZGVpUS1SbUdMbzl6dUMtNnljVkdxUFh5aXN2OEpSdlRNQjZHSHNKbnlSaTdZc3RB?oc=5",
-      "published": "2026-12-18T19:49+09:00",
       "collected": "2026-12-19T00:42+09:00"
     },
     {
@@ -1125,18 +1161,6 @@
       "collected": "2026-12-18T08:35+09:00"
     },
     {
-      "id": "gn-7dc676ecaa",
-      "source": "뉴스",
-      "title": "G마켓, 이마트 초저가 '와우샵' 입점…스타배송으로 배송 경쟁력 강화",
-      "shop": "더퍼블릭",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82TjkwazdUaENZOUE3NXNGMkVWeTkxc2hQMy12REhzd0pVcXAtTE1fOVJmakZHUmVVd1dUb0poUHJDREZVc3FMYjV1RVdobkVxdXRtRXY1dVVQcEFyZlZVUXFZZ0xqQmNlUDdn0gFvQVVfeXFMTXFpSWFzNEszaERleWN1R0NMeHkwSVlrcWFZWEFHcjNLYlB4c3llQzZ4M280Q3p2RnBiQVc3Z1haRnNXU0N6ajFGZWcxTi1CZ1BFV1hyU2ZxSV8xNE1kajNFcDFMOFBxVjhCVFIxTi1v?oc=5",
-      "published": "2026-12-18T08:18+09:00",
-      "collected": "2026-12-18T08:35+09:00"
-    },
-    {
       "id": "pp-0e945bd29b",
       "source": "뽐뿌",
       "title": "[종근당건강몰]락토핏 코어 360일분+30포 외 아임비타 이뮨샷 모니모링크(39,548원/무료)",
@@ -1770,18 +1794,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyTjQzU1doWWlMWjhVZGdKbkRYbW1lV2FlMlZlOWhjVy00Njk3d0lzNDMyWmFqeDlUY1pSMUYyR1ZhNEJUeHFpNFVTbXhkd2s5TUlCWDZBRlhER1d3ODY2S1ZicmxPbzVZbVo0?oc=5",
       "published": "2026-12-17T16:05+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "gn-5b4648f64e",
-      "source": "뉴스",
-      "title": "포항시민이 뽑은 2026년 최고 뉴스는 ‘AI 데이터센터 착공’",
-      "shop": "프레시안",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuY2k4V0VkdTZpQU9kd2Y4U2lFVXkyNDBqc3hPR2xmcGdKY3BQRXFuM25nLXBGUWtreTNLZWRNWExnNEtFYzBRbGgtS2RVQU9rdWlHY204TDdiY0d0TnNDeEFXeHJ4Y0RTY3dV?oc=5",
-      "published": "2026-12-17T15:46+09:00",
       "collected": "2026-12-17T18:02+09:00"
     },
     {
@@ -4578,18 +4590,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754721",
       "published": "2026-12-07T21:42+09:00",
-      "collected": "2026-12-07T22:07+09:00"
-    },
-    {
-      "id": "pp-c71a27e8a0",
-      "source": "뽐뿌",
-      "title": "[지마켓]스파클30병(11710원/무료)",
-      "shop": "지마켓",
-      "price": "11710원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754720",
-      "published": "2026-12-07T21:23+09:00",
       "collected": "2026-12-07T22:07+09:00"
     },
     {
