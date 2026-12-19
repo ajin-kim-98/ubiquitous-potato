@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:56+09:00",
+  "updated": "2026-12-20T07:02+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,11 +8,47 @@
   ],
   "errors": [
     {
-      "source": "뉴스: 이마트",
-      "message": "HTTP Error 429: Too Many Requests"
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
     }
   ],
   "items": [
+    {
+      "id": "gn-fbcbf75179",
+      "source": "뉴스",
+      "title": "[Why] 5년 전 성수동 사옥까지 팔았던 이마트… 다시 부동산에 1조원 투자하는 이유는",
+      "shop": "Chosunbiz",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObERIdnBKb0M3a1NrOXlFMW1CLVlCNjUtcXlWLUs3SW5uSHRyZ0piVEltc3pYQ0JnU1hHb2VGd0owWWoyUzNVdWR5RXVYdjV2UkxwbXp3M0IzUzJBNWtFdmFlUG1Ec3NZTU52UVpPREpKT2ZuUzlPaW9vQWk1RGh4QTN1ZHNLNjdpcnfSAZ4BQVVfeXFMUDhQQTZIQ2NEVkNDanc1NmU2eG5xeEtCcXBQOEhOdjl6UzZTTVI1cEY0a202anhkejRlZmNqR0ZoaVA4cWN2aDBiaTYyM2tMZ3dHb0hQN0ZhYlAyZ0h3UHNzQUdodS1kbF96RkdoR0J4UFk4YlJmOFZjTWJtcWY1VFlJY2ttemExeWxpVHlhdDU2YzNibFhmazRKMjJZOXc?oc=5",
+      "published": "2026-12-20T06:00+09:00",
+      "collected": "2026-12-20T07:02+09:00"
+    },
+    {
+      "id": "gn-3ad4618493",
+      "source": "뉴스",
+      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 20일(일) 대형마트 영업하나?",
+      "shop": "한국강사신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQ3R0S1NUUGFLd3JoQ0RjdjREaU1NNkVmVGk3ZTlfcTB4U3VUNEhFdW5TMUF6NGM0N1dkZ2ZldXo2dzJWVFgxbWI0cUNYbzFjMHg4SHBOOVJCZVF2b0V1Zmc5SW9zbGdfT21zMFRYVjg?oc=5",
+      "published": "2026-12-20T05:57+09:00",
+      "collected": "2026-12-20T07:02+09:00"
+    },
+    {
+      "id": "gn-1605c44010",
+      "source": "뉴스",
+      "title": "인텔 노바 레이크는 팬서 레이크 대비 NPU 성능이 40% 향상되었습니다.",
+      "shop": "GameGPU",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTjB4alFNZXBsQWJBdjlQQmk1U2N2OG9QeWFKVVlmVWFSZEdyZGNJcHNLUF80Xy1PV3RmSVZHN2Q3bkJYUnVIVmFnSGxXT3RiX3RvS2FCNnlGa0pKa3FIU3ZtSUlzVG5HZFVCRGdYdktsb3FJcm9QR1VSVnRNRVBtQ2xIM0ZUVUNpaFZVWW9feC16SURpVURuejhNazN3ZGlOekZ0eVctYXkzMGdOY1NEbkRuVnF2R0hpakZCLTFLNzg2VmhU?oc=5",
+      "published": "2026-12-20T04:08+09:00",
+      "collected": "2026-12-20T07:02+09:00"
+    },
     {
       "id": "pp-6658e6bf84",
       "source": "뽐뿌",
@@ -144,6 +180,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757665",
       "published": "2026-12-20T00:03+09:00",
       "collected": "2026-12-20T03:56+09:00"
+    },
+    {
+      "id": "gn-1702727443",
+      "source": "뉴스",
+      "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '설 선물 준비'",
+      "shop": "bnt뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kdlhyWEJfSnBCaFluQ2h2VlFSNUF2OWFHTnlnWm5FR2RVN19LN2hRcDZncGRkbTRHLWk0WEJMa2lIblNERUNYZEx5TkpVSmpmZzZoU2h3eW0xbms5VTVmZjBhQk0?oc=5",
+      "published": "2026-12-20T00:01+09:00",
+      "collected": "2026-12-20T07:02+09:00"
     },
     {
       "id": "pp-bfc33b5ffe",
@@ -1118,18 +1166,6 @@
       "collected": "2026-12-19T00:42+09:00"
     },
     {
-      "id": "gn-ff8b5fd151",
-      "source": "뉴스",
-      "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '설 선물 할인전'",
-      "shop": "bnt뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UalNMemhjOWNTQ1FfRXlmSzNhVXV1Tm9BR2lCbDBNNXZ2Q0cyTndWT19XVFZBTzk0QVZ2anZZZkdtM0FIQlkzVkVLZVBOVElmZEg1aGUtWHN1Z0hZUE83ckhrcjM?oc=5",
-      "published": "2026-12-19T00:01+09:00",
-      "collected": "2026-12-19T00:42+09:00"
-    },
-    {
       "id": "pp-72b903fd12",
       "source": "뽐뿌",
       "title": "[지마켓] 와이 액체세제 2.5L x 4개 (6,590원/무료)",
@@ -1826,18 +1862,6 @@
       "collected": "2026-12-18T11:44+09:00"
     },
     {
-      "id": "gn-d45e8448dd",
-      "source": "뉴스",
-      "title": "포항스틸러스-이마트, 15년째 지역사회에 온기 전하는 ‘희망나눔’ 실천",
-      "shop": "프레시안",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9neEJGQ2x2N3QwYllCRnVKVHJWdDROakQwWFozY2xnSWhPdEFPd2gtR2NoYklkcmRhY1F3QTRnRWUyTjZzdzVYd2JoZGFmVDQtSGdkZHBvRG1hSDNadGhwQmg4T2dQa09qWllz?oc=5",
-      "published": "2026-12-18T10:52+09:00",
-      "collected": "2026-12-18T11:44+09:00"
-    },
-    {
       "id": "pp-80ef80e19e",
       "source": "뽐뿌",
       "title": "[네이버] JHP 아르간 헤어오일 120ml 8,800원 외 다양 (8,800원/무배)",
@@ -1871,18 +1895,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757382",
       "published": "2026-12-18T10:45+09:00",
-      "collected": "2026-12-18T11:44+09:00"
-    },
-    {
-      "id": "gn-c6b4619803",
-      "source": "뉴스",
-      "title": "[기획] 이마트24, 수익성 위한 ‘'내실 우선’...매출 반등 관건",
-      "shop": "더리브스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rQkhYWG9jM216Q1ZzY3NTeGljNDdscC16MVVIak9NVmExZmppVlY3YzhRUkRJejRqNTVfUkNYeHEteGh2YTNKbkd3OW43dlhDYlJfS096dkctbEFuQlJ1RmNiZHFtMVIxb2t3?oc=5",
-      "published": "2026-12-18T10:30+09:00",
       "collected": "2026-12-18T11:44+09:00"
     },
     {
@@ -2315,18 +2327,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUF9DZUMwbmV4bV9CWXhHUkEtMFJTa2FxYnI4dXczOFJEVFJwTG1reTZ6dk1mcXJCQUg5X0tWMWxNVEVwTGxJNlRoR0x5RGRjNmUwUnQ3ZG15aEgtcVR4SXJzZEJPMFdrUlZWTTVVZTY3TTVaVWRkTmZobHpPc0xWdUlYS0l3SFF4aWkzSnZteXRab1FBSG9J?oc=5",
       "published": "2026-12-17T22:34+09:00",
-      "collected": "2026-12-18T00:46+09:00"
-    },
-    {
-      "id": "gn-ec7cab2969",
-      "source": "뉴스",
-      "title": "Noema-1.5 대 Granite 4.2 3B: 27B 에이전트 대 노트북용 3B",
-      "shop": "OrcaRouter",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VdlBwWUtHVmNTbjF6Q0V6S0pQSU0yWjdfeVlkZTNla19lUkwtcXlRUzBIMVFWVGp3bEFhaEgxdC1RVW9GbjZ1SjJvUHVzc0xuUnFwbmtYWS04SEJLSFB6ZzZ1dTY4VVpVZzRYNkxn?oc=5",
-      "published": "2026-12-17T21:57+09:00",
       "collected": "2026-12-18T00:46+09:00"
     },
     {
