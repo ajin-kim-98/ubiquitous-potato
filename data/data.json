@@ -1,13 +1,282 @@
 {
-  "updated": "2026-12-20T15:11+09:00",
+  "updated": "2026-12-20T21:41+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-b99b98e9b4",
+      "source": "뉴스",
+      "title": "LG전자, 16형 노트북 ‘1kg 벽’ 깼다… 990g 그램 프로 CES서 공개",
+      "shop": "비즈트리뷴",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sZVVDQ05SRFBlZ3U4WWJNMFQyVTgzWGxGTENOa1hrU0g0dGZmQTdId3Vtczl4WUZSQjYtMzJCQTBxMlhMaU1JQTgxMlBZNE90WlhHV05aVFJMQXRYUTZiVFozdWp0Q2t3X0IzQkZ3S0U?oc=5",
+      "published": "2026-12-20T20:57+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-d0c06b8069",
+      "source": "뉴스",
+      "title": "[노트북] 구조 현장에서 사망 현장으로 바뀌는 순간",
+      "shop": "경인일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WbTB4SzEyWFp1TzF5Q05zajJZVU51blFTVl93Zmw3Wmp5M0Y4U2xBNExBQVotWnZrYlBJLUZxb29xYXpudzdBR04xMEltcHFPT3c?oc=5",
+      "published": "2026-12-20T20:53+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-5768b066a3",
+      "source": "뉴스",
+      "title": "[CES 2027] LG전자, 990g 초경량 16형 대화면 '2027 LG 그램 프로' 공개",
+      "shop": "파이낸셜신문",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaVVISU4xdGFRZWRxQ0VSNWJid2pDS0xuTFRZN0NSQ1RCMXNaVE5wV3hPSlI3aGFKT2N6bjlRSE8tQmt1T2xTUk1aM2FEczFBcF9DbWktcF95SFFXQlluUUtfZDQ0dmFmMVYw?oc=5",
+      "published": "2026-12-20T20:44+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-08f55f72e9",
+      "source": "뉴스",
+      "title": "류재철의 LG전자, '990g' 16인치 노트북…'LG 그램 프로' 내달 출시",
+      "shop": "팍스경제TV",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RWVAtQWZ5Y0hWbkd5MHg3b1lsbGM1bzRmVUc1RjhScDgzN2trMU91OGE3MzJxanR5NFhSX25HOE53emJ4UHFBbk9uZHRGZGFGQnZuUHZzMWdma0x3U3EwWjVvSE9tMWM?oc=5",
+      "published": "2026-12-20T20:37+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-753bf9ab34",
+      "source": "뉴스",
+      "title": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 AI도 탑재",
+      "shop": "이코노뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBST0F6dEsyQmpPRG5uOFZaZ1RGM0p5bk1xcERKb1lfWVV0WmZNZThUd3FBdTNCdjBqamk2aGNybEs3S1lfQ2RNcmhhU3F3eW1mSTdtcG95X2ppR3ZxTUxOYnNaQnhYLVNWcnFaYWFjbw?oc=5",
+      "published": "2026-12-20T19:20+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-dc30910a61",
+      "source": "뉴스",
+      "title": "스타벅스, 실적 고꾸라져도 배당은 ‘그대로’…3분기 이마트에 389억원",
+      "shop": "한겨레",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WY1lGcW5hZTFZLXV1SXdzSVM5NGpJS25jOS1YTFJCN3dnUUYxY3ZtaWFHdXhiQkljNVpSUFdYdks5Z3lLTFVMMHFKSnlOLVVaZEVkRlB4ZkZxNDJxN19NZ2VmdnlqOWxWMGc?oc=5",
+      "published": "2026-12-20T19:05+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-323d76f4f1",
+      "source": "뉴스",
+      "title": "LG, 40.6㎝ 노트북 '1㎏ 벽' 깼다",
+      "shop": "파이낸셜뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVnJJME1lbHZuazZwUndseU1wem9LaUdzOEhjamg5MmRrRVo2OHpBQmZkczlCWHotOEV1SUh0QW9CNDdUU1ljb1Q0SDh2QnJSMHE2WjNmSENsdw?oc=5",
+      "published": "2026-12-20T18:25+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-6ddeed3c2a",
+      "source": "뉴스",
+      "title": "LG전자, 990g 초경량 16형 ‘그램 프로’ 공개⋯'대화면 1kg 벽 깼다'",
+      "shop": "엠투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ejBvUm9wOUtzc2xTUXVHRkpSNktJMVR2RzFxQTlSUHU2R2lrVjR4NEhYVE1qT2xaODVrLTdpdzVMNEJqNXc4VlNfVGh0ZFZyUTNkR0g1TzhIb01tbzBXY3ByQmlJTXhqOFowR2RSSQ?oc=5",
+      "published": "2026-12-20T18:10+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-08a733cd59",
+      "source": "뉴스",
+      "title": "LG전자, 990g 대화면 노트북 공개…온디바이스 AI 강화한 2027년형 그램 프로",
+      "shop": "인공지능신문",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUEkxZ3RXc29GOElwOUxCaHU4bXEwNzdHU1ZULXZldmNSbzJmVXlkdHo4V25lTzZrN0hxWWNMakt2b2pFRktRQ09PRVNER0dwTEFEWTE1c3JSeW5uMWRPV0k2WE44Nnc?oc=5",
+      "published": "2026-12-20T18:04+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-99f936dc20",
+      "source": "뉴스",
+      "title": "‘LG 그램 프로’ 16인치도 1㎏ 아래로",
+      "shop": "서울경제",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYVHNfNnRDS0tfWEs1d2ZPdERmV284M3EwLW41U2d5V01HRGtzRGIwRURpUFBRMFZqU05mRThwOWZFbVBPUXA4ckU4ampzYW83UnfSAVNBVV95cUxNS0dkR0NQRFlaYnZHdWN3cno4UHVsMVFDNkdEVVJya0pLM1ZiWWFLVkgxeHhqUkIxam9TNUJpVWtES2VxUVRpbnZXSjVyMEdlR1dQUQ?oc=5",
+      "published": "2026-12-20T17:55+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-2badfdbb25",
+      "source": "뉴스",
+      "title": "“16인치가 990g” …LG전자, 새 ‘그램 프로’ 공개",
+      "shop": "스포츠동아",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91eXRUWWxWcXMzcmZrdVRhRGFxWk5zVWRwR0psRGQwNU5xRU9qQ0haX0FPWXIyWldPUGVJRVhjT2I4Sm5hc3NyNms5cEIwdFd0T2FyUlhYMklEdURhVWdKRW82SW83X0YtWHdyXw?oc=5",
+      "published": "2026-12-20T16:29+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-75f61087ba",
+      "source": "뉴스",
+      "title": "샤브샤브 먹고 애플워치·다이슨 응모…올웨이즈샤브 연말 이벤트",
+      "shop": "신아일보",
+      "price": "",
+      "category": "다이슨",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxakZHd05RMjIwdFBMdThJM3hmUlhlLXlOTVFWczJ2Wl9kSTkyXzB5UERTX2RmOFNyVFdxZzFBLVFUSFBEbWJCdDVYNC1JemJBUTdUdnVYM05aMFJSZGNIUVdEWEpjbjByUTM0VEpHd0s?oc=5",
+      "published": "2026-12-20T16:10+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-f21bba826d",
+      "source": "뉴스",
+      "title": "이마트24 '올라잇택배' 이용 건수 38%↑…균일가 전략 통했다",
+      "shop": "아이뉴스24",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBQWxhdFZSNjRUQ3BOX0wwS3BVRy1sNlBUR3Zjcl9uOTRieWlqVUIyNkFHTjBhVy04aHZldk9lVzZ6MVR4VG45dnFXWQ?oc=5",
+      "published": "2026-12-20T16:07+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-1e20166b0b",
+      "source": "뉴스",
+      "title": "이 가격이 진짜?…이마트 33주년 특별 기획에 최대 40% 할인하는 '이 식품'",
+      "shop": "위키트리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWnY3R2JlaTlRdVJ6amU4aTJFQjVEZmMwcldsMUpocjQ4VDdlM2FDTnB3THp3RENpUlRfODB6dnhHaVNnSExqcmlQWFgtd181b083aGRR?oc=5",
+      "published": "2026-12-20T16:01+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-6b1e353358",
+      "source": "뉴스",
+      "title": "LG전자, 990g 초경량 노트북 CES 2027서 공개…16형 화면에 1kg 안 돼",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSY0hCckUxRU5DSFgxSU5CR1pURm4tZmJ1WTczbmhfQ0M1elZFN19TOWZZXzVxM0E4ODJ2aWgxR2oyVEpjcjc2NEhuRQ?oc=5",
+      "published": "2026-12-20T15:59+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-f67eb2a8b3",
+      "source": "뉴스",
+      "title": "수능 끝나자 ‘최애’ 팝업으로…옷·노트북 넘어 취향에 지갑 연다",
+      "shop": "매일경제",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHM0w2Z0R5Ujd4bGJtVlM3RS04NVZ6c0piblYzVXNTWHFUZHM3ekNNS0l4MHdDeHZ3X1U2YVA2LW8wZ2FPbkQ5eXotS2QwMTFKRmMxUm5R?oc=5",
+      "published": "2026-12-20T15:42+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-cb58984959",
+      "source": "뉴스",
+      "title": "택배도 올라잇, 요금은 3200원… 이마트24 2주차 이용 38% 늘었다",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QaDBCUEZRUi16Y3c2SF9HWVJmUGQ2cm9mZW9heWNNcm1wTm55Z0M1aDRjQmNHSmZldnhDanJhQm9SUjdzNS1IWWNGanFlQ2pjdVN4QjVFb0RicVFZSVBaQ1UzNTRFVm9lVHc?oc=5",
+      "published": "2026-12-20T15:33+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-e0c47033c7",
+      "source": "뉴스",
+      "title": "20kg 택배도 2500원⋯이마트24 ‘올라잇택배’ 이용 건수 38%↑",
+      "shop": "이투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yanRwQmppZERWYmpmNHRfM3JpVnE5d21kcTJrWkVOTXhyXy01aVJvbDFCQ1NNeEw2dl9hdDBNQnVxQWdnTS0wUkV4eHR0TXc3RV9FUg?oc=5",
+      "published": "2026-12-20T15:31+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-90e8a10322",
+      "source": "뉴스",
+      "title": "이마트24 올라잇택배 이용 급증…3200원 균일가 통했다",
+      "shop": "자본시장뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qb2ZqRm1oanpUZVNtdXo0WGdnNERRcGlBdnd5V2kzRjRzbS04SkVlYXdsQ2VjWlYtMDNPVjUteGlleUw2TUxJSjYtal9vSnI2T1V2RmU4SUEwRFktZzBIM0hYTm9Ca1Br?oc=5",
+      "published": "2026-12-20T15:30+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-dcc2cb8f46",
+      "source": "뉴스",
+      "title": "16형 화면에 990g… LG 그램 프로, 노트북 '1kg의 벽' 아래로",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOeTdycjMzcV9LWWRxV2Y0WlF2WUdCWF9wWFRXNHowNDFJUlpzdXdYWjBMbXp5a2JnRWNRWFRhZ0hBVVU0SEhKRVFMX2RrVnE0U3RpdlRjdG03WVowaHNXaG9oV1huZXVVYlE?oc=5",
+      "published": "2026-12-20T15:29+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-0089305dbc",
+      "source": "뉴스",
+      "title": "LG전자, 16형 노트북도 1kg 벽 깼다..초경량에 온디바이스 AI 더한 '그램 프로'",
+      "shop": "한국정경신문",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhUVBvZWZTNUpVWVJzMEhRVEJjMHpPT2hPOUVoRE0yYmFTMlZqcVhDZEFiSVhReUQ3ejRmeUxOM1VSc1ZNd2puQkJMb0kzWlZOWWc?oc=5",
+      "published": "2026-12-20T15:22+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
+      "id": "gn-5764173769",
+      "source": "뉴스",
+      "title": "“16형 노트북이 990g”…LG전자, CES 2027서 ‘1kg의 벽’ 깬 초경량 LG 그램 프로 공개",
+      "shop": "알파경제",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydnFoc05KMlQzV2xmYlRBeFdkOTZrdVByZmc4S0N2b1FCcjBMZGs3WnI0Zkx1ZDNsanJNbDlURjdfMmlyaWlLd3UteXBHS0tGR2x5SWhsNUZjR3BRdG1IbE5Qcl9PeENFdm9DaEZR?oc=5",
+      "published": "2026-12-20T15:05+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
     {
       "id": "gn-4d0e43ec1e",
       "source": "뉴스",
@@ -45,6 +314,18 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
+      "id": "gn-dd726307ca",
+      "source": "뉴스",
+      "title": "이마트24 ‘올라잇택배’ 인기 “고물가 시대, 택배비도 아낀다”",
+      "shop": "경향신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tdFV1VzBwRUJPZXZMR3o0Nm9HdXphR1B2T1NETUY1dmdMdElxZjNCY0UwWGhPVEtqem5XTWFLR0E2eWpTQjluUnhEVnFtaFZHcDBDWlc5TmVOZ9IBX0FVX3lxTE9HV0VNckdtOTQ1X0FyZjllR3J6ZmtjN2g1Z0J2anZUdXFraEM2ZXBfZk00ZDZTOFlpdW1ySEEzUUVpMmFuZC1MRHlVODZTaVVqbU5BOTBJLWVtQlJzMzRv?oc=5",
+      "published": "2026-12-20T14:58+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
       "id": "pp-dff3f01b7b",
       "source": "뽐뿌",
       "title": "[토스] 해담별 흑돼지 왕구이 1.2kg 2개 (13,900원/무료)",
@@ -55,6 +336,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757742",
       "published": "2026-12-20T14:51+09:00",
       "collected": "2026-12-20T15:11+09:00"
+    },
+    {
+      "id": "gn-83e8433357",
+      "source": "뉴스",
+      "title": "16인치 노트북 990g 시대…LG 그램 프로, 초경량 기준 바꿨다",
+      "shop": "굿모닝경제",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVVJrRzB6WEh2NUVzcHYyOHZHWkNJV0NRMzc3SXdIQ05RVGktT2ZZbGI1SzZvUWY1T1JKQUJoQnU3OWJteV84UVNJY2ExWkRrTnBIY0hRc1hrdnFKUE1DcW1wUEFlQUhYZ2kwWA?oc=5",
+      "published": "2026-12-20T14:49+09:00",
+      "collected": "2026-12-20T21:41+09:00"
     },
     {
       "id": "gn-ce65dc03f1",
@@ -96,7 +389,7 @@
       "id": "gn-f3c55a86ca",
       "source": "뉴스",
       "title": "[노트북을 열며] 대구 북구청에 날아든 ‘성가신 참새’ 한 마리",
-      "shop": "www.kyongbuk.co.kr",
+      "shop": "경북일보",
       "price": "",
       "category": "노트북",
       "summary": "",
@@ -165,6 +458,18 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
+      "id": "gn-e020316b02",
+      "source": "뉴스",
+      "title": "LG전자, 무게 990g으로 줄인 16인치 노트북 ‘그램 프로’ CES서 공개",
+      "shop": "조선일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQi0zZ2YtdldVSlN6cnBHaWVlTUpXc19SZ1BaQl9UQ1REbmZOS3lJb016eEtPdTFhTWo2em84dzlWMVh3cjFraE5UVWJaeWFoMVNoTGdlaE1FUUFJR014WmNUYW4xcGtwVVhsVC16c3p1MGpidDRib1d5RDNPX2tDWTY1Zw?oc=5",
+      "published": "2026-12-20T14:05+09:00",
+      "collected": "2026-12-20T15:11+09:00"
+    },
+    {
       "id": "pp-7ccc6d74ef",
       "source": "뽐뿌",
       "title": "[롯데온] 일월 엔틱 플라워 블루밍 온열매트 외 모음전 (22,320원/무배)",
@@ -201,18 +506,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-e020316b02",
-      "source": "뉴스",
-      "title": "LG전자, 무게 990g으로 줄인 16인치 노트북 ‘그램 프로’ CES서 공개",
-      "shop": "조선일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQi0zZ2YtdldVSlN6cnBHaWVlTUpXc19SZ1BaQl9UQ1REbmZOS3lJb016eEtPdTFhTWo2em84dzlWMVh3cjFraE5UVWJaeWFoMVNoTGdlaE1FUUFJR014WmNUYW4xcGtwVVhsVC16c3p1MGpidDRib1d5RDNPX2tDWTY1Zw?oc=5",
-      "published": "2026-12-20T13:52+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-6ecac25201",
       "source": "뉴스",
       "title": "\"고물가에 택배비 아낀다\"…이마트24 초저가 택배 이용 건수 38% 증가",
@@ -223,6 +516,18 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wM3ltd3ljcmY5cUNZWV94UFozMnhxSjNZMzRPcTkxN0xBWmlvbDZXQnI2YUhNYWwyYXVVSTZTRV81OXk5YWlfN3M1ZW1lMi1adnN2bjh1UTVaQQ?oc=5",
       "published": "2026-12-20T13:45+09:00",
       "collected": "2026-12-20T15:11+09:00"
+    },
+    {
+      "id": "gn-69dad3bd94",
+      "source": "뉴스",
+      "title": "[산업 뉴스브리핑] 990g 16형 노트북…LG전자, 2027년형 'LG 그램 프로' 공개",
+      "shop": "아시아타임즈",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNFJ4a1d2UC1qOHhmOWZZb2FFYXNZU1ZTc3k5VFhRZ0VBWmZjQ29TMURMZWhtVldoMkhhNXV0cmxpVU15QTJBZFpjdzdmUzhEbVVBX2hRci1McXY2aEE?oc=5",
+      "published": "2026-12-20T13:41+09:00",
+      "collected": "2026-12-20T21:41+09:00"
     },
     {
       "id": "gn-e331301cce",
@@ -237,6 +542,18 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
+      "id": "gn-d19d667049",
+      "source": "뉴스",
+      "title": "고물가에 택배비도 절약…이마트24 '올라잇택배' 이용 38%↑",
+      "shop": "미래경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JcS1GTUpRNDVOLWgxNDQ1S01BUWxGb3ZmOXJnOVhITXRZbUotSU4xeXNNMDNZd0NaNjlyS243ZkdtbTRrLXhQU1pEVEpQVmlVbFgwS24zZS0wNHhvcGZfakNhQ1pmY01sdHcwOQ?oc=5",
+      "published": "2026-12-20T13:35+09:00",
+      "collected": "2026-12-20T21:41+09:00"
+    },
+    {
       "id": "pp-ae979d8e19",
       "source": "뽐뿌",
       "title": "[네이버] 첫구매) 셀렉스 프로핏 드링크 250ml 맛보기 혼합팩 (4종,총 8입) (7,920원/무료)",
@@ -247,6 +564,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757735",
       "published": "2026-12-20T13:20+09:00",
       "collected": "2026-12-20T15:11+09:00"
+    },
+    {
+      "id": "gn-7dc6dc05b8",
+      "source": "뉴스",
+      "title": "정용진 회장, 이마트 주주환원 강화…성장·배당 선순환",
+      "shop": "전자신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XaHZvT2JOZDRMdkRkWkZFTmx0MjR3bXFwSXF0Nl9RNUs5NjFXR3ZFdTBPbXllajUtc2RPczc4eGRLV1NiUE1zdVd2MzFoQQ?oc=5",
+      "published": "2026-12-20T13:19+09:00",
+      "collected": "2026-12-20T21:41+09:00"
     },
     {
       "id": "pp-07bea19aa2",
@@ -393,30 +722,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-b414d5370e",
-      "source": "뉴스",
-      "title": "LG전자, 990g 초경량 노트북 '그램 프로' 공개...16형 중 국내 최초 1kg 미만",
-      "shop": "생생비즈플러스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16WEZNUUR1UjNZd2NLNG45emU5Z3ZRdmRwVDFWOWYwcDJ6SzBMekFNRWt3Tzltb0hYWTlIbXhkUkJMU1U2NWVQMkttcVhnY21YTzVESUxveUxBekxuZ2NsMjJPSXBLdVJzdGVVTQ?oc=5",
-      "published": "2026-12-20T12:00+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-f99e0bc93c",
-      "source": "뉴스",
-      "title": "LG전자, 16형 990g ‘LG 그램 프로’ 공개…초경량·온디바이스 AI 승부수",
-      "shop": "센머니",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSkcycnBoREdIWG45cHhoT2tZYWQwZTZ5X0lWcXFzSjc1QWlTdEdOTXFrWDl1OHlCczdKdUxaWWY3V2oyM0hlSWhuektsMVlEa0JUeVRjbXg2QkktNkJlWmVLNkU3MERzd2hIQw?oc=5",
-      "published": "2026-12-20T12:00+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-c072ebb41a",
       "source": "뉴스",
       "title": "이마트는 임대 확대, 롯데마트는 식품 집중…대형마트 공간 재편 두 갈래",
@@ -429,30 +734,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-4ff2d1e8f7",
-      "source": "뉴스",
-      "title": "LG전자, 990g 초경량 노트북 ‘그램 프로 AI 2027’ 공개",
-      "shop": "재경일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hTFBaQmR1NXVNY2R3U0xCZWZfcDd5TWl6VXhsdzcyNmc5UTlhcUdUUFJDaTgzemRCbDRxSWJsTVpFd25Temh3eC1uUQ?oc=5",
-      "published": "2026-12-20T11:57+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-171ce81e04",
-      "source": "뉴스",
-      "title": "LG전자, 16형 노트북 '1kg 벽' 돌파…990g 그램 프로 공개",
-      "shop": "글로벌이코노믹",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSWZMS1EyQkRUcnNKeTBKdkZKOUxxMWFYY2VZYUR5VVdnSTlfbGU5NmxGRy11YjBSeEVZNjU4T1cyZ0Rnb1pVSU41TkEyLVM2SE5VbmU3SEs0ZmR1NVdnZEVhVjdsd0lUa2xGc29TX3hTUFhxWlBjOXBzTy1RTUF6VjlPcw?oc=5",
-      "published": "2026-12-20T11:54+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-0e4a48767a",
       "source": "뉴스",
       "title": "이마트, 광역 창고형·체류형 마트로 오프라인 보폭 넓힌다",
@@ -462,18 +743,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5d2ctYzlrX25McXFSeXVLU2N3bE83cVdjUXA3ejRzTVdTMmFJOGltWlVzZDg3WU5FR1p3cElIYllheFZ6MHIyZE5rRDFlcWxjX2xDNmVKY19iMFJiSFctSDUwMEVZX2RZY3ZnamROY9IBckFVX3lxTE95QXBfc0VJWmhsUFUwQnRoc1c0Nl9pOGtCc2NSWkxlMWQzTS1jdGtnSTk0RkV6N3A4WW5NMk41Y0I1OU9LSDFvWFE1dDdUbHM4SGxlS0ZwUndfNkZackJYNmJVWWlxUlZvZE5QMGZKSDNUQQ?oc=5",
       "published": "2026-12-20T11:50+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-024b8fb399",
-      "source": "뉴스",
-      "title": "16인치 노트북이 990g…LG전자, '그램' 신작 공개",
-      "shop": "SBS Biz",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSVW40R2MycE9VTVo1Z1hzVnNOUGFaTEJKZlhVWWJUY0J6ZnhvVVY5S2pQdXRlaUlOTTVQRW0zeEFJVUFsTlBpQWx5Zk5WUEhZNG1J0gFYQVVfeXFMTlhHbWhqaGpPOFEtVm1VRmlUa0FhSHh1Z0hwNUZfZkZ4b19YV0MxZnB1ZUhMdWtCMDVjVFB5cThZVFlqUTExWm9wMUVXRjU4cXA1U21JeGdtXw?oc=5",
-      "published": "2026-12-20T11:47+09:00",
       "collected": "2026-12-20T15:11+09:00"
     },
     {
@@ -513,18 +782,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-dbe46991b3",
-      "source": "뉴스",
-      "title": "16인치 크기에 무게 990g…‘LG 그램 프로’ 신제품 공개",
-      "shop": "서울경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HSmNRSkgxekcwbnh5dUhSdjZadC1QRUFMWHNxOTNaSXhJa3JFR3l1ZnpwOU9rTDVDb1N3SXhaZlJlU0w4ZHRBbFN0Y0pWdUNRUmfSAVNBVV95cUxNWkdqUmJMQmN6dXAzakcyMnVZN19ZYmF6LUVvci1qZ3JvclJqV2RnaU1kenRUd0d4SmRCdndKYnUxdk4wUG5pVlh4SjBIUHpQSW1Rbw?oc=5",
-      "published": "2026-12-20T11:23+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-e0bb1c2b30",
       "source": "뉴스",
       "title": "“오늘 대형마트 문 열까?”…이마트·롯데마트 대부분 영업",
@@ -549,18 +806,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-84cef59f2c",
-      "source": "뉴스",
-      "title": "삼성·LG, CES 2027서 차세대 세탁건조기·노트북 공개",
-      "shop": "뉴스토마토",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94cnB6LUNsZ3BfbGg3cU1sbWlzalNZRjJnX09aRm5nTW9qeGsxX3ladThZSC1ISjZkU1h5czJOYkg3aEk1MzdHRm9reUM4aTFtdGVrWDdncjBHdUJMQ09mZg?oc=5",
-      "published": "2026-12-20T11:14+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-c125a8a11b",
       "source": "뉴스",
       "title": "‘최대 2000원대’ 이마트24 택배 서비스, 알뜰소비族 취향 저격",
@@ -570,42 +815,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zTFBoaE9GbXlZQ29BdXhPSzNVR21OQ210dm5mY25HZ1ZmeXQ1eXBhSHRReW9EaDA2YnZ5azVOelJZdC1CM1QzUW9GZmN5QWVJV2FpbmQ1WlU1Y2syVmJFZVYxd3EtbF9wOFJ5bQ?oc=5",
       "published": "2026-12-20T11:08+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-dfbac7703d",
-      "source": "뉴스",
-      "title": "LG전자 새 ‘그램 프로’, 전작보다 200g 이상 가벼워졌다",
-      "shop": "서울타임즈뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCVmt1RlM4U2JENXh0UW41eGxqOENvdl9LMXNEWjVnOUV1QlFSNFUxT3ZzREJZS1BPUmcyTnRxMGc1YU51Z1pfQzgwbWFGZFB5dldWSWxscDRKbDdTTlN1VXl0RFpab1RuMWtn?oc=5",
-      "published": "2026-12-20T10:59+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-ef2425a484",
-      "source": "뉴스",
-      "title": "LG전자, 990g짜리 16형 노트북 공개…대화면 1kg 벽 깼다",
-      "shop": "PRESS9",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qU3VBYUY4Vmk2d3J4a05hb2VjbFloVVY2VjE0OXhyVUcxMTdYYjhheld1S2N1a29VdUw5QXJteWpMdVI4dUNlc080TF9NX1BmZENJZzljV0hLWGpIaFJfUTlaVjl2UQ?oc=5",
-      "published": "2026-12-20T10:54+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-fbae57cc9c",
-      "source": "뉴스",
-      "title": "LG전자, 2027년형 ‘LG 그램 프로’ 공개",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBN0ZUbDlYRE9lVkY0QVJvTUxtZjI1b1kyRUVGbmlDWFZKa1FxZkxqdXZLMlhDOTd4eTZBR2syM0YwUTQ3eDVjRVJhMzdZZEhGMnhiREhtVG9SVGVDZkhxVw?oc=5",
-      "published": "2026-12-20T10:50+09:00",
       "collected": "2026-12-20T15:11+09:00"
     },
     {
@@ -621,54 +830,6 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
-      "id": "gn-0941f2e82a",
-      "source": "뉴스",
-      "title": "대화면에 무게는 1㎏ 미만…LG전자, CES서 ‘그램 프로’ 신형 공개",
-      "shop": "대한경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Za3Bud2RQTWVrZlN4QWRCWExxT3hzMm9NS1NWY1hOeGRMSkNweWlBTFNQekpPRm5wQTBIRWlKdkk2RUhVRkJWNGlmRGpzb0pCTVoydXFmaHNucDJWVHhsYkFqR1lGUV9wcmRjc1UyenBzZkcy?oc=5",
-      "published": "2026-12-20T10:27+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-db623ec05c",
-      "source": "뉴스",
-      "title": "삼성·LG, CES 2027 앞두고 세탁·노트북 실용 신제품 공개",
-      "shop": "천지일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Wb1FSalJtUGhjOC1saklkZVIwTFNiN0RZUjdvcC1QYmoxYW9ZUGtfYnczV2pzSDQ1Z1ZNOFZaRGRoLTM1OGJ3cWRQd1JqWDFUVlByZGN0UEJZci1uWlV5LXVSUnRCWXNsYVE?oc=5",
-      "published": "2026-12-20T10:18+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-6749c591cb",
-      "source": "뉴스",
-      "title": "LG전자, 990g 초경량 'LG 그램 프로' 공개 … 16형 대화면 무게 1kg 벽 깼다",
-      "shop": "워크투데이",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWXE2aUEtOS1kMi1nNGVwc3F0a3RWdklpX2pQMmJVelN6RzRlcUgxZnhCdUc1Z3lEajhraHJTdnRoeGR2akc1X3o4WHdOZ0RTNmw2eTRLS20wVDM1em9OU0h1T1pFZmRhUkN3VQ?oc=5",
-      "published": "2026-12-20T10:16+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-3d56ae1cb0",
-      "source": "뉴스",
-      "title": "삼성 AI 세탁기·LG 초경량 노트북…CES서 기술 혁신 경쟁",
-      "shop": "www.ebn.co.kr",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ldGdZcUdnaWRWcGxfdGR1dEdkb1RMclR3cjQwdUhETEZRWmFwOHlqbFowWC1BUUtLdlBYcUlGbURlX0tUZU1kblJUM1EtVTdRTTZ6NGVmUnl3dzVrcHUyLWdtWjAwZFhR?oc=5",
-      "published": "2026-12-20T10:13+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "gn-4d0233afbe",
       "source": "뉴스",
       "title": "정용진의 ‘오프라인 마켓 승부수’…한 달 만에 이마트 점포 3곳 연달아 오픈",
@@ -678,42 +839,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iVmJadG5saWY3WXNOczJDdHZQSzlfUTI3NXRDcU5PeTZnc0VDczdoTlp3MGxnRDBTb3dYVmx3Z0lxVG1oQmhuenlLeUdFekxYMGxGVktn?oc=5",
       "published": "2026-12-20T10:10+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-0d26926eea",
-      "source": "뉴스",
-      "title": "“대화면 16형 노트북 무게 1kg 미만으로 더 가벼워져” LG전자, 2027년형 ‘LG 그램 프로’ 공개",
-      "shop": "내외일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xV3NuOEZfTVItYkw4MHBBLVpPUTZybzlLTjRtVWxPYUEtTzRiSm1seHhONWZQTGozU0VvQW1IaGJKS2RkWHhWNVN6QVhDNEdJeGN6SjlzMTVXa0VhVVlWWXNYbVpOWkllRGlRcy0yWQ?oc=5",
-      "published": "2026-12-20T10:09+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-be4f61e66c",
-      "source": "뉴스",
-      "title": "LG전자, 국내 최초 무게 1㎏ 미만 16형 노트북 CES서 공개",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80NTJkV2M0VEgzaFYwSzAwZ05vX1ljTmNublZaX1llam5CamxYdW11dDBJUVNhakxsRWhxbFFHZ1hOOFlTR01rMTFVUGUyY0xSVFk4Nm9qWWN1dGNOWElWbmg3NkNCYnNweWZhUkZB?oc=5",
-      "published": "2026-12-20T10:07+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-dbdc040105",
-      "source": "뉴스",
-      "title": "16형 대화면에 무게는 990g…LG전자, 초령량 LG 그램 프로 공개",
-      "shop": "아주경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RQkdVdXJSS2Y1YUEyamQwWWJvN29XMUdma1dyck10SGZTSVQwM0R1eEpFRW5keXB5X0M4c2hQUkFUYlVuQTQ5bWVpaG9vRGU5cWRhUDZ6U24tZ9IBWEFVX3lxTFBNbzhGSm9oVVRzX19Xc296UUFsRjhZRTdzSFI0SWNtd0RDdkxjSXZPLWJIQndEcHZuNThwQmRzbGEzUDBmdFM0Q3RyRl9GS0JGVGhlR2tobjc?oc=5",
-      "published": "2026-12-20T10:06+09:00",
       "collected": "2026-12-20T15:11+09:00"
     },
     {
@@ -873,30 +998,6 @@
       "collected": "2026-12-20T09:52+09:00"
     },
     {
-      "id": "gn-f501b9d80d",
-      "source": "뉴스",
-      "title": "이마트24 ‘올라잇택배’, 출시 둘째 주 이용 건수 38% 증가",
-      "shop": "파이낸셜포스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WbUplcm1oV0pjNGV6ek9EcEJQVFdJWGZseVlJcWJJamxibEdRczBsOC1KNjAtU3F1bkpBTjlMdFdmQ1EydEthTlhFbGJLVlpnNVdFWGFMUjBfeS1FZzA3ZEdNMmdNc2RSYlRaOHdIbENKamxt?oc=5",
-      "published": "2026-12-20T08:51+09:00",
-      "collected": "2026-12-20T09:52+09:00"
-    },
-    {
-      "id": "gn-84035df2bd",
-      "source": "뉴스",
-      "title": "이마트24, '올라잇택배' 이용 38% 증가…내년 2월까지 할인쿠폰",
-      "shop": "매일경제 마켓",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VnB1aExOTjZLcU9nVHcyckdBZnVSMGxGTmZnek9lVUdsUGlwc1VTcFNpWXRRV2hRRVRuS1pJVHE0NzYydzloNVZTSFYwU1gwUkE?oc=5",
-      "published": "2026-12-20T08:42+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
       "id": "pp-239cd5fe4f",
       "source": "뽐뿌",
       "title": "[오늘의집] 폰타나 콰트로치즈 크림파스타소스 430g 2병+스파게티면 1kg(9,900원/무배)",
@@ -907,90 +1008,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757676",
       "published": "2026-12-20T08:17+09:00",
       "collected": "2026-12-20T09:52+09:00"
-    },
-    {
-      "id": "gn-c065e03e60",
-      "source": "뉴스",
-      "title": "\"20kg도 단돈 2500원\"…이마트24, '올라잇택배' 이용 38% 급증",
-      "shop": "AP신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rSjdnSFFGTThzZ2hheFBMOEdkYllQcnBYcFF0Z0ZGcWlib2R6aEVESFVld190R0stdFltS0ZMVHlac0V0WG1JNDhISU4zOFlCVlN6cURkTi1IV2Q0alpDNXBVMTQteUdX?oc=5",
-      "published": "2026-12-20T08:01+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-63cf55fa9c",
-      "source": "뉴스",
-      "title": "“편의점 택배도 균일가 경쟁”…이마트24 ‘올라잇택배’ 2주차 이용 38% ↑",
-      "shop": "팝콘뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40WmNpZmg2VGdFUHNEZEtVT2dWQzlRX0VaTnpXUzdtMXdVQ25ZREI5OG14dTlzbmFuVkVrSVhuWnBkVm5oNkp3REFBdlRQc1VraHVQZDZnUFh2WkxSZ3U2ZGNHV1BJcVRiTDlNaUFR0gFyQVVfeXFMTndKaWtMZmowN0l1LXByWVR2RVRoWTZWWkh1WnVrTzF1M193RG1sdjVtUHNEaVd2Mmo1amx6YkJvZ1pyQkRheVlkWWROR3JhVDd6WjhnMlJFOVc2RmZwaFNzWkJnZGZuZEVVYXNDeEl6TDZR?oc=5",
-      "published": "2026-12-20T07:40+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-01c5ea28d4",
-      "source": "뉴스",
-      "title": "이마트24, 초저가 ‘올라잇택배’ 이용건수 38% '쑥'",
-      "shop": "싱글리스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZk5kaUx3WE9vOEQ0ak10bkdJcHVyVWpwWUU4X1BuMkI1MDZGMF9WaUc1Q3dxSXZGbGZ2TVdWUXl4SGpzYWZMd01Jb2phTkR2MC1vQVVLTUoxenVRUi1LRTc4bFVYQQ?oc=5",
-      "published": "2026-12-20T07:23+09:00",
-      "collected": "2026-12-20T09:52+09:00"
-    },
-    {
-      "id": "gn-7d0f18a009",
-      "source": "뉴스",
-      "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(20일) 문 여나",
-      "shop": "싱글리스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZWJIclA3NWtWOERiazRleV9XWEd5eVRUVGFDWmgxd2RFYUp4QzgxX3h3LU44NmNGY3dCSnM4MEh4eWs3WUdNYlRETzYyeXdZTE9sOXBBaWtoOV9LWjlfU1UtRUxjdw?oc=5",
-      "published": "2026-12-20T07:13+09:00",
-      "collected": "2026-12-20T09:52+09:00"
-    },
-    {
-      "id": "gn-0c71a34443",
-      "source": "뉴스",
-      "title": "겨울이면 꼭 먹는 건데…이마트서 3kg짜리 1박스당 7000원 할인해 난리 난 '이 상품'",
-      "shop": "위키트리",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSLVNDRjZiVnAzVzBLTU1Hd1NnQzl3bjRNSHhqQUR4Um1FTHdZZ3VkNnBYVUp5VTRtQ29IclhUem0yaWx3OVZCX1k4V3gyX042NWRmMzV3?oc=5",
-      "published": "2026-12-20T07:00+09:00",
-      "collected": "2026-12-20T09:52+09:00"
-    },
-    {
-      "id": "gn-fbcbf75179",
-      "source": "뉴스",
-      "title": "[Why] 5년 전 성수동 사옥까지 팔았던 이마트… 다시 부동산에 1조원 투자하는 이유는",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObERIdnBKb0M3a1NrOXlFMW1CLVlCNjUtcXlWLUs3SW5uSHRyZ0piVEltc3pYQ0JnU1hHb2VGd0owWWoyUzNVdWR5RXVYdjV2UkxwbXp3M0IzUzJBNWtFdmFlUG1Ec3NZTU52UVpPREpKT2ZuUzlPaW9vQWk1RGh4QTN1ZHNLNjdpcnfSAZ4BQVVfeXFMUDhQQTZIQ2NEVkNDanc1NmU2eG5xeEtCcXBQOEhOdjl6UzZTTVI1cEY0a202anhkejRlZmNqR0ZoaVA4cWN2aDBiaTYyM2tMZ3dHb0hQN0ZhYlAyZ0h3UHNzQUdodS1kbF96RkdoR0J4UFk4YlJmOFZjTWJtcWY1VFlJY2ttemExeWxpVHlhdDU2YzNibFhmazRKMjJZOXc?oc=5",
-      "published": "2026-12-20T06:06+09:00",
-      "collected": "2026-12-20T07:02+09:00"
-    },
-    {
-      "id": "gn-3ad4618493",
-      "source": "뉴스",
-      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 20일(일) 대형마트 영업하나?",
-      "shop": "한국강사신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQ3R0S1NUUGFLd3JoQ0RjdjREaU1NNkVmVGk3ZTlfcTB4U3VUNEhFdW5TMUF6NGM0N1dkZ2ZldXo2dzJWVFgxbWI0cUNYbzFjMHg4SHBOOVJCZVF2b0V1Zmc5SW9zbGdfT21zMFRYVjg?oc=5",
-      "published": "2026-12-20T05:57+09:00",
-      "collected": "2026-12-20T07:02+09:00"
     },
     {
       "id": "pp-6658e6bf84",
@@ -4675,18 +4692,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZUhLcXZscGF3TXNRMUhONjd5UzFYOExZN2taX21xcVNZQjFLVDhHbEFTeDJocEdWMzJkTXFkSDVLWXk2UTR3dFB6ci13NlhvaUh1TnNvSmFpNlBNNGoxQVhlWTZIMGRITGpn?oc=5",
       "published": "2026-12-07T20:02+09:00",
       "collected": "2026-12-08T12:03+09:00"
-    },
-    {
-      "id": "gn-3211724529",
-      "source": "뉴스",
-      "title": "정부 \"스토킹 가해자 교내 출입금지…모든 학교 전문 경비인력 배치\"",
-      "shop": "프레시안",
-      "price": "",
-      "category": "다이슨",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IZm9QWmRuQkxkRWdTT0RmSVhLSm1LVmdYTnVxY21UOGtvM0lzVGxPdW1PR3RNalJSdUVkcHpHSlhxLXNFdG91d0JTSGxtMlNwR3h5RWg1WjROQmdTNGZEek1rZWJaaUtLaUtlZXkzN3NIRzA4QnQ0bWhvLUhRajA?oc=5",
-      "published": "2026-12-07T19:02+09:00",
-      "collected": "2026-12-07T22:07+09:00"
     }
   ]
 }
