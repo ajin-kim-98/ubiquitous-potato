@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:31+09:00",
+  "updated": "2026-12-21T05:42+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,18 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-0001514f46",
+      "source": "뽐뿌",
+      "title": "제주 서귀포 고당도 노지 조생감귤 4.5kg 중대과 (10,700원 / 무배)",
+      "shop": "",
+      "price": "10,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757835",
+      "published": "2026-12-21T04:19+09:00",
+      "collected": "2026-12-21T05:42+09:00"
+    },
     {
       "id": "pp-0c33aee927",
       "source": "뽐뿌",
@@ -753,6 +765,18 @@
       "collected": "2026-12-20T15:11+09:00"
     },
     {
+      "id": "gn-2f751c0f37",
+      "source": "뉴스",
+      "title": "포켓 노트북 파우치, L36-39cm(15인치), 블랙, 1개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5PTHlUM2tiTHJWSmpPUlE2RndnazVPem5QZTd1czBSTE5CSUhXWkZMM1g4R0lOMDZvdGNSbHFQZ1c?oc=5",
+      "published": "2026-12-20T13:54+09:00",
+      "collected": "2026-12-21T05:42+09:00"
+    },
+    {
       "id": "gn-b115fd35a2",
       "source": "뉴스",
       "title": "LG전자, 16형 노트북 '1㎏ 벽' 깼다…990g '그램 프로' 공개",
@@ -787,18 +811,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wM3ltd3ljcmY5cUNZWV94UFozMnhxSjNZMzRPcTkxN0xBWmlvbDZXQnI2YUhNYWwyYXVVSTZTRV81OXk5YWlfN3M1ZW1lMi1adnN2bjh1UTVaQQ?oc=5",
       "published": "2026-12-20T13:45+09:00",
       "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "gn-69dad3bd94",
-      "source": "뉴스",
-      "title": "[산업 뉴스브리핑] 990g 16형 노트북…LG전자, 2027년형 'LG 그램 프로' 공개",
-      "shop": "아시아타임즈",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNFJ4a1d2UC1qOHhmOWZZb2FFYXNZU1ZTc3k5VFhRZ0VBWmZjQ29TMURMZWhtVldoMkhhNXV0cmxpVU15QTJBZFpjdzdmUzhEbVVBX2hRci1McXY2aEE?oc=5",
-      "published": "2026-12-20T13:41+09:00",
-      "collected": "2026-12-20T21:41+09:00"
     },
     {
       "id": "gn-d19d667049",
@@ -4398,18 +4410,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755862",
       "published": "2026-12-11T18:11+09:00",
-      "collected": "2026-12-11T18:42+09:00"
-    },
-    {
-      "id": "pp-6599b8d382",
-      "source": "뽐뿌",
-      "title": "[지마켓] 닥스 / 헤지스 벨트 모음 (55,070원/무료)",
-      "shop": "지마켓",
-      "price": "55,070원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755861",
-      "published": "2026-12-11T18:08+09:00",
       "collected": "2026-12-11T18:42+09:00"
     },
     {
