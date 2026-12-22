@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:02+09:00",
+  "updated": "2026-12-23T02:30+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,11 +8,131 @@
   ],
   "errors": [
     {
-      "source": "뉴스: 이마트",
-      "message": "HTTP Error 429: Too Many Requests"
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
     }
   ],
   "items": [
+    {
+      "id": "gn-f0f720a090",
+      "source": "뉴스",
+      "title": "델, 중소·중견기업용 노트북 '프로 에센셜 14·15' 출시",
+      "shop": "매일경제 마켓",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYMExoT2hmLVl0RlBIdlM0N2hhRk5ndlpqWktiaW5SX3RfV1dZbVpseUpUUVd6Vlh6NWdYSGxNdmc4TmtST1M5anEtRnQ5SWhZaGc?oc=5",
+      "published": "2026-12-23T01:47+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-dadac52573",
+      "source": "뉴스",
+      "title": "3만원마다 도장 ‘쾅’… 장 볼수록 혜택 쌓여",
+      "shop": "조선일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0hJWm5zZzdMeFhYamI0R0k0cUlPd2pscERjYzlEZnI4eVJ4Q1R5cjI0OEtmT1RpRkdpcmxkNlBGaXB1RDJuUE50MVB5LWJNNF9mVHBudFFpYkRPWmRsSXpLaElZV3A0YUdxdXNmeXdDeUZ4bktWNzhxR2hXNmJzNjZIWkV2bUxKTk9yVWJ3?oc=5",
+      "published": "2026-12-23T00:34+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-ac48954302",
+      "source": "뉴스",
+      "title": "이마트, 장기근속자 권고사직 추진…노조 “경영진 책임이 먼저”",
+      "shop": "마이데일리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10R0lhVE5HcFNGQWNXMGptTWNTSkVSczdFUEVJOEV1V2tMVjNINDkwOE9WZ2NQYTFBTVJTNFRScFlpV0pMVVA0Vy1UeFZINTlzbTM2RDA4NGEzLVd0aHZ0Rw?oc=5",
+      "published": "2026-12-22T23:20+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-54aa6a52fc",
+      "source": "뉴스",
+      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입…축산·수산·과일 100여종 최대 30% 할인",
+      "shop": "대구신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRDJPaklYMkY0aGUtdGJJMUF6R0tJRF9UNWpuR0ZsZ3FPYjZwdVJUZGNXQVVmbFNESTFsSVVuc0NRTWdIc2lVX2dEY0x0RTFucEc3RWVqaTcyUTNYaVE2UzBuVVlyUDdWdlVv?oc=5",
+      "published": "2026-12-22T21:21+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-8fff8d1831",
+      "source": "뉴스",
+      "title": "“사원·대리급도 나가라? 그건 아니고”...이마트, 권고사직 추진해 ‘노사 충돌’",
+      "shop": "매일경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5YlNwZU40UjlJMzBPRHN0YlVWc2Y5NktYUThEMTRuWXZsQldxQ21JWmJvWldySURaWWxmeWptbThsRWV4OGc3bXNWcHBUYXEyNmx6d053?oc=5",
+      "published": "2026-12-22T21:04+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-e02b741593",
+      "source": "뉴스",
+      "title": "[오늘의 유통가] 이마트, 설 선물세트에 ‘오더픽’ 첫 도입 外 : 네이버 블로그",
+      "shop": "Naver Blog",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTdpc192LTVTWVZWaU1fZGxRa2N5clN0ZHl4d0RNaHN5ZWN3SzJibU1HWDhCRmljUFFjN3J3Skk0TUo1NVFBd0dCU0lQOTJxak1rSWtHQUxicEROWktUVVIxTzdmVmhUc0RyemxLczVyVzV6NmpiSWJVN21HRnNVcERlN1VGbEI1ZWd2VUI0WQ?oc=5",
+      "published": "2026-12-22T20:10+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-e8c20ef813",
+      "source": "뉴스",
+      "title": "스마트폰·노트북, 지금이 제일 싸다?…내년에도 ‘이만큼’이나 오른다는데 [나우,어스]",
+      "shop": "헤럴드경제",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UakhfSkE2YTByT2Y4bmxuOVk0TFg4YXFTUFMxYXdubHVwd0Uzb0h5aUo5Yk9obHc4d2FRaFNQdUtiU1lOZFpUeTBDQVpRSTNKSWpHU2RR?oc=5",
+      "published": "2026-12-22T20:00+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-26fb087278",
+      "source": "뉴스",
+      "title": "이마트 권고사직 추진 놓고 노사 공방… 노조 “경영진 먼저” vs 사측 “개인 선택·합당 보상”",
+      "shop": "내외경제TV",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FdXVKYTRDdklDWF9lRVlqT1F4ZVFYbjlRNFdoYnFMT2Vtc0hLN3lpWk1selVPNlVackYwZnJrRHNyWUEyU2J5Wjg3TEdyMmREQjB3dGxUZzZadEdYaW5FdUpTWmNvdUFlQkhB?oc=5",
+      "published": "2026-12-22T19:51+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-8760f5bc1d",
+      "source": "뉴스",
+      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입",
+      "shop": "코리아리포트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UdDV3UUJvUnc4VXdHR05MN1dIcG5GeWJQREF4bWNZV1pnY3ZMY3I5VkFYRWt4U3dpdFJRSDB6M095Q2xmR0JfVlNzUk1maFRGMUw2YnFHeXo1UG11SkpnRXMzOHVuN1N3VkhMYk40Tlk?oc=5",
+      "published": "2026-12-22T19:42+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-77e0c21463",
+      "source": "뉴스",
+      "title": "이마트 권고사직 추진에 노조 반발",
+      "shop": "글로벌이코노믹",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0EtdGRBYzdVeUtKaE9hTHM2WENEb1kzeWkzc2VGbmNsaXBfa1lXZWNqWU9Ha3dJbWxNaHRibUZ4YnJXa0NQMDFrSG5oZGw4enltLThYTUxxc2VPSEtGRnVnXzJtNUNLekhGN2k1QkhZV015amIyRS1MR2xINnpRRlBMVQ?oc=5",
+      "published": "2026-12-22T19:08+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
     {
       "id": "pp-ce92b707d4",
       "source": "뽐뿌",
@@ -50,6 +170,30 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
+      "id": "gn-0b2ada5992",
+      "source": "뉴스",
+      "title": "이마트, 장기근속·임금피크제 대상 권고사직 제안",
+      "shop": "전자신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GaVgzUkFnOUNNNy1zSi1ZNG1INEVfbUd3MUk3MGlFajNvVzBXdk9OS0l5dFZWUXVLSkRDR0c1T1dodENTUUtNdDZRbVBoZw?oc=5",
+      "published": "2026-12-22T18:45+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-fa918e07cf",
+      "source": "뉴스",
+      "title": "장기근속자 대상 권고사직…이마트, 실적 반등 업고 ‘선제적 인력 재편’ 시동",
+      "shop": "뉴스퀘스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tclRoeVh5RUxaWDBYQmh0dDBJc2s2S3pVRExmdlItS1ZpWUpWQ3dXcm8wbk43dG1zWlZ1OS1ERlJ1ZEhaVW0wYmxNdmROd0dab0FtUTBQRDhkTXR5a180MkZ1NzZaOWtZV19IMVh3TQ?oc=5",
+      "published": "2026-12-22T18:35+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
       "id": "pp-3eef8948ad",
       "source": "뽐뿌",
       "title": "[W컨셉] 로지텍코리아 KEYS-TO-GO 2 휴대용 무선 블루투스 키보드 (79,299원/무료배송)",
@@ -72,6 +216,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758297",
       "published": "2026-12-22T18:31+09:00",
       "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-1905091dfb",
+      "source": "뉴스",
+      "title": "이마트, 장기근속자 권고사직 추진…‘2년치 급여+알파’ 지급",
+      "shop": "서울경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kdVMwcng5cDVTcFRnOW1sbHlXY01DX0hQSV9UY0lOMGp0SXhXZVNZLXhsM3RMR2R3WFFDekE0WG1ucERGaFprUHhfMVJ0SkhBTGfSAVNBVV95cUxQakRkOTNtTmpnX1lGUlNXZ0YwRWFWcUowY2M0d2wwZS1CYkt2eWdSV2tld0JRMDJBMVJLYVFja0txOTVyMXd2N2ktMDJVLTU0eTZoOA?oc=5",
+      "published": "2026-12-22T18:29+09:00",
+      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "pp-365c9b6d01",
@@ -134,6 +290,30 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
+      "id": "gn-b6930f38e4",
+      "source": "뉴스",
+      "title": "치킨보다 저렴…이마트서 딱 내일까지 할인하는 '특가 식품'",
+      "shop": "위키트리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aTjlDTjB3YnhtcDNnU051RHI5M0hmaURmdExIWVBOMEdYTVc5VmhzT045RUEtMXVfOC11MTRGVjVld2pMMjFKRVRwc2ZSajZUVi0zZnZR?oc=5",
+      "published": "2026-12-22T18:21+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-6f3f88f1ef",
+      "source": "뉴스",
+      "title": "정용진의 이마트, 오프라인 성장판 넓힌다...12년 만에 한 달 새 점포 3곳 오픈",
+      "shop": "월요신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95U3dMRjNrRXVZMzBiS2ZGc1hzNTdaSXk2aXh0bXVENjE3bFpwaTJRM3U5WC1sNFRYYTR5amZUV2tqNDdyLWtoT0p3dmlDQlprLVEzb3pkNW1EY0RFSzdkbC1kVWZvcENwbGc?oc=5",
+      "published": "2026-12-22T18:20+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
       "id": "pp-f18c0d51e6",
       "source": "뽐뿌",
       "title": "[쿠팡] 풋패드 각질제거 케어보습 힐링양말 (4,600원/무료)",
@@ -156,6 +336,42 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758289",
       "published": "2026-12-22T18:11+09:00",
       "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-41e6468c1c",
+      "source": "뉴스",
+      "title": "이마트, 현장 인력 재편 나서⋯권고사직에 40개월치 급여",
+      "shop": "이투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EREhtQ1g1bUlLNDM0R21mZXpWY3VOcTQ3d3hOVWdMWmVyd3NkTUc5QkwwT2tjR3F4TUtodHRWVHRMbm53VUhHZDJCdHd3YUpzSmpUYw?oc=5",
+      "published": "2026-12-22T18:10+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-3f383c4ec1",
+      "source": "뉴스",
+      "title": "정용진의 이마트, 오프라인 사업 확대…12년 만에 한 달 새 점포 3곳 개점",
+      "shop": "웹이코노미",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTHRnUkY2MmlDMVRKanJlNlVGcnRvYTFxcVB1SjhfV1JHMGwxaHpmSzRScHd4WW1jbUI1bW5ycU5mMEhjWXZOdHZPZksxT3hKa1ZsdTQyT2dnaUM1RVpMTE9nUnpyZVdBY3BTaFlZN2Y4dw?oc=5",
+      "published": "2026-12-22T18:10+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-f2b9f2ca36",
+      "source": "뉴스",
+      "title": "[포토뉴스] 설 선물 고향에서 픽업하세요",
+      "shop": "부산일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VZnFzb2hQbHNhNGVCTUZublJERGs3TmpFbkY0YTVDQmFfRGtKU2NjeUk1a1JYcGtLeWhfanppRFVSQTJmc0ZCdHZyb1FqYVQxeXllY2pxak9jbVJQWnJwX0EtWVJoWXNPTVpSblZyWFBGNmtJ?oc=5",
+      "published": "2026-12-22T18:09+09:00",
+      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "pp-b7eb473cac",
@@ -194,6 +410,174 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
+      "id": "gn-395fe4a01a",
+      "source": "뉴스",
+      "title": "이마트 장기근속 직원에 권고사직 제안, 기본급 40개월분에 생활지원금 2500만 원 지급",
+      "shop": "비즈니스포스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4weGVicFZXUXViYzNoMF9tSHA0Q012V3U3aWVsQUFDWDFNa0VYTVpNaENrVnpKYkVJUTF4Sm9BYTAtZ0dFalAzVGgyc191VjN5aHQyQmNrODAyeHd1WjJ0OFpBNTllaEJfTDlYZmFRbWZzODA?oc=5",
+      "published": "2026-12-22T18:01+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-7d70bf6dbb",
+      "source": "뉴스",
+      "title": "이마트, 분기 매출 5조원에도 권고사직 추진…노조 \"임원부터 책임져라\"",
+      "shop": "조세일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTE9TendQUzVVcjR1dTVKc2Y4eXZDN3hpUFZXUk16eGtqSXA1WGZqMDZvUWJESnF1dTlnX09lVWlHNVpKUXgycXg3dkpnVWZsNndPdjRYZnpDcVpKVENF?oc=5",
+      "published": "2026-12-22T17:59+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-e811f097a8",
+      "source": "뉴스",
+      "title": "이마트, 최대 분기 매출에도 권고사직 논란…노조 “경영진 책임 먼저” vs 사측 “자율적 선택”",
+      "shop": "뉴시안",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95WVN0WGpVTHJTLUVWVjlrQTU3SnBMaUZyU3RvMFRjZ3JmZGdvTS1CZE9lenRtV3VyLWdhZW93aVBqWEZPM0d2Umlza1h4blZOdFFHQmJMTHpNTTMwOGdGQmp2Z05qVTdiSHZaUw?oc=5",
+      "published": "2026-12-22T17:56+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-f5f734b7fe",
+      "source": "뉴스",
+      "title": "이마트, 사원·대리급 장기근속자 대상 권고사직..노조 반발",
+      "shop": "포쓰저널",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M1V3UF8wTUxpYlNzN1pnekdqaFIyOHFtcEZ2NUdqUEN3d29TZ1ozTmRHOWc3UEJicDNKTGc5bFR6Z05jTWs3Nk9tdG5aQVFFdVJkbzh4djR2UC1TaXF5S3lqQVc?oc=5",
+      "published": "2026-12-22T17:52+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-a98a660241",
+      "source": "뉴스",
+      "title": "이마트, 장기근속자에 권고사직 제안…기본급 40개월치에 2500만원 더",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNEtDNDBjUXpYcy1vRWdIeU03V2ZweU5GMjFreUwzSnZfVVJ3SG9iazdmUHRrVEdUMUdYLU5xOEZvaXNmQWdobUpCMFFlbElPSzMwMFFlbzV5Vk9HdDAw?oc=5",
+      "published": "2026-12-22T17:52+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-3ab3bad5ea",
+      "source": "뉴스",
+      "title": "이마트, 일부 현장 직원에 권고사직…40개월치 급여 지급",
+      "shop": "데일리안",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdFQwY0VBT1A3OU9ucTN5QVFWN195V2lnNFJoQlBTbXZiUmhKR080S01CTUhIN0ZNQ2VTTWp4eDdxYWVCaTgwYkY4QTQzQk80QzNZWm5rdHZzdHlQMS1tVUJaemY0VG5lYUQ0aDhkRy0wanE0MDVaQVlMLU96RkRLSF9zOUczY0lRbW5MWF9IYndpM1Z5ZDVKRDJsc2loaUFYRWhHZ3J0bGNxNVE0RW16ZzF6N2N5ejRUbmEzdnFvekgwWmVuSjRlenhCX1N2ZWJ2Z0Y1aVoxQWNpeGNPU0g5Y1JlZ1BQcWxfcDlia2xHTm5iMFl5VnVFWUhCaVZMeEwzZzl6aTVGdThLYURJT2c?oc=5",
+      "published": "2026-12-22T17:52+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-a16b8d50ca",
+      "source": "뉴스",
+      "title": "이마트, 희망퇴직 2년 만에 권고사직…노조 \"경영진 먼저 책임져야\"",
+      "shop": "뉴스핌",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZzNZUzdUYzZ3Y0t4c2tUWlhJb2hpdGd6RGhOZ3RRRm1vRzFSTkFicXhsbmRIVVk1dUZnbzNZMFU5WTM5cVRxRjdxUGZQYXVnVlRSWVpJeWRXNVk3?oc=5",
+      "published": "2026-12-22T17:49+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-dfe3779c5a",
+      "source": "뉴스",
+      "title": "이마트, 2만원대 게이샤 원두 출시",
+      "shop": "매일경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zcW9RY1N6dnA4aUNVcE03eDlJTFd5N1pnbHZ4R1V0aDNuZGVtXzVvNnlfQkxGS2tiNkpjUWxwRnhhWXE0dDV1dXpfVUFkdTZQU0FCQXVR?oc=5",
+      "published": "2026-12-22T17:46+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-7e22231945",
+      "source": "뉴스",
+      "title": "이마트, 장기근속 직원에 권고사직 제안…사원·대리급 포함에 노조 반발",
+      "shop": "파이낸셜뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50di1GajZKRHd4dTJGLVkzbkNWM0dtb0JPaWVUeUo4c05zRS1DeFBZd09LQm5EeXMzRUc4YU8tQTJvVmNveEYzenprdExBaGszYk1XQ3FRb0pGQQ?oc=5",
+      "published": "2026-12-22T17:45+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-8e4657bf20",
+      "source": "뉴스",
+      "title": "이마트, 또 인력 효율화…이번엔 장기근속 사원·대리급 권고사직 By EBN",
+      "shop": "Investing.com 한국어",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJdWRuTklVaXQxMThaSlUxVE9TaFViUGcyekdCYWQ0VzRTVHV6dnFPd0plTG0zNGh5OEtLdFctRHg4ZmRaQXFNQzRFeXEyYTVOSGE2YWxLZ09sVHMxUEJ3SEwzbHRoLURiaTRQYlZUSXA?oc=5",
+      "published": "2026-12-22T17:45+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-e84e0185e1",
+      "source": "뉴스",
+      "title": "이마트, 장기근속자 대상 권고사직… 노조 \"오너 보상에만 과감\"",
+      "shop": "한국일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xcDNhRjMwZGxDaGFMRXZHZ2U5blR1U2NPdDJtblZ6TUl1bGdXcjQxb1NBbldNUHFYYklyb2NVRXFqMUczOTNLc0ZZWlVBZ0dWUHVScjYwRmhyeG9CQVp0RmEyb0pGQ1pDeW1hbEM5Z3RCdzJCXzU00gFzQVVfeXFMTmFvOGlVYXJHMWZZR1RNTWlDeF9wbVphNmdudnY3RkV6ZkcyeTBJeGRkZ3F3aW02c0JvaDYxbU9qb0xpUTFUTkQ2LTdISnhzYWg3TlJDSkl1UDU3MGxuVE5CWE40T1o0aUxYYzNJWVo4VGYyYw?oc=5",
+      "published": "2026-12-22T17:43+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-c7536260c0",
+      "source": "뉴스",
+      "title": "이마트 권고사직 추진에 노조 반발…사측 \"강제 아닌 선택 사항\"",
+      "shop": "뉴시스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xdG84WDRTOUR0MnFoWEVWWGlfeWpRdFNjRGpLQWhGdGhaNVZ3cmJjWjR5UHRjUy1JVENsaFRxeEZGS0pocFg1ZURtN3ZydXpTdkNyOVVBNnJpT254UFlFdNIBeEFVX3lxTFBWT1UxMG9vbWRXaFNxSEowRHdlcndMWThNWmFoSGd5aEtwd3ZrVTFQSW1Xem5ra2ZEMEVqQjlIR0RQd0F2MkZMa2JydVlJT2N4Z1o1WjFJT3NIbW5wZkF1VFptaDNhYmdoNllTSWtNQ1hJRlpmLWJ5Xw?oc=5",
+      "published": "2026-12-22T17:43+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-b5a3d7cc37",
+      "source": "뉴스",
+      "title": "이마트, 장기근속 사원·대리급에 권고사직…노조 반발",
+      "shop": "SBS Biz",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HUHVBUnZZUU9YcFNOOEhmSkhPNUVPSU5vRzl2ZlgwVXRYMG50bTZJQ0Y2MEw0eE1JWEF4RDIzSjViQ0RwNEhCdS1FXzRpdnA3d1R30gFYQVVfeXFMUENodW1Ya29MLWxJU0xUdVR6MFdhWmYyMHg0UHg4a2dVSTdrNjNTMDlWUFFQa1o2S080bGwtWko0U1J5RWlnSnJ1ZkdWTFFFUkNENVpOcVBPYg?oc=5",
+      "published": "2026-12-22T17:37+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-42a54d4543",
+      "source": "뉴스",
+      "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
+      "shop": "경북매일",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abV8wU2FtTUV0VUhNN180VVlfYUhhbC1xWGc0b3JmeTg2dG15Vk1uaDRZTlBGSWtfSlNFZTdaOWZFOWlUc3A4cmluM3dNZHV3ajBzd0FOWlpGdw?oc=5",
+      "published": "2026-12-22T17:34+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
       "id": "gn-526f73b368",
       "source": "뉴스",
       "title": "2026년 3분기 인도 PC 출하 8.8% 감소, 메모리 비용 상승·조기 구매 효과 소멸 영향",
@@ -228,6 +612,30 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JZ25Mdzg3UEhKd2hmZjVXc1AxS2NBdHpkWUZvdUZmM09YM2RIUFN0RUpqQkdTR1Y4N2lJcE9LZFFtcmZVWjdra1cxc1hLRVdnamdZSVp2SFJvWmhiRS1mcFh4ZUNwdzU5?oc=5",
       "published": "2026-12-22T14:48+09:00",
       "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-adea3ec780",
+      "source": "뉴스",
+      "title": "MSI, 2026 다나와 하반기 히트브랜드 선정…노트북 4종 소개",
+      "shop": "디스이즈게임",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55QWxtUVdiSm9DMEJYRGJ6TlhZT3kyd0dpb0hYSEpJSm1ZeHBUUWgwMVV0X3F5b1BiTVdYMmZEUl94ZEgtX0o5ejJERk56Qm1iUnRXYg?oc=5",
+      "published": "2026-12-22T14:34+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-d819310842",
+      "source": "뉴스",
+      "title": "[단독] 객실 승무원이 실수로 승객 노트북 파손…에어서울 ‘헐값 배상’ 논란, 양측 입장 차 극명",
+      "shop": "에너지경제신문",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TSGNNVnhTcGFvUVA4b2ZpanJlalI1dGhGQ1E1M3Rld3pteXJyZm1lcEFHSXFpYVI3V0NvdkVYbEVLWnlRMm9KdnkzdEdzU3doUGdoV1RCLXg0OHc?oc=5",
+      "published": "2026-12-22T14:15+09:00",
+      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "gn-577668919c",
@@ -299,30 +707,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758178",
       "published": "2026-12-22T11:53+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-eae22012aa",
-      "source": "뉴스",
-      "title": "한우·굴비 들고 귀성길 오를 필요 없다…이마트, 오더픽 첫 도입",
-      "shop": "스포츠서울",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmaFpENV9ubmlUN2pCWUJuN1NodjdzU18xMzBQODViQWJPVDVvTzlMVW1rYTFabzZsVlRtWFpTdHpGNlRzMzdoenBtdV9qZVBRUlBRNTVhblE?oc=5",
-      "published": "2026-12-22T11:52+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-5e4edaaba1",
-      "source": "뉴스",
-      "title": "[위클리오늘] 이마트, GS샵(12.22)",
-      "shop": "위클리오늘",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iNHUwazVvdmdMVnFQN2l4enc4bEp2LU5TTFhlMTRSSU1FWU92cXhKWGVjOFNFTFM3cDkzaFB5alNBZElnalBtRFNsZl9ldXVsZ1BfWUdHU19zdlpNZjFDZHAybUU4UnVTck1VUUZn?oc=5",
-      "published": "2026-12-22T11:47+09:00",
       "collected": "2026-12-22T11:56+09:00"
     },
     {
@@ -470,18 +854,6 @@
       "collected": "2026-12-22T11:56+09:00"
     },
     {
-      "id": "gn-0292fd54c5",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입",
-      "shop": "글로벌뉴스통신GNA",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UcWxpUWdHNzBhbEI2cmZjNHNocXBXTE1fVUtWNDhuMkl2QUFJTkw5dXVkT3c4bzVTV1hEcjVvQklVWkp6cjF2bWwxaTFGSEdiMGo5RE9CSXE3QmIwamVxS21UX3g4U0E2dDBhWUdPcGxqVnJQ?oc=5",
-      "published": "2026-12-22T11:16+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
       "id": "pp-2526417d39",
       "source": "뽐뿌",
       "title": "[네이버] 프라데라 호텔수건 40수 코마사 200g 10장 (29,800원/무배)",
@@ -503,18 +875,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758166",
       "published": "2026-12-22T11:15+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-611c089235",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입…전국 점포망 활용 명절 수요 선점",
-      "shop": "스마트경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5naFM0VGhjZWF4N2RkS0dTTVZXczBzMUV5OG5xaU5rd2YycnNqSndsUEFReHFjUWJPMG9YQmFEU2gwdUJPamlZRDU1VjRseVY3RkRtamgwMkNxSkxuWGt5X2Z6S3hRN1lLNFhSZWZKZGw?oc=5",
-      "published": "2026-12-22T10:25+09:00",
       "collected": "2026-12-22T11:56+09:00"
     },
     {
@@ -554,18 +914,6 @@
       "collected": "2026-12-22T11:56+09:00"
     },
     {
-      "id": "gn-f906049574",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 100여 종 예약 판매…‘오더픽’ 첫 도입",
-      "shop": "파이낸셜투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Tbk42a0h6bThnbU9IUURvQ1Y4b2dISDh3N1E3eWQtYnNUZkd5YnEwNUs0LVNjQnJmWG1BblFBMTdzQXlQN2pnSS03WllNd2JlV1lMUEV3SjZQcXV3c29sWjVuTDhuRXA1cUHSAW5BVV95cUxQMUNhbjFQaHZKS1hwdk13ejJRYm0wVHc3RWQzRUdhcFpoWjhYS3Z5eEV4cWYtTjdDeWhwMDctUnJWTDVZS09rWlJfYWcteGR0dVVpUFd2VHVlQTBRTE5WcjFOS3d1RDNxQ3dVbTRKQQ?oc=5",
-      "published": "2026-12-22T09:51+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
       "id": "gn-c18ac29987",
       "source": "뉴스",
       "title": "에이수스 ROG Zephyrus, CES 2027 신형 노트북 예고",
@@ -575,114 +923,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDWmRSUjlBLV9NNzhWTW8tOTZEbGIwQ2Q2Zkl6dC1PWWJaNmg2bVBGQUN2aGIyNUNOdkltREUzRnc5d3czSjVIMnVEZ1FZUVZiQVZsQWF4M0RfOUkwckh0Q1FDMWc2MW5Mb0NUQndFajg?oc=5",
       "published": "2026-12-22T09:25+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-1e057957c4",
-      "source": "뉴스",
-      "title": "[유통딜리버리] 이마트ㆍ세븐일레븐ㆍGS샵ㆍCUㆍ메이크샵ㆍG마켓ㆍ배민ㆍ쿠팡",
-      "shop": "대한경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CbW1TRmx0eFRNOUd3UnN4VWFuQU0yNmwwTlBwT0l3MVluSzZPVnhNLTl3TWwycVRYRWMzVUVQdmVwaUtuTTFHYUpXSGNWRFhtanZzOEJyU1ZUQjlqallPQk5rUkVwMjFqVkJKWDlZNkxLVTdq?oc=5",
-      "published": "2026-12-22T09:22+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-c0afb4ee86",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입…귀성길 쇼핑 편의 강화",
-      "shop": "m.thepowernews.co.kr",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90V2JXYUs3cWFZRWZ3YUtMcGxhNWhCNDl0TzFEbDAyczZpcHB0RDhZeEtoUDRiay1XM2szY3BtVUczRml2NVQ4eDM5THNlWS0yNWdEME9LaFkyb2Y3Vk9KajZ0a2VaaWNXSFpzNFFsc3F2QkNYUXVqVGp0N3g4QQ?oc=5",
-      "published": "2026-12-22T09:20+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-c197572fa6",
-      "source": "뉴스",
-      "title": "설 선물세트도 고향서 픽업…이마트, ‘오더픽’ 첫 도입",
-      "shop": "헤럴드경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kYURlMER4cHhYZWt0eUN6V3RQYi1Gc01hUUZ6UDRNMWQwdG1BeTVIZ0ZnYUlPTDRzLVY0NjJud1N2a29pWlExWnZIekxpSFRpX0x5ZjRR?oc=5",
-      "published": "2026-12-22T09:20+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-c8d5616c18",
-      "source": "뉴스",
-      "title": "[유통갤러리] 이마트, 설 선물세트에 '오더픽' 첫 도입 外",
-      "shop": "뷰어스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VeFMxSkthZExValJDaUxZanZlN3Vjb1AxMXRYREVGMHpqa19oeDFCa2dtYnFyMGxKaWQ1VTM5SHp1SHJNQm1qVUZiQmNqTkNKdWpWWG5yaU8?oc=5",
-      "published": "2026-12-22T09:19+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-77d6e687e9",
-      "source": "뉴스",
-      "title": "이마트, 전국 점포망 앞세워 ‘오더픽’ 확대…명절 선물 시장 공략",
-      "shop": "한국아이닷컴",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CTk8yQS1rd0xDSnlXWVJEdXFmZTEtcHctal9ZbTloRHhrM3VqVXFpMFNzemphN25ubzR2NS1aVkdOV0tXU0w4QnJZeE93Wm9CSF9YeWNRQWVkc08xV0Q3V1pnMzZtcEJUMVBF0gFvQVVfeXFMTzM2Z1RGWU54VVh6S1hNRzlRa2N3ZjlCYk02Mmt1Vm96LU9iSEVzbFlxWjJiQ21NNUdSYjQwSlJlanZ2MEpjclFOUnJiZVpFY2ptNDhycGE4TDJKU3NzZGpieVVNV2pOYmd2OHNXM0o0?oc=5",
-      "published": "2026-12-22T09:10+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-2207b6f5cf",
-      "source": "뉴스",
-      "title": "유닉스, ‘캐치! 티니핑 미니 드라이어’ 이마트 단독 출시",
-      "shop": "로이슈",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RSTF2QlRoWXk5TjRnZ3BTckFqUTJtWDV3S2M2dUpOUmlhYnJNTjN1QzhURUdwMW5kbVZ3bHFQelBzVlpBUENoWHByTndiZmNxVW94d2FfeTljU0RBQlVCNnF4blliREZHRi1UVVJ2anRyYVFJbW84OXJn?oc=5",
-      "published": "2026-12-22T09:00+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-e9f5512496",
-      "source": "뉴스",
-      "title": "“고향 가는 길에 가볍게 픽업하세요” 이마트, 설 선물세트에 ‘오더픽’ 첫 도입",
-      "shop": "신세계그룹 뉴스룸",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSXBKUGw4ZzJxaFg2UGpoSnV5WGYzbG1BX1FNWF9qSU1LLTBXbVl2Z0hMc1BnSUZ1YjlfMW5kNHl4M1FDLTdMRDcwWk1YQ1kxaXMyYXVSTTF4aWxPQzBkakRSVkJLM3JZMEp2MUY1ZWhleUZFZTJF?oc=5",
-      "published": "2026-12-22T09:00+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-329f2fce15",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 ‘오더픽’ 첫 도입…고향서 찾아간다",
-      "shop": "서울타임즈뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82UFJtWURLTWZLUDZJaXVYYVpodXB2Y0xTcFJhVnZJcmc5X3ZMWnItbWVBWlpBTm8wSW9EZmM0bzlQXzNwemFSOEFIUkctT3M5Smp6RDZXaVhtNG40ZTRMM2JtRkRaTHRUZHo4?oc=5",
-      "published": "2026-12-22T08:56+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-d54d0b6ac5",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트에 ‘오더픽’ 첫 도입…고향 인근 점포서 수령",
-      "shop": "한국금융신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pdUlwUTRLRy1VYkJCYnZVTUJ0M0RXMFpZWGVWNnZabGdwekZtaU50Zjk0bTl5WXNoUEptemZxRTdGaDBqeEJiSHlMQjA3VnN2RG1fMGhSV25nWm9aZjhpV3F3NTl2cGNjemNNRGI2X1oxNlFjbzVDWUx5YTk?oc=5",
-      "published": "2026-12-22T08:44+09:00",
       "collected": "2026-12-22T11:56+09:00"
     },
     {
@@ -698,42 +938,6 @@
       "collected": "2026-12-22T11:56+09:00"
     },
     {
-      "id": "gn-fb96daf52e",
-      "source": "뉴스",
-      "title": "\"설 선물, 고향에서 찾으세요\"…이마트, '오더픽' 첫 도입",
-      "shop": "뉴스핌",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HVWkxc0UycncwNFlheEcxNFp6UVpXS1JxcjFxbnNFZnowdGZKOWVON3RPWGdUZHlBZTdFenhITnVScDdyUXRzZ3UzTU43ZDlxYy1aOVlLNk1qLU1t?oc=5",
-      "published": "2026-12-22T08:14+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-2d5c0f8050",
-      "source": "뉴스",
-      "title": "이마트, 설 선물도 ‘빈손 귀성’…오더픽으로 고향서 픽업",
-      "shop": "이로운넷",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bUFXVWhyZmlQYnZVTDAzamNiNVNkVXlUbU9YTHZya000YWJWcjdkMEt0VVVDWGhMNFV3eFlUNjByS0NRSm1MOENxbG8xQy12cUxzUFlQc3RBV3VsUlZ3Uks5Q2RCQQ?oc=5",
-      "published": "2026-12-22T08:09+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-4d11e12939",
-      "source": "뉴스",
-      "title": "[2026 행동주의 분석] 삼성생명 지분 팔라는 요구에…이마트의 영구채 해법",
-      "shop": "딜사이트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ybTRkVjB4b2RTMEtBbEZ4XzlHWjB0MDM3TklLNWh0alRzV1VCZEVaZFNabkRPdHZRdzFpeFV3UG5WLU02RkdBSEdFc3hqVWs?oc=5",
-      "published": "2026-12-22T06:45+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
       "id": "gn-3c18da7817",
       "source": "뉴스",
       "title": "메모리값 상승에 내년 PC 출하량 11.2% 감소 전망…보급형 노트북 줄어드나",
@@ -746,18 +950,6 @@
       "collected": "2026-12-22T06:49+09:00"
     },
     {
-      "id": "gn-6813a69b6f",
-      "source": "뉴스",
-      "title": "이마트24·CJ대한통운, 신규 택배 서비스 초반부터 삐걱… 수거 지연 논란",
-      "shop": "브릿지경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPX1lVcWdGbmN0STliTkdES3dKSV9YYkJ3ZXdtLUlmYzA2LUJ2UmJLQmF3MEEzNlZocXN0YjdwejJ5d0RZb1pFZV82aXVOeDRUS2s1akItUERpZw?oc=5",
-      "published": "2026-12-22T06:01+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
       "id": "gn-86f220d8da",
       "source": "뉴스",
       "title": "‘딸깍’마저 사라졌다… 마우스 대신 말로 일하는 시대",
@@ -768,150 +960,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbGQzVDc5aTNPRnpqLUpfQnJxVElZZWRkWnRmOGtuQ2tSdHNxVFlLYXpKaE1BMXlzaG1pbHhsdmZud0xUa3VJNEd3bG9Jb19Cczd6eDJoWFJvaDA0NWU5aHB0ZldaSUh6SktBRXFVZ1VPRTBNSzBXbUFaOHVrSTJVT1NtWQ?oc=5",
       "published": "2026-12-22T06:00+09:00",
       "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-2b4ea33ed4",
-      "source": "뉴스",
-      "title": "이마트, 설 선물 세트 100여종 예약 판매…앱 주문 후 고향 수령",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90R1dSaGdocEJYM1hNZC1VWnFRSzJPM09Va2xtU2NyV0huNDg1bm5yM0ljaVdsZF82aklkTExUSU5wb3FrRkdfWHJTYTc0dEdGTDZKOE5jdlpvYTTSAWBBVV95cUxQSllGWmYzWEhBT2xaLWRiTDM4WThPdXZMMnVBbjF1eC01OFdDS0gyTDVZcXk3TGxmc1ZiZ2tpcUh0TEo1enFtdXZzbnVLZVhzTVE1SW5GUjU2RjMtREg3RWQ?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-5a02812587",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 100여 종 오더픽 예약…최대 30% 할인",
-      "shop": "뉴스퀘스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uM2RZRjFBNDgyZ1ZoMmxuOTFfcGJ4QlNfZ0UwcGZST09BQk0wTU4zbTM0QUZYdHNUdThNZUxiVjJfNVd3eW9MdzZFTDFSUjZTVzk2aVY4bzV6dGhuZ19iMm5MOWh5ZlljQWJlSDhRZw?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-90876a994a",
-      "source": "뉴스",
-      "title": "명절 쇼핑도 픽업 시대…이마트, 설 선물세트 100여종 오더픽 판매",
-      "shop": "디지털데일리",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKbGhONHp3QlZvckNRb2RqeVdPS0ZIZGpwQV95ejBvdm9jRTVpa2RGR1VaTU5fS2NzMjAzQWxGU0lYbS1hSVFZcmMwcXZ4ZnNyRW00SHE5MVlsZjZMNUNFdG5rU0Y?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-03359705b1",
-      "source": "뉴스",
-      "title": "이마트 설 선물세트 매장 픽업 ‘오더픽’ 첫 도입",
-      "shop": "뉴스클레임",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McnZFZ0hNd2gxZXprdmtZWm1wZ2s4ZWlieEl1SlA5RU9oV2p4T1ZicUNJMUgzSWFQSHVLQTQta093b0JObmhWYVZpdG92QkwySjhHYWxXYTNJZlpsTTNLN1FmUTBHbkJoUmFEQWota1LSAXRBVV95cUxOOExKbk00Z18zWFhhckJKVFplMGlyU3VfbmYwQ3B4R0JqbHRyN0lBNERDVFNOMXdLakQyV3EyYzFqQVNucEpqdmRBOE4wRGc5QTV4SGtVUkhzSXpRZHZwNjFrOTFyQ2JQMEptTkRoQW1lRUtRWg?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-ccc663d2f8",
-      "source": "뉴스",
-      "title": "설 선물 고향 가서 찾으세요⋯이마트, 명절 선물세트 ‘오더픽’ 첫 도입",
-      "shop": "이투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84MlJhMFRzbVNTd1Q5Y1dURDRaTmFaYjgxQU1mZ2NXVnRGSHVhSnBSazVUek00ZlhqTHdZNTFNaWY5TmxteG1YU0hzSmZzYXgxN0Zraw?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-deef2f520d",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 고향 인근 매장서 수령…‘오더픽’ 첫 도입",
-      "shop": "열린뉴스통신",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16TVdUa1h0VHBsZVJ2dXcyRUlRcTZmaFJJOUFxcEg1V05GVGQ5VzY2WHR3MDNnOXZDTldya0hWLXpmSk9pUGUyREJ0c21HZkpUZWZSU21HLWdMVkZET2g5Sm9uX1dDQQ?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-56b06f3209",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 사전예약에 ‘오더픽’ 첫 도입",
-      "shop": "이코노뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82Q21MNGhkWW80aE5Ra0lzSDVvc2NGMjJQcEluQ0ZLTjU2bVpyMUU0UW5YY2tsYS1zN3VPTFlEUWFlQmt5OFhkWkNjR1BobURRZk5vaUN2b2N6T29MQ0ttalUxQWFxZmtMMGJlb0lR?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-2c1bcafca3",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트도 매장 픽업…고향 인근 점포서 수령",
-      "shop": "한국면세뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dEhQTUFqdVBlVWNncTFMRFVpZjBXZnVvelZEYllVdUNRd3NnSWVHcXVaLWRBZ1plT3J3WWE0YjRoU2hZeGVBRUNwY2NFdU9fMjExM2ItUWJMTjhqaXVFM0RPa2JKakJBbUE?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-d727d65df4",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 100여종 '오더픽' 판매…고향 점포서 수령",
-      "shop": "더퍼블릭",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82aG03UmNqYlpaLVhPUTFLTnVTUDRZRzhmM2tZanpGczN6SXNsWGh6SVBPd0VWbHdNdW5EdzRiU21qM3MwQnBPeEVsV0QxMTZwcWk1NHlENnJOWXN0SzlBOVgzYmNuaTdzYllJ0gFvQVVfeXFMTm9aTTM1WXNSQml1LVY4N1BXdjVkUi16NXdRTGV4SFNILW9iX2V6cWwxMHFTRUZITmQwVXpDQUt5VWRHR253RV9semZ4WjQzUXg4R2NjcTZFX2t1R011UkdmcVVXZUU5MGlacFNyTmNZ?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "gn-28cfa1441a",
-      "source": "뉴스",
-      "title": "설 선물 미리 사고 고향 인근 매장서 픽업…이마트, 설 선물세트 ‘오더픽’ 도입",
-      "shop": "동아일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aUDEwYzhiLTd5cENtdjZIamVvc19JZjNkSG9icG9UUmpfYkY5bFB0QzJIR0RkWlIyREEyREVoY091UjlST2oxVDhybU9ybzlvSU5HaTc4WkR5bkhnejJRbDBlazBqekVvTGJnanlUeThIcnc5Q1HSAWZBVV95cUxQaGprTW9VSmZRdDR1d0IyMjdBcXRlRHZwZTRraUM5QmZpUTMwejBTOUlhNUJBVC1JMHp2VHN6Rl91b1VYTHFRTnQxYU15T1JOQUhoQVRpUWowZFRfSndMS21OSUZBU1E?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-d31dbd4b2b",
-      "source": "뉴스",
-      "title": "무거운 설 선물, 예약 후 고향 근처서 받는다…이마트, '오더픽' 운영",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UX2U0WGtYNkVQbWZmdzBOOGtGWXN6eGhFMDEtZXFXZU0zS1UwUzRjaU5ydklpaUY1SzVqenNha29XTGZ3N1RkcEJVcWU4OGRITTVHeUhrV2FQWklVZUFoWNIBeEFVX3lxTFBvYmRMcjd4NGpWOWpvYWVUSWZfT2VEZmYzYkFpdzQxR0toZVo0enFHU1g3N25BY1hBX1QweHYwLXduWlplZzd2RTgwQ3l0ekhncGUyT1ZGZTlGdlYtWG96UjJnTU5mbkFaakNUUmhMVWhNX3hWUlJ5bg?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-a618dd7f14",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트 앱으로 주문하고 고향서 픽업…오더픽 첫 도입",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kYTdCb3dibXpFRHV1YnZZcXNQNk9ZdUNseG9ob3pmaFQ3UzVfUUdXWjFpZmU1X1R2OUVHZlRUQXo5UFdwVkpVdTY3WTI1eXA5Rl9MaU52ejBZc25vM3N5dA?oc=5",
-      "published": "2026-12-22T06:00+09:00",
-      "collected": "2026-12-22T06:49+09:00"
     },
     {
       "id": "gn-31c9fd1a42",
@@ -1358,16 +1406,28 @@
       "collected": "2026-12-21T22:29+09:00"
     },
     {
-      "id": "gn-ee06cc70a4",
+      "id": "gn-966ff35edd",
+      "source": "뉴스",
+      "title": "글로파이 노트북 파우치 거치대 케이스, 17인치, 블랙, 1개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04b3RrT2pReTdHY1pqaVVCQ1lkUVBtYVJKYWNscTgxRG9FaDczWmdYQnJyRUtoSlFDM01Lb2liSjY?oc=5",
+      "published": "2026-12-21T17:56+09:00",
+      "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-72a73ea3eb",
       "source": "뉴스",
       "title": "[노트북 단상] 처용의 바다에 들어서는 AI데이터센터",
       "shop": "부산일보",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tWXQ2RE1oNFZJQUtoSjhXYjdENnl6NWVtXzVsU3RzaFlYOXVncUVIejkwVFRvYUlyWnRIYVVIWGYwR0pTMGZodjlvMG5yb3VjVlJ6dGNabDdWLUptYnEteTNabU5vbWZZbkFiSldKVW1JbnJr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FMGU0ZUNWVlhVT0JOR1k5c1MyM2ExcjBKaEFSNWNFMG9ZWXA4ODloaFM1RkJGV3BtNGd0eURZUVZtVkMwNXhtR3h4NGxXSkM5dkNwNm9ZVUV2T0hNRkFmeGppUGthMk81bERBYUZyMXVFRjlyWnNvcw?oc=5",
       "published": "2026-12-21T17:56+09:00",
-      "collected": "2026-12-21T22:29+09:00"
+      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "gn-cc83f82f95",
@@ -1404,66 +1464,6 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fRUY2Y3VQLW13dmxpQ1ZwR3U1LXVFQWhJN05vdXZoMUcwVjBpS2dQVmNUNlllLWw1OW5UQUVUVllLeWpSdnZlc3dSLUZqX2NDZmtJc3BENGhCNVJKNkpFbnFGRHNlT1ptTlB1ZHRaVmFmOUZxUndZ0gF0QVVfeXFMUDRWQWRWc1V2Q1dMZ0VGQ3cxQmQxTzkxOEZCWERWUmhkMDFqd1QzenlIdU56NWF5czZJUEozcks5bG43Y1RuSV9Rb2RORjliVUFxaUlfNjFvY2JHRHNTc2h6dFhPeDBrcTZQZkFIYWtBV1hOQmg?oc=5",
       "published": "2026-12-21T17:09+09:00",
       "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-672545f5c6",
-      "source": "뉴스",
-      "title": "HP 450G5 중고 노트북 특징과 구매 전 살펴보기",
-      "shop": "재경일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EckJjeXBCWVNfUUFaX0NZUERhY3dKTzJrNHBrb0Y3akFFRml4S1BLTXBsZ3RQZEhOY2lzcmRrS1JCeXBqbHNIbEdPRQ?oc=5",
-      "published": "2026-12-21T16:42+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-4cdc4dde86",
-      "source": "뉴스",
-      "title": "이게 16인치 무게라고?…LG전자가 또 일냈다는 '신제품'",
-      "shop": "위키트리",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SeEhJOEh2R2NsNjlzdDNHazg2cmdRd1A1S3B6V0I3RTJzVHdGSElIdmNLU1kwcjdTWjJESEFNVFl6SXJwMjVTRF92akVRMnlnR0JPSjRn?oc=5",
-      "published": "2026-12-21T15:58+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-a123454d0c",
-      "source": "뉴스",
-      "title": "16형 노트북이 990g…LG전자, ‘에어로카본’ 입은 그램 프로 공개",
-      "shop": "비즈월드",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tR2NZZk9PUHc3Y2hhYkVVeXJILV84bzd1eFlRaUxuZW1EMXYzZDhyLVN5bkl0dmxBTkF3VDgzM0t4dXBQbTVwQlZSanJDd2c0dkNQbV9OdnY4TmVsUWsxc2NXd3hjMEhnb3c?oc=5",
-      "published": "2026-12-21T15:48+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-e04ed9f97c",
-      "source": "뉴스",
-      "title": "16형 OLED 듀얼 화면 등 ASUS 노트북 4종, 12월 지마켓 행사",
-      "shop": "디스이즈게임",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KU1A3Q1Y0Z0pVMEtaTEg0VldJQU4xQnNjWHpKY051NnREaE9DZUpfRHRTbzE4dGJ3dmpkNzFhcWZ5ZFpscFpWSVRPa0k1RDJFM0NDdw?oc=5",
-      "published": "2026-12-21T15:39+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-3945d191e0",
-      "source": "뉴스",
-      "title": "화면 돌리고 1㎏ 벽 깨고...CES서 스마트폰·노트북 혁신대결",
-      "shop": "아이뉴스24",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJT2N3MlhZUndsSWI0NjB6NEtRWGRvVjVobmM5aTQ3TlFYMHNJeFg5bE54QUMzS182OURnYldtbzBiQ2FGSFE5dU5iUQ?oc=5",
-      "published": "2026-12-21T15:38+09:00",
-      "collected": "2026-12-22T19:02+09:00"
     },
     {
       "id": "pp-11227f6e3d",
