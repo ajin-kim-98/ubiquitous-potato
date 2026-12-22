@@ -1,13 +1,270 @@
 {
-  "updated": "2026-12-22T11:56+09:00",
+  "updated": "2026-12-22T19:02+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 이마트",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-ce92b707d4",
+      "source": "뽐뿌",
+      "title": "[G마켓] 국산 청양고추 다대기 맵청이 땡초장 500g (14,870원/무료)",
+      "shop": "G마켓",
+      "price": "14,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758301",
+      "published": "2026-12-22T19:00+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-56a2cfd3c2",
+      "source": "뽐뿌",
+      "title": "[옥션] 밍크터치 극세사 겨울이불 퀸사이즈 (39,890원/무료)",
+      "shop": "옥션",
+      "price": "39,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758300",
+      "published": "2026-12-22T18:59+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-22deef8750",
+      "source": "뽐뿌",
+      "title": "[롯데온] 아벤느 이드랑스 에센스 인 로션 200ml 2개+이드랑스 로션100ml+미셀라 클렌징 워터100ml (롯카 28,800원/무료)",
+      "shop": "롯데온",
+      "price": "롯카 28,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758299",
+      "published": "2026-12-22T18:47+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-3eef8948ad",
+      "source": "뽐뿌",
+      "title": "[W컨셉] 로지텍코리아 KEYS-TO-GO 2 휴대용 무선 블루투스 키보드 (79,299원/무료배송)",
+      "shop": "W컨셉",
+      "price": "79,299원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758298",
+      "published": "2026-12-22T18:33+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-2411ec13df",
+      "source": "뽐뿌",
+      "title": "[네이버] 영천 미니사과 루비에스 1kg (2,500원/무료)",
+      "shop": "네이버",
+      "price": "2,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758297",
+      "published": "2026-12-22T18:31+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-365c9b6d01",
+      "source": "뽐뿌",
+      "title": "[네이버] 바이오더마 에스테덤 셀퓨전씨 29,900 무배",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758296",
+      "published": "2026-12-22T18:28+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-8411524e34",
+      "source": "뽐뿌",
+      "title": "[롯데온] 홍천 비발디파크 26/27시즌 리프트&렌탈&스노위&오션월드 (29,470원/무료)",
+      "shop": "롯데온",
+      "price": "29,470원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758295",
+      "published": "2026-12-22T18:27+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-865bc090d3",
+      "source": "뽐뿌",
+      "title": "[네이버] 인스타360 Luna Ultra 스텔라 화이트, 크리에이터 번들 (1,190,000원/무료)",
+      "shop": "네이버",
+      "price": "1,190,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758294",
+      "published": "2026-12-22T18:26+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-ecea4b839c",
+      "source": "뽐뿌",
+      "title": "[11번가] 위즐 아몬드 쿠키 660ml, 3개 (11,970원/무료)",
+      "shop": "11번가",
+      "price": "11,970원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758293",
+      "published": "2026-12-22T18:23+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-ae72bb14b4",
+      "source": "뽐뿌",
+      "title": "[공홈] 지오다노 기모 카고 데님 팬츠 (27,400원/무배)",
+      "shop": "공홈",
+      "price": "27,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758292",
+      "published": "2026-12-22T18:23+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-f18c0d51e6",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 풋패드 각질제거 케어보습 힐링양말 (4,600원/무료)",
+      "shop": "쿠팡",
+      "price": "4,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758291",
+      "published": "2026-12-22T18:16+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-a003fada10",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 오리코 3포트 3in1 5Gbps 인터넷 RJ45 멀티허브 (9,600원/무료)",
+      "shop": "쿠팡",
+      "price": "9,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758289",
+      "published": "2026-12-22T18:11+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-b7eb473cac",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 롯데 인기 콘+샌드+바 24~32개 세트 골라담기 (20,570원/무료)",
+      "shop": "오늘의집",
+      "price": "20,570원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758288",
+      "published": "2026-12-22T18:09+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-ad273d257c",
+      "source": "뽐뿌",
+      "title": "[카카오]아우라 초고농축 섬유유연제 5.7L(15,100원/무배)",
+      "shop": "카카오",
+      "price": "15,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758287",
+      "published": "2026-12-22T18:08+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "pp-30fd5cb01e",
+      "source": "뽐뿌",
+      "title": "[네이버] 26년 햅쌀 밥맛좋은 새청무(특등급) 10kg (27,570원/무료)",
+      "shop": "네이버",
+      "price": "27,570원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758286",
+      "published": "2026-12-22T18:07+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-526f73b368",
+      "source": "뉴스",
+      "title": "2026년 3분기 인도 PC 출하 8.8% 감소, 메모리 비용 상승·조기 구매 효과 소멸 영향",
+      "shop": "스페셜타임스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIOFNOdjdwdGFkMXozbnV6aC1WaDZmZjJEcG9GMmtGVnRndjQ4MEtnSjFzaFBtYno0Nkp0T3VrZkRhQk0zdnYxSEtsSnpuLWdfVUhENktoa1RPYV94TDZHdEVqa1I4aURVaElaTzZiaGdfRkk?oc=5",
+      "published": "2026-12-22T17:21+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-b803775f46",
+      "source": "뉴스",
+      "title": "[체험기] HP 하이퍼엑스 오멘 16, 가격ㆍ성능 “굿” VS 배터리 용량ㆍ무게 “글쎄”",
+      "shop": "ER 이코노믹리뷰",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qd2pSVmJraEVPZlJNOFZqOGdKSDZtaDdkQno2S2pWNHpwd19ubmZuTkdpTFFRRm5mZnBOZ3c4ZnZHcVN4cnAwX3IzMXZtU1J6RC1VZXg1cjk2VV9PZDhhNWJIVVZ3cktlbGRQag?oc=5",
+      "published": "2026-12-22T17:00+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-ff7eab80ac",
+      "source": "뉴스",
+      "title": "노트북을 PC로 만드는 마법... OWC '썬더볼트 5 독'",
+      "shop": "PNN",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JZ25Mdzg3UEhKd2hmZjVXc1AxS2NBdHpkWUZvdUZmM09YM2RIUFN0RUpqQkdTR1Y4N2lJcE9LZFFtcmZVWjdra1cxc1hLRVdnamdZSVp2SFJvWmhiRS1mcFh4ZUNwdzU5?oc=5",
+      "published": "2026-12-22T14:48+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-577668919c",
+      "source": "뉴스",
+      "title": "[단독] 승무원이 실수로 승객 노트북 파손…에어서울, ‘헐값 배상’ 논란",
+      "shop": "에너지경제신문",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KWG5TS1lzc0xIazRoR2E0clNseERKaEtCY0taTWY4N28zQTlsVXV6Z2Y3d3ZrNmM3WDlMbkFubngxZ293OEI2N3hnNGhlaU1HUjZsNUpRME5vWmRxS2wxeHdsWQ?oc=5",
+      "published": "2026-12-22T14:15+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-f09f0faf4e",
+      "source": "뉴스",
+      "title": "HP 14 코어i5 13세대 노트북 살펴보기",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QNXZmNDgyWnBSV1MyM0NkQkxNYV9rV2JXQVNFcWdyd0NaSzZ4SWl4VDJVUGZqN2JNc28zN3ZtdzkzcXFMSEJ6VHZ4aw?oc=5",
+      "published": "2026-12-22T13:42+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-481aab5e29",
+      "source": "뉴스",
+      "title": "쿠우쿠우 블루레일, 연말 럭키박스 이벤트…애플워치·다이슨 경품 증정",
+      "shop": "신아일보",
+      "price": "",
+      "category": "다이슨",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MmFqbVdBMXV0RU9KTG9HbEJwcl91ak5MZXdUaFpYVjBJV2FHRllxMUppWjFmcFdKTHZDaXRSNC1ZLXkwTGhHcHFWWWpDRHdKLVRxVkxpZU5vbjRJUktmelp0S21xeG03a19Bb0ptSHI?oc=5",
+      "published": "2026-12-22T13:10+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
     {
       "id": "pp-99f6a19b38",
       "source": "뽐뿌",
@@ -261,16 +518,16 @@
       "collected": "2026-12-22T11:56+09:00"
     },
     {
-      "id": "gn-5fec5b8693",
+      "id": "gn-f061d57b14",
       "source": "뉴스",
       "title": "990g…LG전자 16형 대화면 노트북 ‘1㎏ 벽’ 깼다",
       "shop": "경남신문",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kNkthNVA0VUtqM2ZPakt3TU9ZTk9xNTQ2Nlg2WUNzejVJZnhCdEJ0MktpcjFoMDlMYUlCTGhoWVJEMUMxNGlnS05jbUJMb3JncFlsSFhfbUNBQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03VjNNaWZxSjBqcWxzYTl3RFZ1d042aTFxTUpXaS1ndXFmZ2c1SmNuSk5TbGU5UU9NV0hGckhDc1ZkNEVSUlNBaXEtby1jNks3elpsVGlmWjdiSjQwWXV4blVwc2R3d2I4Z2JB?oc=5",
       "published": "2026-12-22T10:22+09:00",
-      "collected": "2026-12-22T11:56+09:00"
+      "collected": "2026-12-22T19:02+09:00"
     },
     {
       "id": "gn-02f50f0c87",
@@ -1041,6 +1298,18 @@
       "collected": "2026-12-21T22:29+09:00"
     },
     {
+      "id": "gn-996e16b9eb",
+      "source": "뉴스",
+      "title": "코지 레더 가죽 노트북파우치, LG그램 맥북, XL(15.6-16인치), 블랙, 1개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9famJxSklqQ3FjTjdxRlVYZTZHSk9ibGdQa0I2TGg3Y3o5Um54SFJLZHVZU3cxbkFGSVZhM0drNno?oc=5",
+      "published": "2026-12-21T21:19+09:00",
+      "collected": "2026-12-22T19:02+09:00"
+    },
+    {
       "id": "pp-0af4617f22",
       "source": "뽐뿌",
       "title": "[옥션] 트래드후스 불라디 메리제인 모음전 (42,660원/무료)",
@@ -1185,52 +1454,16 @@
       "collected": "2026-12-22T06:49+09:00"
     },
     {
-      "id": "gn-7309ac0e2a",
+      "id": "gn-3945d191e0",
       "source": "뉴스",
-      "title": "[노트북 너머] 광양시 광양영세공원 30년 독점위탁...검증은 의문",
-      "shop": "이투데이",
+      "title": "화면 돌리고 1㎏ 벽 깨고...CES서 스마트폰·노트북 혁신대결",
+      "shop": "아이뉴스24",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QTnl5Qzd3cUpyV2RWa0JWUDFPeWdadlhOZUpicjFUMEJzbWxoWlVWMWRHdzZwUUV5Tk4ya2NMSkxub3RnbWJ4ckhISmZVRlpUTWpDdw?oc=5",
-      "published": "2026-12-21T15:17+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-26826ea95b",
-      "source": "뉴스",
-      "title": "LG전자 PC그램 15Z960 노트북 특징 및 구매 가이드",
-      "shop": "재경일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50U09JVldVamp0Um5mUjVESk1EVDl4YnM4M0VPNHMxUFJjLVBVV0JmdVBta0tLb2NGdjRwNGhOR2RLZHNpbDdON19rWQ?oc=5",
-      "published": "2026-12-21T14:41+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-89af19addb",
-      "source": "뉴스",
-      "title": "홈트인 알루미늄 노트북 거치대, 1개",
-      "shop": "toss.im",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBXZ0JsTW9YT3F0TVlGVzg3R0xQVnV0Z2c5bUxVZVhVc0lFWm5JM3JfMDlyTmR3eW9hNG9mNm96R2w?oc=5",
-      "published": "2026-12-21T14:35+09:00",
-      "collected": "2026-12-22T06:49+09:00"
-    },
-    {
-      "id": "gn-a5565298ce",
-      "source": "뉴스",
-      "title": "[특징주] LG전자, 신형 노트북 '그램 프로' 공개 앞두고 4%대 강세",
-      "shop": "아주경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNi1nMUlla3ZtbTUwckFBZ1hkbU1kUWFZUHl4d0RoZjl3aThCRUhSeDBMWU5kWnpsY09SOVpuWnozclYwazBhaGxXc29BMnJFUkpjOGtTU2pFUQ?oc=5",
-      "published": "2026-12-21T14:20+09:00",
-      "collected": "2026-12-22T11:56+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJT2N3MlhZUndsSWI0NjB6NEtRWGRvVjVobmM5aTQ3TlFYMHNJeFg5bE54QUMzS182OURnYldtbzBiQ2FGSFE5dU5iUQ?oc=5",
+      "published": "2026-12-21T15:38+09:00",
+      "collected": "2026-12-22T19:02+09:00"
     },
     {
       "id": "pp-11227f6e3d",
@@ -1317,18 +1550,6 @@
       "collected": "2026-12-21T14:23+09:00"
     },
     {
-      "id": "gn-40530dd4df",
-      "source": "뉴스",
-      "title": "LG전자, CES 2027서 990g 16형 ‘LG 그램 프로’ 공개",
-      "shop": "NSP통신",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wMFJTaUNoQk53OU9jZTNaNGxOVmVod3NIRWl1MVIwZjFUSzRjRGNYRkN0TTNpXzNmUnYxSGl6VkV2dU1hQlJNVjE2V0pLVnczZEpvdG5JMTE4YVB5TDBGMw?oc=5",
-      "published": "2026-12-21T13:50+09:00",
-      "collected": "2026-12-21T14:23+09:00"
-    },
-    {
       "id": "pp-fb645087c7",
       "source": "뽐뿌",
       "title": "[지마켓] 두툼한 삼겹살 500g x 6팩 총 3kg (24,900원/무료)",
@@ -1338,18 +1559,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757914",
       "published": "2026-12-21T13:49+09:00",
-      "collected": "2026-12-21T14:23+09:00"
-    },
-    {
-      "id": "gn-97d4862f47",
-      "source": "뉴스",
-      "title": "아트뮤, 모니터·랜·충전 한 선으로 연결하는 독 출시",
-      "shop": "https://www.newsphere.kr/",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkNTdMYnp6bTFRUXd0aThOTUl0Nkc4TE96QndoeFhITGhSSERaMTRKRGlRRlhoc0toV1BCRHRmcE1UN05WTDBIdkdXYkpBTFl1eFl4OHkwcy1CM28ta2JrRVJpUUdtbVVD?oc=5",
-      "published": "2026-12-21T13:46+09:00",
       "collected": "2026-12-21T14:23+09:00"
     },
     {
@@ -1413,18 +1622,6 @@
       "collected": "2026-12-21T14:23+09:00"
     },
     {
-      "id": "gn-ed5afb4857",
-      "source": "뉴스",
-      "title": "‘통합 진에어’ 출범 앞둔 에어서울…승무원 과실 인정하고 소비자원엔 ‘소통 이력 없다’ 주장",
-      "shop": "뉴스필드",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNRUNBVDNBeDlkU2Y0UUd2aXItUnROVUYwUUhtc00tTUtta1dnZ2c4OTlKUWlZZ2ZVQmd5VEVwQV9DcDdpN0VIRW5MSlotLXIwWFhrTkh4OGlRYW84Nm5keDBfMDM0UmMySnZoVWFIQ0ZNaHdwVUNBMFp5YklEY21EUWprdG5ZSjhOZnhWTmtHWE9aZ0ZfTmdGNXlxUlRCLXdfVmVqdk1QcDhERlpRM2JIbXBteVhrcG9ZY2ZFTmZ4MnVRUU5yRzFpVXU2SjVvNUNzY0xLa3UydEdNZ3MtRWxHWVVyZlg1YnZuUnVCcFZIdXdFYjVDNXRtcE9kVHlZMHpKS3VzMTJ0MmZtX1dnZzRHWEM2aEhjMTlzeUtyek15NVZ5cVJTY3FUaDd1bE9Rd1lfRnlV?oc=5",
-      "published": "2026-12-21T13:30+09:00",
-      "collected": "2026-12-21T14:23+09:00"
-    },
-    {
       "id": "pp-255963cf77",
       "source": "뽐뿌",
       "title": "[11번가] 멕시카나치킨 후라이드+콜라 1.25L (14,700원/무료)",
@@ -1449,16 +1646,16 @@
       "collected": "2026-12-21T14:23+09:00"
     },
     {
-      "id": "gn-99b11c4f4d",
+      "id": "gn-f5c87e28ad",
       "source": "뉴스",
       "title": "다이슨, 온라인 시대 대응 매장 전략 변화…체험·상담·사후관리까지",
-      "shop": "뉴스1",
+      "shop": "파이낸셜뉴스",
       "price": "",
       "category": "다이슨",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QV2I5VVRUcm9YLWg5NUNRc05xek90czQ1LXd1a3NZRUptNENpT3Q5Q3F3RV9WWlltSk4yQ1lVQlN0V0gteDFObV9EQTE1eDkxWXFOcW1BN3V5WHNLU0g4cmloMDA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zQW51SWo1aUpTelZ2dDZjUTZ3cUN4ODVHNkN4WERFZjFKTTNnMm5aQ1pUZ21YNDlIaFNUcmtDcTRodGlpOV9wclB0NHVxV2dzOEdKNkdQeGhGQQ?oc=5",
       "published": "2026-12-21T10:54+09:00",
-      "collected": "2026-12-21T14:23+09:00"
+      "collected": "2026-12-22T19:02+09:00"
     },
     {
       "id": "gn-d76446839a",
@@ -4245,186 +4442,6 @@
       "collected": "2026-12-15T17:04+09:00"
     },
     {
-      "id": "pp-a94ed551c1",
-      "source": "뽐뿌",
-      "title": "[11번가] 시골집 보리된장 1kg+1kg (티멤버십 11,880원/무료)",
-      "shop": "11번가",
-      "price": "티멤버십 11,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756671",
-      "published": "2026-12-15T16:35+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-4564c794d0",
-      "source": "뽐뿌",
-      "title": "[네이버] 맥반석 버터구이 오징어채 30g x 6팩 (7,600원/네멤무료)",
-      "shop": "네이버",
-      "price": "7,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756670",
-      "published": "2026-12-15T16:27+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-32285f23d8",
-      "source": "뽐뿌",
-      "title": "[지마켓] XBOX 키프티콘 10만원 (89,900원/무료)",
-      "shop": "지마켓",
-      "price": "89,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756668",
-      "published": "2026-12-15T16:22+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-4f499dae9f",
-      "source": "뽐뿌",
-      "title": "[G마켓] 고체탈취제 350g x 3개 (18,900/무료)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756667",
-      "published": "2026-12-15T15:59+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-74d1127bdb",
-      "source": "뽐뿌",
-      "title": "[11번가] 시골집 청국장찌개 450g 6개 (17,900원/무료)",
-      "shop": "11번가",
-      "price": "17,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756666",
-      "published": "2026-12-15T15:55+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-e48574903c",
-      "source": "뽐뿌",
-      "title": "[컴퓨존] 7800X3D + RX 9060 XT 16GB 외 다수 (1,849,000원/무배)",
-      "shop": "컴퓨존",
-      "price": "1,849,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756664",
-      "published": "2026-12-15T15:48+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-7bd4c86fd8",
-      "source": "뽐뿌",
-      "title": "[네이버] 필립스 SkinIQ 5000 전기면도기 S5880/33 (124,000원/무료배송)",
-      "shop": "네이버",
-      "price": "124,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756663",
-      "published": "2026-12-15T15:44+09:00",
-      "collected": "2026-12-15T17:04+09:00"
-    },
-    {
-      "id": "pp-4db93afd40",
-      "source": "뽐뿌",
-      "title": "[CJ온] 나이키 스포츠웨어 클럽 써마 핏 패딩 재킷/ 그레이 (현카127,780원/무배)",
-      "shop": "CJ온",
-      "price": "현카127,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756252",
-      "published": "2026-12-14T07:21+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-779e11376b",
-      "source": "뽐뿌",
-      "title": "[11번가] 구글플레이 기프트코드 8% (다양/무료)",
-      "shop": "11번가",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756251",
-      "published": "2026-12-14T02:50+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-42704b9490",
-      "source": "뽐뿌",
-      "title": "[옥션] 닭다리살 정육 1kg+1kg (15,900원/무료)",
-      "shop": "옥션",
-      "price": "15,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756250",
-      "published": "2026-12-14T01:57+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-2460e4f636",
-      "source": "뽐뿌",
-      "title": "[네이버] 에어팟 프로 3세대 (283,130원/무료)",
-      "shop": "네이버",
-      "price": "283,130원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756249",
-      "published": "2026-12-14T01:12+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-ed2b56c817",
-      "source": "뽐뿌",
-      "title": "[토스] 더 빅토리아 플레인 500ml 20개 (타겟쿠폰4,950원/무배)",
-      "shop": "토스",
-      "price": "타겟쿠폰4,950원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756248",
-      "published": "2026-12-14T00:56+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-071c07088d",
-      "source": "뽐뿌",
-      "title": "[네이버] 네이버멤버십_ 목우촌 로스구이햄, 살코기햄, 뚝심200g, 스파클 생수, 세척사과2kg, 하림 치킨너겟2, 이디야커피 (다양/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756247",
-      "published": "2026-12-14T00:53+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-d2733ece71",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 도브 바디워시 1L 3개 + 샤워볼 1개 (16,704원/무료)",
-      "shop": "오늘의집",
-      "price": "16,704원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756246",
-      "published": "2026-12-14T00:36+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
-      "id": "pp-5fadb6f97d",
-      "source": "뽐뿌",
-      "title": "[지마켓] 소문난오부자 재래도시락김5g 54봉 (유클15,570원/무료)",
-      "shop": "지마켓",
-      "price": "유클15,570원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756245",
-      "published": "2026-12-14T00:31+09:00",
-      "collected": "2026-12-14T08:06+09:00"
-    },
-    {
       "id": "gn-4829de1e99",
       "source": "뉴스",
       "title": "다이슨 코랄 쿨샤인 (Dyson Corrale CoolShine) 헤어 스트레이트너",
@@ -4675,18 +4692,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZ1o2UmVTMEJnZXZvWXVLZEFRdFlKMzhaT3hZYndhbkM0a1Y2YVNqNTFjeWdUSS1ocHB0NTNvZk9aWHo1RmJuZGN1S0hWMVBpZ3VQX2tsdERyeXpMOWJaUDBUcmdiQmNGRklV?oc=5",
       "published": "2026-12-07T20:59+09:00",
       "collected": "2026-12-08T23:15+09:00"
-    },
-    {
-      "id": "gn-1084fe7aec",
-      "source": "뉴스",
-      "title": "국민의힘 \"조희대 탄핵 기각되면 민주당 해체해야\"",
-      "shop": "프레시안",
-      "price": "",
-      "category": "다이슨",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QdEFVdlU4MlNHUVFXSTBaS2JPUU0xbTJXSE5SZUlDNko3RzdDUlFtWmdSX0dQTzhLNzhlWWJFaThZNVpKV09ybjdmRWlVdjZRSkd3ZTcydVViVS1tcmJmVWZURFBxNVFod3pF?oc=5",
-      "published": "2026-12-07T20:12+09:00",
-      "collected": "2026-12-08T12:03+09:00"
     }
   ]
 }
