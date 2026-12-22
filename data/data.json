@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:30+09:00",
+  "updated": "2026-12-23T07:25+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -13,6 +13,234 @@
     }
   ],
   "items": [
+    {
+      "id": "gn-cbdd2a13aa",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 행사…연말 먹거리·완구 할인",
+      "shop": "로이슈",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VdUlwMktLeXRRZXI5VWVPMEN3YjR0dDF4dnBSVUFRWWpZVmtPTnJTZWtSdEI0QnVwSHd1czJvem8wSkx6Q3R5MVVULTBHY3RHZnNQT3lGYld6dHFhd01RYk4zOWNOcnU5aUZGamNMdVFIcUZJcUx4Ukh3?oc=5",
+      "published": "2026-12-23T06:50+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-fdb1765d4d",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 할인전 2차 돌입…연말 먹거리 최대 50% 할인",
+      "shop": "더트래커",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mRWY4b0UyOGRTMDNDWkRBNE1GeHA3aG1lU1dvVEVXeFdFWjBaSHdSWlRDdE56Q3ZyWGRKTjBjdW0yOVFYVTVWT2U3S285TjEwMTg5a3kzeUY?oc=5",
+      "published": "2026-12-23T06:01+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-4b075c5fa6",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인전… 연말 홈파티 수요 공략",
+      "shop": "브릿지경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fR08xR3Y5V1BJNHNud1BXRWRxSzN5ZWZXcElKWE1TdEMzUG5DNUY5S0pTU0NvYnBMX2l0d1d2RjJadGR3eEFxYldqMEtNRXdDSWk5bXlIN3ozZw?oc=5",
+      "published": "2026-12-23T06:01+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-37bc62891a",
+      "source": "뉴스",
+      "title": "블랙앵거스 반값…이마트, 24일부터 연말 할인전",
+      "shop": "지디넷코리아",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvN3p2TUQ2TFZ1SVFDNkNSc2tETklMSldKTjM1MVd5OGpBaDhOMmh3Y3ZCNWRETFJkSktPTnlhVlNnS2J2RktCOFFURmJtdE9LTnE2cnNB?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-de3fbb84a6",
+      "source": "뉴스",
+      "title": "이마트, 연말 홈파티 수요 잡는다…창립 33주년 2차 할인 행사",
+      "shop": "뉴시스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12Nk9fU20xdkg3M3ExOHpDMmlOdGFlY2F0eGhvbnU1SzB2NEx1VGhHdnFTSkQ2U3FMOGthaUJCaGt0NDdWM2dmMzNoaEtzNmxOUUQ5d2dWRnE5akVrX0tkSdIBeEFVX3lxTE1fSUcyRHJpSTA1b0YtVnJyTFU1TFhkT0tCVkx3Ml9xUlZNZ3lRQTF6dXBfRFE0d2xJX0lPUGVRUVJ1TzhWZjlCZXZqR0pweTM0VUZVVFVSN0R3TnZ1XzlmSTBTTlN4RW5Ra0RrenJGTkZkcHhfaXNHQw?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-a16c779d20",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인전…한우·모둠회·완구 특가",
+      "shop": "연합뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNUFqNTlydndDemdpc3FtRUxjTzdIeHpteW9HMkRrZWcyZDVxdW1JY0ZmVVJVVEdqSEIzTUQ5ek5wYVdJTW9OSDFzRWR5Tkp5ZXhSeTNucnJZRmvSAWBBVV95cUxPX2hWZDRHVzV6S1FPZUhVWVhZVGNkNDhIamM4dUZTX2dyY190SF9NLUVhMElwRjAxM25HYlhBc1hwR3RXVzNSb2dhaUNaOVNjX195Rlp4RGNnUG4xNGhZNlA?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-727792ad89",
+      "source": "뉴스",
+      "title": "이마트, 연말 장보기 수요 겨냥…축산·수산 상품 구성",
+      "shop": "라이센스뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NTTRRVnZkcDUyNVpPanFjNlJzMHgwa1F1eUhBcHJ3NWZXcVlKTVl4OUQ1clQ2VndoRlAwSUZINEo0R2RaM2NzSmZpYTZORjhkamlBVVo1ek4tM1dSV3NtWTJkWDlWYkFQNjhz?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-8b599a5e23",
+      "source": "뉴스",
+      "title": "이마트, 30일까지 창립 33주년 2차 할인행사... 한우 최대 30% 할인",
+      "shop": "녹색경제신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZNjg0d3pEeXlxXzF0dzVtck9mSlp1TVRIQTR0NGI0eHFtaWF3QXluZmZKRm1yV2hZQnNlc0JHOHRUQXZ3aWtWbUI1U3VwTjNwM1k1a3Z3U3pWM3IwQlFSRWVhX1E3T21Z?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-1bb3bb375e",
+      "source": "뉴스",
+      "title": "이마트, 24~30일 창립 33주년 2차 할인…한우·회·케이크 판매",
+      "shop": "뉴스퀘스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSGd3aUpZRmVndVpvZlREMk9ERXJ5WUpFWW1lOTlNMzdldmVYT2hIWnNPTUZoQzBIMXM3VlFGYmpLTFEyNWQtN2RjTXQtT3lxNmJ2TzY5ZzJVendXcFFMakQyMV9HbjFScnRaRjM5VQ?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-f77bc36fc7",
+      "source": "뉴스",
+      "title": "이마트, 24일부터 창립 33주년 2차 할인 행사…먹거리·완구 할인",
+      "shop": "이코노뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pc1RCTkJtZHhBdWFFRGtZbE1GOFA0dHV1SnNGNFhsT0pSZDhTeEFwSTBsdU8wT1RDbWtDbzJXbUlpZjlLT210Y1lURzVaNGwwZlg2M2prSUpqbF9HUjE0YUh6bkVFdmJEbjc1SDVVZw?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-38dbc487a7",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인 행사…한우·모둠회·완구 할인",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tbC1xVmtNWGxUYVlrZUtTOEtwUmZXUllJR2xrSDF1UGtLQkFXMDRZTk1PajJ6OEdCejFxVEhsNng4LUI0azNMMEgzZWpiZzBYamltR2xZenJuWElIVUpN?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-23a52ebe84",
+      "source": "뉴스",
+      "title": "[유통소식] 이마트, 창립 33주년 2차 할인 행사",
+      "shop": "포쓰저널",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAybnBEbDVFUzI0SVdobklGSVhMamdZdk9jcXdNUmhLbGNNY0JNYmZCOXBMMHkwX2FiR3FoLU9OeHVBd1NENS11b0tORXRwSmpNM19SUFFTcWdMRDUtYUFjZFVWbDM?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-f822eeee58",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인전 … 한우·모둠회·케이크 최대 50% 할인",
+      "shop": "워크투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOU1VlQmM1RV9JUkt1eXQyS3VWems5c2tLTG5xSHhPRjF3OS1PY2szVUE2a3l6WEFXanZWeGdZZjBHbHk2MDlGeEl1TFJyaFhjSUNNLTBBNW1CV0xPVVF4T3ZKSmtadlhuUlRDVA?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-d74887116a",
+      "source": "뉴스",
+      "title": "이마트, 연말 홈파티∙선물 수요 공략…창립 33주년 2차 행사",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xemlLYU1kTEQxY3BJeHlaVjlNVDFNVFdOSUFqRy1oYlFIN1pWVFU1ZkxtZ185UUo0UWVWSXVJVFR3V3V2M3RReTF0T2prOXVzSXlUUFpGVWFydXZ1LVhQVkdsUlpaNXdGS1E?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-70c46d9474",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인 행사…연말 홈파티 먹거리 최대 50% 할인",
+      "shop": "더퍼블릭",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZOXBleENCUXllRUFOWjI1OUpCMWI3c0tBZ1ljVUlfZXYwdUxSVFR0dklsV0JwUnJ3SE43Nmo0ejk2QmdDdEphOEI5LVF3TVFkYzRsMTFNbDJYR3BvZ0pCQkxjaFhXZHRNRmkw0gFvQVVfeXFMT05kY1ZhWGJjSHpvclBNaTNUVW85c1pjQ2p4STBCT2d1S2M1RHpJMlJOeXZiRzJwWVc3MHBYZ1UyU0JTazBxS19NdU9NQUlONDFjRUhKREJ2eDNINU92ZWU1bFdRRkNhNmtEZFV1aXpZ?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-48593d5123",
+      "source": "뉴스",
+      "title": "이마트, 창립 33주년 2차 할인전 진행",
+      "shop": "데일리바이트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMHo5aHdBQWxjS0tHZmFfTzRqQk5MNk9WbWswZjBuQ0E3N2gzQk1BZzR5S3ZZUTdhQzExa25tNlRWVEhTdzlKQ2pkMVF4U3BlRDBSQ0VtNUVodGZxdzVLbjVjRGZiWlBOVkJuRFdxRFdHRWg3eF9OcEFuNDhlcnp3cklXa1JPLU5panpIaXprR1BRUlA4VlE?oc=5",
+      "published": "2026-12-23T06:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-a36dbb2418",
+      "source": "뉴스",
+      "title": "[노트북 너머] 팝업 전성시대의 기회비용",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tOG84bDFEckNiS1B5Ums1ZUpCYVFhUlA3dkhwQlBudW1NSHh5YnltUk9DWXItRVhfdkJqNndTLVM2aUlKemZTU3Fud1I2ZUEtNG1fMw?oc=5",
+      "published": "2026-12-23T05:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-eec9b10d18",
+      "source": "뉴스",
+      "title": "AI가 장보는 시대…이마트, 1조 영구채로 ‘공간’ 베팅",
+      "shop": "대한경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1Z1RUt2QzlfLUx3TGdJQkIxYUt1ZC0xczR6eXFWVHh4SDhGb0FJUS05V0NDY1VyY21vWlR4TGYxTGhaUEhUQ2UtRlBHV25rUTVEYnhpSXVlZ0lESXhMaUtLMmZud1BRWGpfeXdoVXcyUXpH?oc=5",
+      "published": "2026-12-23T05:00+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
+    {
+      "id": "gn-7609ff42aa",
+      "source": "뉴스",
+      "title": "[노트북을 열며] 조희대 탄핵심판 앞두고 나타난 '얌체 정치'",
+      "shop": "굿모닝충청",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HZDJtTzdWS1BvTFFvekIxM1BtYUppb1RnWVJEdlZ6SzNCZzAzeVEwc3V1V0pITFNRaWYyZ3hTT3R3SnFuR1RSWHNwdU1Td0pVNEZPMnpuS2NMNFBncXhoMmstQk5qeml4N1VqMjRNMFMxUQ?oc=5",
+      "published": "2026-12-23T03:17+09:00",
+      "collected": "2026-12-23T07:25+09:00"
+    },
     {
       "id": "gn-f0f720a090",
       "source": "뉴스",
@@ -36,6 +264,18 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0hJWm5zZzdMeFhYamI0R0k0cUlPd2pscERjYzlEZnI4eVJ4Q1R5cjI0OEtmT1RpRkdpcmxkNlBGaXB1RDJuUE50MVB5LWJNNF9mVHBudFFpYkRPWmRsSXpLaElZV3A0YUdxdXNmeXdDeUZ4bktWNzhxR2hXNmJzNjZIWkV2bUxKTk9yVWJ3?oc=5",
       "published": "2026-12-23T00:34+09:00",
       "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-cde9eeaa3c",
+      "source": "뉴스",
+      "title": "이마트, 2027 설 선물세트 100여종 사전예약…최대 30% 할인·고향 매장서 수령",
+      "shop": "와우투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EaXo5R081YXlWZWFtNlJqWU5xNnpfekd2OUdpVWNRVjhmNXg4cFJTY0p4NDVHRmZNY2xrN180OV80SGJ4bUJkUkktLTM1ZVFsVW1jVF93?oc=5",
+      "published": "2026-12-23T00:03+09:00",
+      "collected": "2026-12-23T07:25+09:00"
     },
     {
       "id": "gn-ac48954302",
@@ -64,7 +304,7 @@
     {
       "id": "gn-8fff8d1831",
       "source": "뉴스",
-      "title": "“사원·대리급도 나가라? 그건 아니고”...이마트, 권고사직 추진해 ‘노사 충돌’",
+      "title": "“사원·대리급도 나가라?” “그건 아니고”…이마트, 권고사직 추진에 ‘노사 충돌’",
       "shop": "매일경제",
       "price": "",
       "category": "이마트",
@@ -72,6 +312,18 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5YlNwZU40UjlJMzBPRHN0YlVWc2Y5NktYUThEMTRuWXZsQldxQ21JWmJvWldySURaWWxmeWptbThsRWV4OGc3bXNWcHBUYXEyNmx6d053?oc=5",
       "published": "2026-12-22T21:04+09:00",
       "collected": "2026-12-23T02:30+09:00"
+    },
+    {
+      "id": "gn-c9ec171ae4",
+      "source": "뉴스",
+      "title": "[포토뉴스]이마트앱, 설 선물 사전예약 ‘오더픽’",
+      "shop": "경향신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tdlFwM0VWODUtM21CTTgwUUNsVDhnc3pvbEJGOUY5OFpaT09OSWhuRHAxXzRzcjk1NVVYWlRILWo1SldoWVdHamdkYmQxbkR1TkpIY1g0ZFcwZ9IBX0FVX3lxTE1lS0pHSHpqSEZaVUZsVWdrb044YV9hTlJvVmJNTUlNUU9jdkpEQmF5OUk3c1Zudlo5c25qa3BNRGxPdkdLQ0Z2YWVXZXlnRHYwV01rOEN2YzRBRWJGSUpJ?oc=5",
+      "published": "2026-12-22T20:11+09:00",
+      "collected": "2026-12-23T07:25+09:00"
     },
     {
       "id": "gn-e02b741593",
@@ -290,30 +542,6 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
-      "id": "gn-b6930f38e4",
-      "source": "뉴스",
-      "title": "치킨보다 저렴…이마트서 딱 내일까지 할인하는 '특가 식품'",
-      "shop": "위키트리",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aTjlDTjB3YnhtcDNnU051RHI5M0hmaURmdExIWVBOMEdYTVc5VmhzT045RUEtMXVfOC11MTRGVjVld2pMMjFKRVRwc2ZSajZUVi0zZnZR?oc=5",
-      "published": "2026-12-22T18:21+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-6f3f88f1ef",
-      "source": "뉴스",
-      "title": "정용진의 이마트, 오프라인 성장판 넓힌다...12년 만에 한 달 새 점포 3곳 오픈",
-      "shop": "월요신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95U3dMRjNrRXVZMzBiS2ZGc1hzNTdaSXk2aXh0bXVENjE3bFpwaTJRM3U5WC1sNFRYYTR5amZUV2tqNDdyLWtoT0p3dmlDQlprLVEzb3pkNW1EY0RFSzdkbC1kVWZvcENwbGc?oc=5",
-      "published": "2026-12-22T18:20+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
       "id": "pp-f18c0d51e6",
       "source": "뽐뿌",
       "title": "[쿠팡] 풋패드 각질제거 케어보습 힐링양말 (4,600원/무료)",
@@ -336,42 +564,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758289",
       "published": "2026-12-22T18:11+09:00",
       "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "gn-41e6468c1c",
-      "source": "뉴스",
-      "title": "이마트, 현장 인력 재편 나서⋯권고사직에 40개월치 급여",
-      "shop": "이투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EREhtQ1g1bUlLNDM0R21mZXpWY3VOcTQ3d3hOVWdMWmVyd3NkTUc5QkwwT2tjR3F4TUtodHRWVHRMbm53VUhHZDJCdHd3YUpzSmpUYw?oc=5",
-      "published": "2026-12-22T18:10+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-3f383c4ec1",
-      "source": "뉴스",
-      "title": "정용진의 이마트, 오프라인 사업 확대…12년 만에 한 달 새 점포 3곳 개점",
-      "shop": "웹이코노미",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTHRnUkY2MmlDMVRKanJlNlVGcnRvYTFxcVB1SjhfV1JHMGwxaHpmSzRScHd4WW1jbUI1bW5ycU5mMEhjWXZOdHZPZksxT3hKa1ZsdTQyT2dnaUM1RVpMTE9nUnpyZVdBY3BTaFlZN2Y4dw?oc=5",
-      "published": "2026-12-22T18:10+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-f2b9f2ca36",
-      "source": "뉴스",
-      "title": "[포토뉴스] 설 선물 고향에서 픽업하세요",
-      "shop": "부산일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VZnFzb2hQbHNhNGVCTUZublJERGs3TmpFbkY0YTVDQmFfRGtKU2NjeUk1a1JYcGtLeWhfanppRFVSQTJmc0ZCdHZyb1FqYVQxeXllY2pxak9jbVJQWnJwX0EtWVJoWXNPTVpSblZyWFBGNmtJ?oc=5",
-      "published": "2026-12-22T18:09+09:00",
-      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "pp-b7eb473cac",
@@ -410,174 +602,6 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
-      "id": "gn-395fe4a01a",
-      "source": "뉴스",
-      "title": "이마트 장기근속 직원에 권고사직 제안, 기본급 40개월분에 생활지원금 2500만 원 지급",
-      "shop": "비즈니스포스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4weGVicFZXUXViYzNoMF9tSHA0Q012V3U3aWVsQUFDWDFNa0VYTVpNaENrVnpKYkVJUTF4Sm9BYTAtZ0dFalAzVGgyc191VjN5aHQyQmNrODAyeHd1WjJ0OFpBNTllaEJfTDlYZmFRbWZzODA?oc=5",
-      "published": "2026-12-22T18:01+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-7d70bf6dbb",
-      "source": "뉴스",
-      "title": "이마트, 분기 매출 5조원에도 권고사직 추진…노조 \"임원부터 책임져라\"",
-      "shop": "조세일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTE9TendQUzVVcjR1dTVKc2Y4eXZDN3hpUFZXUk16eGtqSXA1WGZqMDZvUWJESnF1dTlnX09lVWlHNVpKUXgycXg3dkpnVWZsNndPdjRYZnpDcVpKVENF?oc=5",
-      "published": "2026-12-22T17:59+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-e811f097a8",
-      "source": "뉴스",
-      "title": "이마트, 최대 분기 매출에도 권고사직 논란…노조 “경영진 책임 먼저” vs 사측 “자율적 선택”",
-      "shop": "뉴시안",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95WVN0WGpVTHJTLUVWVjlrQTU3SnBMaUZyU3RvMFRjZ3JmZGdvTS1CZE9lenRtV3VyLWdhZW93aVBqWEZPM0d2Umlza1h4blZOdFFHQmJMTHpNTTMwOGdGQmp2Z05qVTdiSHZaUw?oc=5",
-      "published": "2026-12-22T17:56+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-f5f734b7fe",
-      "source": "뉴스",
-      "title": "이마트, 사원·대리급 장기근속자 대상 권고사직..노조 반발",
-      "shop": "포쓰저널",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05M1V3UF8wTUxpYlNzN1pnekdqaFIyOHFtcEZ2NUdqUEN3d29TZ1ozTmRHOWc3UEJicDNKTGc5bFR6Z05jTWs3Nk9tdG5aQVFFdVJkbzh4djR2UC1TaXF5S3lqQVc?oc=5",
-      "published": "2026-12-22T17:52+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-a98a660241",
-      "source": "뉴스",
-      "title": "이마트, 장기근속자에 권고사직 제안…기본급 40개월치에 2500만원 더",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNEtDNDBjUXpYcy1vRWdIeU03V2ZweU5GMjFreUwzSnZfVVJ3SG9iazdmUHRrVEdUMUdYLU5xOEZvaXNmQWdobUpCMFFlbElPSzMwMFFlbzV5Vk9HdDAw?oc=5",
-      "published": "2026-12-22T17:52+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-3ab3bad5ea",
-      "source": "뉴스",
-      "title": "이마트, 일부 현장 직원에 권고사직…40개월치 급여 지급",
-      "shop": "데일리안",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdFQwY0VBT1A3OU9ucTN5QVFWN195V2lnNFJoQlBTbXZiUmhKR080S01CTUhIN0ZNQ2VTTWp4eDdxYWVCaTgwYkY4QTQzQk80QzNZWm5rdHZzdHlQMS1tVUJaemY0VG5lYUQ0aDhkRy0wanE0MDVaQVlMLU96RkRLSF9zOUczY0lRbW5MWF9IYndpM1Z5ZDVKRDJsc2loaUFYRWhHZ3J0bGNxNVE0RW16ZzF6N2N5ejRUbmEzdnFvekgwWmVuSjRlenhCX1N2ZWJ2Z0Y1aVoxQWNpeGNPU0g5Y1JlZ1BQcWxfcDlia2xHTm5iMFl5VnVFWUhCaVZMeEwzZzl6aTVGdThLYURJT2c?oc=5",
-      "published": "2026-12-22T17:52+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-a16b8d50ca",
-      "source": "뉴스",
-      "title": "이마트, 희망퇴직 2년 만에 권고사직…노조 \"경영진 먼저 책임져야\"",
-      "shop": "뉴스핌",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZzNZUzdUYzZ3Y0t4c2tUWlhJb2hpdGd6RGhOZ3RRRm1vRzFSTkFicXhsbmRIVVk1dUZnbzNZMFU5WTM5cVRxRjdxUGZQYXVnVlRSWVpJeWRXNVk3?oc=5",
-      "published": "2026-12-22T17:49+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-dfe3779c5a",
-      "source": "뉴스",
-      "title": "이마트, 2만원대 게이샤 원두 출시",
-      "shop": "매일경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zcW9RY1N6dnA4aUNVcE03eDlJTFd5N1pnbHZ4R1V0aDNuZGVtXzVvNnlfQkxGS2tiNkpjUWxwRnhhWXE0dDV1dXpfVUFkdTZQU0FCQXVR?oc=5",
-      "published": "2026-12-22T17:46+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-7e22231945",
-      "source": "뉴스",
-      "title": "이마트, 장기근속 직원에 권고사직 제안…사원·대리급 포함에 노조 반발",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50di1GajZKRHd4dTJGLVkzbkNWM0dtb0JPaWVUeUo4c05zRS1DeFBZd09LQm5EeXMzRUc4YU8tQTJvVmNveEYzenprdExBaGszYk1XQ3FRb0pGQQ?oc=5",
-      "published": "2026-12-22T17:45+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-8e4657bf20",
-      "source": "뉴스",
-      "title": "이마트, 또 인력 효율화…이번엔 장기근속 사원·대리급 권고사직 By EBN",
-      "shop": "Investing.com 한국어",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJdWRuTklVaXQxMThaSlUxVE9TaFViUGcyekdCYWQ0VzRTVHV6dnFPd0plTG0zNGh5OEtLdFctRHg4ZmRaQXFNQzRFeXEyYTVOSGE2YWxLZ09sVHMxUEJ3SEwzbHRoLURiaTRQYlZUSXA?oc=5",
-      "published": "2026-12-22T17:45+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-e84e0185e1",
-      "source": "뉴스",
-      "title": "이마트, 장기근속자 대상 권고사직… 노조 \"오너 보상에만 과감\"",
-      "shop": "한국일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xcDNhRjMwZGxDaGFMRXZHZ2U5blR1U2NPdDJtblZ6TUl1bGdXcjQxb1NBbldNUHFYYklyb2NVRXFqMUczOTNLc0ZZWlVBZ0dWUHVScjYwRmhyeG9CQVp0RmEyb0pGQ1pDeW1hbEM5Z3RCdzJCXzU00gFzQVVfeXFMTmFvOGlVYXJHMWZZR1RNTWlDeF9wbVphNmdudnY3RkV6ZkcyeTBJeGRkZ3F3aW02c0JvaDYxbU9qb0xpUTFUTkQ2LTdISnhzYWg3TlJDSkl1UDU3MGxuVE5CWE40T1o0aUxYYzNJWVo4VGYyYw?oc=5",
-      "published": "2026-12-22T17:43+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-c7536260c0",
-      "source": "뉴스",
-      "title": "이마트 권고사직 추진에 노조 반발…사측 \"강제 아닌 선택 사항\"",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xdG84WDRTOUR0MnFoWEVWWGlfeWpRdFNjRGpLQWhGdGhaNVZ3cmJjWjR5UHRjUy1JVENsaFRxeEZGS0pocFg1ZURtN3ZydXpTdkNyOVVBNnJpT254UFlFdNIBeEFVX3lxTFBWT1UxMG9vbWRXaFNxSEowRHdlcndMWThNWmFoSGd5aEtwd3ZrVTFQSW1Xem5ra2ZEMEVqQjlIR0RQd0F2MkZMa2JydVlJT2N4Z1o1WjFJT3NIbW5wZkF1VFptaDNhYmdoNllTSWtNQ1hJRlpmLWJ5Xw?oc=5",
-      "published": "2026-12-22T17:43+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-b5a3d7cc37",
-      "source": "뉴스",
-      "title": "이마트, 장기근속 사원·대리급에 권고사직…노조 반발",
-      "shop": "SBS Biz",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HUHVBUnZZUU9YcFNOOEhmSkhPNUVPSU5vRzl2ZlgwVXRYMG50bTZJQ0Y2MEw0eE1JWEF4RDIzSjViQ0RwNEhCdS1FXzRpdnA3d1R30gFYQVVfeXFMUENodW1Ya29MLWxJU0xUdVR6MFdhWmYyMHg0UHg4a2dVSTdrNjNTMDlWUFFQa1o2S080bGwtWko0U1J5RWlnSnJ1ZkdWTFFFUkNENVpOcVBPYg?oc=5",
-      "published": "2026-12-22T17:37+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
-      "id": "gn-42a54d4543",
-      "source": "뉴스",
-      "title": "포항 펜타시티 495억 부지 낙찰...‘이마트 입점설’에 동해안 상권 촉각",
-      "shop": "경북매일",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abV8wU2FtTUV0VUhNN180VVlfYUhhbC1xWGc0b3JmeTg2dG15Vk1uaDRZTlBGSWtfSlNFZTdaOWZFOWlUc3A4cmluM3dNZHV3ajBzd0FOWlpGdw?oc=5",
-      "published": "2026-12-22T17:34+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
       "id": "gn-526f73b368",
       "source": "뉴스",
       "title": "2026년 3분기 인도 PC 출하 8.8% 감소, 메모리 비용 상승·조기 구매 효과 소멸 영향",
@@ -600,6 +624,18 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qd2pSVmJraEVPZlJNOFZqOGdKSDZtaDdkQno2S2pWNHpwd19ubmZuTkdpTFFRRm5mZnBOZ3c4ZnZHcVN4cnAwX3IzMXZtU1J6RC1VZXg1cjk2VV9PZDhhNWJIVVZ3cktlbGRQag?oc=5",
       "published": "2026-12-22T17:00+09:00",
       "collected": "2026-12-22T19:02+09:00"
+    },
+    {
+      "id": "gn-bd6a347548",
+      "source": "뉴스",
+      "title": "코스트몰 알루미늄합금 노트북 거치대, 블랙, 1개",
+      "shop": "toss.im",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxdGk3NjBIbTB6MVVZaUdBczhrRzY3eUtZYVl2NXNmLXBaNWl3U3dWa3BMM29NT21HRTNjMzdKSHU?oc=5",
+      "published": "2026-12-22T16:29+09:00",
+      "collected": "2026-12-23T07:25+09:00"
     },
     {
       "id": "gn-ff7eab80ac",
@@ -1406,18 +1442,6 @@
       "collected": "2026-12-21T22:29+09:00"
     },
     {
-      "id": "gn-966ff35edd",
-      "source": "뉴스",
-      "title": "글로파이 노트북 파우치 거치대 케이스, 17인치, 블랙, 1개",
-      "shop": "toss.im",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04b3RrT2pReTdHY1pqaVVCQ1lkUVBtYVJKYWNscTgxRG9FaDczWmdYQnJyRUtoSlFDM01Lb2liSjY?oc=5",
-      "published": "2026-12-21T17:56+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
       "id": "gn-72a73ea3eb",
       "source": "뉴스",
       "title": "[노트북 단상] 처용의 바다에 들어서는 AI데이터센터",
@@ -1430,40 +1454,16 @@
       "collected": "2026-12-23T02:30+09:00"
     },
     {
-      "id": "gn-cc83f82f95",
+      "id": "gn-966ff35edd",
       "source": "뉴스",
-      "title": "옴니북 X부터 RTX 5070 오멘까지…에스라이즈, 지마켓서 HP 노트북 3종 할인",
-      "shop": "뉴스탭",
+      "title": "글로파이 노트북 파우치 거치대 케이스, 17인치, 블랙, 1개",
+      "shop": "toss.im",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZNXBMUWZ1RFNScTlJbDAwOHFPb2VjWUFLdlNtTnVBMExzeWUzQklfRUhIaE42V0hZSk9vbFRkWHA1NlZxTi16LXpLcU9sbkN0OVM5MEV6NzJzZ2ZVYkI2OERZVXFiOUN0NVVRWA?oc=5",
-      "published": "2026-12-21T17:50+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-5baa7d2694",
-      "source": "뉴스",
-      "title": "LG 그램 프로 AI 2027 공개 예고…16형 무게 1kg 아래로",
-      "shop": "앱스토리",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VnY5WEJlNWZTR3VkNjhqTXhrWDZQNDRkdjFrcWRsenBHWGZJN181a0ZjOUpmTFRuR3pjcTBaYlMtbnF2MEdSQ1NENA?oc=5",
-      "published": "2026-12-21T17:22+09:00",
-      "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "gn-d65ba80114",
-      "source": "뉴스",
-      "title": "취준생 노트북에 붙은 문구... 기성세대로서 면구스럽다",
-      "shop": "OhmyNews",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fRUY2Y3VQLW13dmxpQ1ZwR3U1LXVFQWhJN05vdXZoMUcwVjBpS2dQVmNUNlllLWw1OW5UQUVUVllLeWpSdnZlc3dSLUZqX2NDZmtJc3BENGhCNVJKNkpFbnFGRHNlT1ptTlB1ZHRaVmFmOUZxUndZ0gF0QVVfeXFMUDRWQWRWc1V2Q1dMZ0VGQ3cxQmQxTzkxOEZCWERWUmhkMDFqd1QzenlIdU56NWF5czZJUEozcks5bG43Y1RuSV9Rb2RORjliVUFxaUlfNjFvY2JHRHNTc2h6dFhPeDBrcTZQZkFIYWtBV1hOQmg?oc=5",
-      "published": "2026-12-21T17:09+09:00",
-      "collected": "2026-12-21T22:29+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE04b3RrT2pReTdHY1pqaVVCQ1lkUVBtYVJKYWNscTgxRG9FaDczWmdYQnJyRUtoSlFDM01Lb2liSjY?oc=5",
+      "published": "2026-12-21T17:56+09:00",
+      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "pp-11227f6e3d",
