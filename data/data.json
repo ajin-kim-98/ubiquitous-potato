@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:50+09:00",
+  "updated": "2026-12-24T01:57+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,234 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-811c23a6dc",
+      "source": "뉴스",
+      "title": "연말연시 노트북 구매가이드, 히트브랜드 MSI 노트북 4선",
+      "shop": "미디어픽",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwd0JSSnJmSmZRZFhKbW9KS1pWRU91NWgzTE4wdndBVGN6V29jQ2Q2ZnBYVTV6NUt3MGU0cXBhTlR4TF9pOVVxQkNZQkp2WGx3ZXNvUGp2UVd2RTNBNVZ3SXpxa2ZoUDJwRlBj?oc=5",
+      "published": "2026-12-24T01:28+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-281c5bc429",
+      "source": "뽐뿌",
+      "title": "[에픽게임즈] Fortune Seller (무료/무료)",
+      "shop": "에픽게임즈",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758648",
+      "published": "2026-12-24T01:00+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-45b75291c1",
+      "source": "뽐뿌",
+      "title": "[GS샵] 물걸레청소포 30시트 X 4팩 + 밀대 (10,900원/무료)",
+      "shop": "GS샵",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758647",
+      "published": "2026-12-24T00:37+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-c714af9c72",
+      "source": "뽐뿌",
+      "title": "[지마켓] 강화도 순무김치 1kg (10,240원/무배)",
+      "shop": "지마켓",
+      "price": "10,240원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758646",
+      "published": "2026-12-24T00:31+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-7c583eda26",
+      "source": "뽐뿌",
+      "title": "[패션플러스] 풋볼스탠다드 패딩 맨투맨 팬츠 기획전 (34,500원~/무료)",
+      "shop": "패션플러스",
+      "price": "34,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758645",
+      "published": "2026-12-24T00:28+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-dc90eb9a44",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 아이깨끗해 핸드워시 리필 1.8L+용기 250ml + 250ml 공용기 증정 (9,984원/무료)",
+      "shop": "오늘의집",
+      "price": "9,984원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758644",
+      "published": "2026-12-24T00:26+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-f643ebeeb4",
+      "source": "뽐뿌",
+      "title": "[G마켓] 도브 바디워시 1L 3개 (11,520원/무료)",
+      "shop": "G마켓",
+      "price": "11,520원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758643",
+      "published": "2026-12-24T00:23+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-6b9811ea9f",
+      "source": "뽐뿌",
+      "title": "[네이버]켈로그 프로틴 그래놀라 제로슈거 다크초코2팩+증정(멤버십 10,660원/무료)",
+      "shop": "네이버",
+      "price": "멤버십 10,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758642",
+      "published": "2026-12-24T00:15+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-c17fe8bed4",
+      "source": "뽐뿌",
+      "title": "[네이버] 피그비 항균 아기 지퍼백 1+1+1 (6,300원/3가지선택시 무료)",
+      "shop": "네이버",
+      "price": "6,300원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758641",
+      "published": "2026-12-24T00:15+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "gn-d688ee8f77",
+      "source": "뉴스",
+      "title": "이마트 연말 홈파티 먹거리 특가전…한우·모둠회·케이크부터 어린이 선물까지",
+      "shop": "와우투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XSm9CYk9nNlJnUlZKajA3RTBTbkxWZ3ZPaVZUTEJVUlg5SkY1U1FHQW10MDVITWdCMnVhQzlUTG8tR3NqdUFFWDRoYmxUWGhjUWJCajB3?oc=5",
+      "published": "2026-12-24T00:06+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-c022937771",
+      "source": "뽐뿌",
+      "title": "[지마켓] 지이크 26 F/W 시그니처 텍스쳐드 수트 3종택1 (101,030원/무료)",
+      "shop": "지마켓",
+      "price": "101,030원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758640",
+      "published": "2026-12-24T00:05+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-c9023c1215",
+      "source": "뽐뿌",
+      "title": "[11번가] 국내생산 구강청결제 500ml+일회용 치실 80p 1팩 (8,900원/무료)",
+      "shop": "11번가",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758639",
+      "published": "2026-12-24T00:03+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "gn-88260f606b",
+      "source": "뉴스",
+      "title": "장보기 넘어 가족이 머무는 쇼핑 공간으로 즐긴다",
+      "shop": "중앙일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RmlYYnpUb3dqeTRNcTBkUG9DSlhnaEgtd25kSkMyeEROYVFIeFZHeGhXeVpuc1VJcW9FTmFLRkVkQm9uUzZyTGhTZmI1NFEyUFN0d0VB?oc=5",
+      "published": "2026-12-24T00:01+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-a3a17fb2f4",
+      "source": "뽐뿌",
+      "title": "[11번가] 오닐 25년 남성 겨울 기모후드티 (25,470원/무료)",
+      "shop": "11번가",
+      "price": "25,470원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758638",
+      "published": "2026-12-23T23:30+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-a73b417aae",
+      "source": "뽐뿌",
+      "title": "[G마켓] 리벤스 테이프 클리너 15롤 (12,400원/무배)",
+      "shop": "G마켓",
+      "price": "12,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758637",
+      "published": "2026-12-23T23:25+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-d89b31aee8",
+      "source": "뽐뿌",
+      "title": "[무신사] 나이키 에어 포스 1 07 W - 바로크 브라운 (105,660원/무료)",
+      "shop": "무신사",
+      "price": "105,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758636",
+      "published": "2026-12-23T23:24+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-6ee85cd94e",
+      "source": "뽐뿌",
+      "title": "[네이버] 한우 국거리 300g (8,900원/1만이상무료)",
+      "shop": "네이버",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758635",
+      "published": "2026-12-23T23:01+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "pp-ddf1e2a250",
+      "source": "뽐뿌",
+      "title": "[롯데온] 마가목 흑염소 프리미엄 진액 70ml 30포 (9,900원/무료)",
+      "shop": "롯데온",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758634",
+      "published": "2026-12-23T22:49+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "gn-10d5f8f3f5",
+      "source": "뉴스",
+      "title": "HP, 1.17kg 초경량 OLED 노트북 ‘옴니북 5 에어’ 국내 출시",
+      "shop": "로이슈",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjNW9FNHB4SFV5UlVPMmtDWldzMjdFN1V1eU92am9laGU1RnBxS0pNSjRoVmFmRnl5U0FsNkVjYmZ5RUdPdng5RTg3anRjZC1YaWdlNFlhVUZyMDBFc2tRMWNlLXpKa2Z4ZFhDMG0xM2F5TFlCMTUtWW1n?oc=5",
+      "published": "2026-12-23T19:33+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
     {
       "id": "gn-4d67596023",
       "source": "뉴스",
@@ -189,18 +417,6 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
-      "id": "pp-db303a64f3",
-      "source": "뽐뿌",
-      "title": "[롯데온] 제스프리 썬골드키위 1.5kg (개당 110g내외 14입) (카할가 15,630원/무료)",
-      "shop": "롯데온",
-      "price": "카할가 15,630원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758548",
-      "published": "2026-12-23T17:30+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
       "id": "gn-fbe4324535",
       "source": "뉴스",
       "title": "2026 노트북 쿨러 추천 가성비 거치대 BEST 5",
@@ -209,6 +425,18 @@
       "category": "노트북",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1neGVCVDAwTnhGQkwyRi1lX0lBcklEdE5yZUZZNnNTdUpld0diMzl6RUNMVHBxZkxERWU0RGF4Nzl2YlBLX254XzQtMA?oc=5",
+      "published": "2026-12-23T17:30+09:00",
+      "collected": "2026-12-23T18:50+09:00"
+    },
+    {
+      "id": "pp-db303a64f3",
+      "source": "뽐뿌",
+      "title": "[롯데온] 제스프리 썬골드키위 1.5kg (개당 110g내외 14입) (카할가 15,630원/무료)",
+      "shop": "롯데온",
+      "price": "카할가 15,630원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758548",
       "published": "2026-12-23T17:30+09:00",
       "collected": "2026-12-23T18:50+09:00"
     },
@@ -223,6 +451,18 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcmtVdlJQVFJ4b3BiTVVkV3Q5dmYxM1pVZUcwZWZjTkJELVpzZ2ttTmxrNFlTakRMcFVqd3Y4QktneWZ1bE5wZ1dmMEpTNDJRN0tZRkhpZGNLeU9sd2VuSm01VUtiVTdYXy1vUGJKUdIBc0FVX3lxTE13TjB1ZzRrTFYyNkdYTzktTUpSRHdSV08waTNvakR6bHU3aHRuc3lKUEFWdGJmVVpPZWtCN0xadWJwaWpGd2RRZ3d1SFlaYXJ4OVk4aUszSjZmN2hLWjA3eWpFUHZ6S3ZvVWx2cHdwME1qWXM?oc=5",
       "published": "2026-12-23T17:25+09:00",
       "collected": "2026-12-23T18:50+09:00"
+    },
+    {
+      "id": "gn-cc72986949",
+      "source": "뉴스",
+      "title": "이마트, 사원·대리급 장기근속자 권고사직 제안에 노조 \"역대급 실적에도 인색\" 반발",
+      "shop": "녹색경제신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBySExnR0ltOXplVVBHQl9LNmp4bzk1cDVFWVlZWXgwMjRQRWtFWkE3T3RVdDd1R0F5VktrQTctd3NuZUNEa1J5TlFtRUw0NllUM2psY25wTkdwMDYxZkVrcVdOZnlPb0g2?oc=5",
+      "published": "2026-12-23T17:07+09:00",
+      "collected": "2026-12-24T01:57+09:00"
     },
     {
       "id": "gn-4926e6647a",
@@ -307,6 +547,18 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CS296bUt0eDNqM0p2aTVLcHEzTkpaM0NoakxQbFVkWU5wSE1LNjlCV3E0UlpDVndta2ducktVRDBPcmh6OGVMNHRwVQ?oc=5",
       "published": "2026-12-23T16:20+09:00",
       "collected": "2026-12-23T18:50+09:00"
+    },
+    {
+      "id": "gn-922abc7997",
+      "source": "뉴스",
+      "title": "[이슈브리핑]이마트, 본업은 회복세인데 직원은 권고사직…정용진 책임론 부상",
+      "shop": "푸드투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IS0NNdm1CRVJ2bllLMmpjN2J2TGNHczI5blA2OWYwamw5OWw5Tjk0VmJ0Rjk1MjRieGhHNHp3bjNTR1BHUUw3UUYyTno3TmdkUHFmejFkekNRR3VWMXM2VmRINzFydw?oc=5",
+      "published": "2026-12-23T16:20+09:00",
+      "collected": "2026-12-24T01:57+09:00"
     },
     {
       "id": "gn-de7dc1c329",
@@ -501,6 +753,18 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
+      "id": "gn-4dc3c3dda6",
+      "source": "뉴스",
+      "title": "연말까지 이어지는 '이마트 창립기념 할인행사'",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVb2JUYlZFZWwxQ05Fb3BuLTYyTzllaHlybS0xQWFNVmNmUmJqSEJXWlhRdWxnUXNKemVtbmo5Vlp2aTlNMVYxNEdBcw?oc=5",
+      "published": "2026-12-23T15:08+09:00",
+      "collected": "2026-12-24T01:57+09:00"
+    },
+    {
       "id": "gn-3ebcc665b7",
       "source": "뉴스",
       "title": "이마트, 창립 33주년 2차 행사 시작… 일정·할인 품목은?",
@@ -511,6 +775,18 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80M242eVZqc09GeVU5d3hRLXB0bkNQQjF3cGtLaGVqWlpKTjQzTGJ6OG1IQmNwZV9Ic3hBd3p1VUNhdzJrY0JQZ01uRmNEYml6Wnl2V1ZXNHhtaGtTT1lndTRKLV9tdGVv?oc=5",
       "published": "2026-12-23T15:06+09:00",
       "collected": "2026-12-23T18:50+09:00"
+    },
+    {
+      "id": "gn-c3909edfcb",
+      "source": "뉴스",
+      "title": "[포토]이마트, 연말 홈파티 먹거리 할인",
+      "shop": "아시아투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ZnNlVGJNRXVMUEdWYXotS283SG5oblZJZllSQVVtVUNNMG5hUWs4UWVTaUFGelBYOTV1MVFSa0Q3dGlCVWhxWWVKSEI0b3RCQzF1YzN2a2FEb0Q0V2dJNHFHc2NRcVZDSG1KX013?oc=5",
+      "published": "2026-12-23T14:55+09:00",
+      "collected": "2026-12-24T01:57+09:00"
     },
     {
       "id": "gn-9ecc4a3363",
@@ -609,30 +885,6 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
-      "id": "gn-44e72fba49",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 '2차 할인' 임박…먹거리 최대 50%↓",
-      "shop": "뉴스저널리즘",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqV0IwZm12VjRHdTc5VDBoSTlQaHZsU1hYWXMwUW9MN0ZpVHdtQUZ5U1B5ZzhzSWZxMzVGdXZ5NlRGNFVEdnZxVFJxZEhyUFhBczNWaEhCY0dOdE1hak1QQ0Zhc3BJYUhEblJj?oc=5",
-      "published": "2026-12-23T13:35+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-832d66c803",
-      "source": "뉴스",
-      "title": "포항 펜타시티에 ‘이마트 트레이더스’ 들어선다…계약금 납부 완료",
-      "shop": "경북매일",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11cmhBRHVnWkR2aTBsTHN6RFhpVG5jWUlzbGV6Nkhsekg4VHE0NTFTNlJSaU1ZbjhkZWQ0TjVlUm53NTZZRUZfWjEyVUw3d044RFlULU4xczM0UQ?oc=5",
-      "published": "2026-12-23T13:21+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
       "id": "gn-edf46ab39a",
       "source": "뉴스",
       "title": "모두의AI 직접 써본 배경훈 부총리 “노트북·태블릿 업무 환경 개선해야”",
@@ -654,54 +906,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjZRTG5xVG5tQmF0THBqZ3hEd0llU0hpWmU2alVfSmRIeHI4MHZWVW1sTW55U2d2WU4yQ182cnRld3dLbGlnMUVQVDB1YTlFWGhGVHNnSGJSYzhXZlV3aWNMUi1yZ09tUUM5RnJ1RUxmM1ZCc1NFY3J5OGYwVWxwWlRRVmFJRm9WS19keGZJRQ?oc=5",
       "published": "2026-12-23T12:56+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-a6b5bc1c7a",
-      "source": "뉴스",
-      "title": "이마트 ‘매출 5조’에도 권고사직…노조 “책임 전가” vs 사측 “자율 선택”",
-      "shop": "헬스케어N",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mTDEwYzQzQmxUMXo0WlNpTFhvT3JDNkNSeFFadlVZem5MTFVzMW8wMEtJMlc5bkRPdHhFZWZOVVpFckRPREdzVm1Kd3g5NllvQU5zUE9HLTQ5NEMzN0RzU3ZXOWh6aGZWNkRCUXA5aVZHalRq?oc=5",
-      "published": "2026-12-23T12:56+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-09e7fbb1e8",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 2차 할인행사 진행",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0NU9fSVVLTVhWUi1vM0RhOHl6cjFxdmlEcS1QOGV1RUFRcWF5UFg1bVpYbjhPdEpWM1ZLZlVYaUpIbFJybk93SWZBWU1SQWJJQkpBN0ViVjBoeV9zby1GWA?oc=5",
-      "published": "2026-12-23T12:55+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-1ebd133cf7",
-      "source": "뉴스",
-      "title": "이마트에서 할인된 가격으로 다양한 상품 구매하세요",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FQUI0TG5hWkZzVEpuQXVISzgyUmE1UEJ6SzVOUnV6SDAzaW8ybG40cjRKanlkVVpsNnpQQWNvQ3d1N1lyRmdBVzg0dktfSDN4MUh6eDZBWUdpUFZoY2tSUQ?oc=5",
-      "published": "2026-12-23T12:55+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-e3bc6dc099",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 2차 행사 진행…크리스마스·연말 먹거리와 완구 할인",
-      "shop": "스페셜타임스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03a0lwd0FKSWhSNGNKQ1RxZHpIVDFYcld2V3lmZmlFSXFsYmhQX1cwYmMtMnpBVi1PRGRic3NybUxoSmtxeV9SZ0NxRVBtdzVVNEJ6LW10V3hqaUxjcElEYXViU1ozbFI3SF95eVA5MjhMUzA?oc=5",
-      "published": "2026-12-23T12:50+09:00",
       "collected": "2026-12-23T18:50+09:00"
     },
     {
@@ -1077,18 +1281,6 @@
       "collected": "2026-12-23T02:30+09:00"
     },
     {
-      "id": "gn-e8c20ef813",
-      "source": "뉴스",
-      "title": "스마트폰·노트북, 지금이 제일 싸다?…내년에도 ‘이만큼’이나 오른다는데 [나우,어스]",
-      "shop": "헤럴드경제",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UakhfSkE2YTByT2Y4bmxuOVk0TFg4YXFTUFMxYXdubHVwd0Uzb0h5aUo5Yk9obHc4d2FRaFNQdUtiU1lOZFpUeTBDQVpRSTNKSWpHU2RR?oc=5",
-      "published": "2026-12-22T20:00+09:00",
-      "collected": "2026-12-23T02:30+09:00"
-    },
-    {
       "id": "pp-ce92b707d4",
       "source": "뽐뿌",
       "title": "[G마켓] 국산 청양고추 다대기 맵청이 땡초장 500g (14,870원/무료)",
@@ -1266,18 +1458,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758286",
       "published": "2026-12-22T18:07+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "gn-526f73b368",
-      "source": "뉴스",
-      "title": "2026년 3분기 인도 PC 출하 8.8% 감소, 메모리 비용 상승·조기 구매 효과 소멸 영향",
-      "shop": "스페셜타임스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIOFNOdjdwdGFkMXozbnV6aC1WaDZmZjJEcG9GMmtGVnRndjQ4MEtnSjFzaFBtYno0Nkp0T3VrZkRhQk0zdnYxSEtsSnpuLWdfVUhENktoa1RPYV94TDZHdEVqa1I4aURVaElaTzZiaGdfRkk?oc=5",
-      "published": "2026-12-22T17:21+09:00",
       "collected": "2026-12-22T19:02+09:00"
     },
     {
@@ -4245,90 +4425,6 @@
       "collected": "2026-12-17T18:02+09:00"
     },
     {
-      "id": "pp-7ee06b9ace",
-      "source": "뽐뿌",
-      "title": "[네이버] 크리스마스 소품 와인병 커버 데코 (1,780원/유배)",
-      "shop": "네이버",
-      "price": "1,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757237",
-      "published": "2026-12-17T17:35+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-98a04223cd",
-      "source": "뽐뿌",
-      "title": "[토스] 스파클 생수 무라벨, 500ml, 40병 (6,293원/무료)",
-      "shop": "토스",
-      "price": "6,293원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757236",
-      "published": "2026-12-17T17:31+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-3cbd5cc74c",
-      "source": "뽐뿌",
-      "title": "[G마켓] CJ제일제당 고메 함박스테이크 540g + 치즈함박스테이크 465g  (카드15,200원/무료)",
-      "shop": "G마켓",
-      "price": "카드15,200원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757235",
-      "published": "2026-12-17T17:30+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-7cc99107fe",
-      "source": "뽐뿌",
-      "title": "[지마켓] 사임당 수면밴드 60매+60매 (9,410원/무배)",
-      "shop": "지마켓",
-      "price": "9,410원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757234",
-      "published": "2026-12-17T17:29+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-b89544a523",
-      "source": "뽐뿌",
-      "title": "[전자랜드] 캐리어 클라윈드 슬림형 냉장고 182L (254,000원/무료)",
-      "shop": "전자랜드",
-      "price": "254,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757233",
-      "published": "2026-12-17T17:29+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-6b59328cd4",
-      "source": "뽐뿌",
-      "title": "[롯데온][온세일] 된장 짜글이 200g x3팩 (11,190/무배)",
-      "shop": "롯데온",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757232",
-      "published": "2026-12-17T17:27+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
-      "id": "pp-a5c345f83e",
-      "source": "뽐뿌",
-      "title": "[ssg] 코카콜라 제로 350ml 24입+스프라이트 제로 350ml 캔 24입 (27,900원/무료)",
-      "shop": "ssg",
-      "price": "27,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757231",
-      "published": "2026-12-17T17:26+09:00",
-      "collected": "2026-12-17T18:02+09:00"
-    },
-    {
       "id": "gn-9b29146508",
       "source": "뉴스",
       "title": "좋은 호텔인지 알려면 객실 비품부터 보라… 바이레도·다이슨·발뮤다를 갖춘 천안 엣스테이",
@@ -4339,102 +4435,6 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NZFFWVlpsQ0UxRnhyWFdwR0I4a3ZnLTloZmg5SklrMmRJaUJ1SVl5QzUwRlFFa09MXzJHUHJ0b2RrdHRoYXJVNDJYUVdqdw?oc=5",
       "published": "2026-12-17T16:11+09:00",
       "collected": "2026-12-21T22:29+09:00"
-    },
-    {
-      "id": "pp-18264da1c1",
-      "source": "뽐뿌",
-      "title": "[옥션] 섬백리향 향수 50ml (8,820원/무배)",
-      "shop": "옥션",
-      "price": "8,820원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757159",
-      "published": "2026-12-17T11:45+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-0d0ec8ee4c",
-      "source": "뽐뿌",
-      "title": "[네이버] 전북 남원 수제 찹쌀 김부각 40g 4팩 (9,900원/무료)",
-      "shop": "네이버",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757158",
-      "published": "2026-12-17T11:41+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-9e3102e0d6",
-      "source": "뽐뿌",
-      "title": "[네이버] 부르르 제로콜라 오리지널, 1.5L, 12개 (11,940원/무료)",
-      "shop": "네이버",
-      "price": "11,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757157",
-      "published": "2026-12-17T11:38+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-114858a385",
-      "source": "뽐뿌",
-      "title": "[G마켓]전통수제제조 가마솥 맑은 나주곰탕 600g x 4팩 (18,600/무배)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757156",
-      "published": "2026-12-17T11:37+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-297cf68227",
-      "source": "뽐뿌",
-      "title": "[지마켓] 국내산 당일손질 냉장 닭다리살 2kg (17,550원/무료)",
-      "shop": "지마켓",
-      "price": "17,550원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757155",
-      "published": "2026-12-17T11:33+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-d29c1849fc",
-      "source": "뽐뿌",
-      "title": "[지마켓]진우린 푸짐한 프리미엄 갈비탕 1kg 4팩(40,000원/무료)",
-      "shop": "지마켓",
-      "price": "40,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757154",
-      "published": "2026-12-17T11:29+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-875af6598f",
-      "source": "뽐뿌",
-      "title": "[네이버] 인사이 음식물처리기 가정용 대용량 분쇄기 건조기 3L (185,070원/무료)",
-      "shop": "네이버",
-      "price": "185,070원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757153",
-      "published": "2026-12-17T11:26+09:00",
-      "collected": "2026-12-17T11:49+09:00"
-    },
-    {
-      "id": "pp-5a0b83760d",
-      "source": "뽐뿌",
-      "title": "[네이버] 비비고 만두세트 10봉(왕교자3,김치왕교자3,청양고기2,진한김치2) (27,900원/ 무료배숑)",
-      "shop": "네이버",
-      "price": "27,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757152",
-      "published": "2026-12-17T11:25+09:00",
-      "collected": "2026-12-17T11:49+09:00"
     },
     {
       "id": "gn-dd12f55675",
