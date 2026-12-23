@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:57+09:00",
+  "updated": "2026-12-24T06:54+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,138 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-2610a5f98e",
+      "source": "뉴스",
+      "title": "[해설] 구글 제미나이 노트북, 문서를 팟캐스트로…‘몰입형 오디오’ 베타 공개",
+      "shop": "아웃소싱타임스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkMlgyWkg4LTZwaWxXUzVKNXpCbVNhNXRxUUg0cEFhdFJKdkhNNGtuTkY1LWFpZDBrY05TNjFQQm1xbFA4N3lCYnBwT0R0Sk15ZlM1cnRXZmE4bTVna21Wek4yaV93azNHT0h5TjlLVjFsQQ?oc=5",
+      "published": "2026-12-24T06:23+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-568c8aa407",
+      "source": "뉴스",
+      "title": "동서울터미널부터 센터필드까지…이마트, 부동산에 1조 쓰는 이유",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzU0NOc0Zza1RvQzM3QndxYlF3RzZqdHNLRE5hS3RJZFJtLTJEN2dUWXhwZFI5RFZ5NFE0Y1dIZEgwcDI2MDhqcG5fZlNCQXBKU2Fob0lTWnpCaWR2SVRF?oc=5",
+      "published": "2026-12-24T06:20+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-be7f1f1fdb",
+      "source": "뉴스",
+      "title": "이마트 노브랜드, 세스크멘슬과 협업…샤퀴테리 상품 7종 출시",
+      "shop": "BBS불교방송",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSW90SXhMcE8wZXZrSElRbmJUaThNckxzbVRUYUtCVkN0RVFYN29IZjk3bldKZjQwdDluMTVjWURFR3d0cGQtbXlXaTYzdXcxbjNwQlpnQ092R21fdXh0NnlrMGM0SUNIUzA0?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-fb85133cb6",
+      "source": "뉴스",
+      "title": "이마트 노브랜드, 세스크멘슬과 샤퀴테리 상품 7종 출시…최저 1780원",
+      "shop": "뉴스퀘스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2VlptMWRkeTAxZHpSdmNkMC1HNzY5TlFKMmhUQ3lUbHQ5aFpvd2lxcmdINGZ3LXVEYmJLUzh3bWRPaS1DcUxKVWVrdzlfaDNmRkJ3LXRQWmYwcUZFcEFXT09BNFFZb3hzaGJrMGNSdw?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-54405c1647",
+      "source": "뉴스",
+      "title": "노브랜드, '세스크멘슬'과 협업…샤퀴테리 활용 식품 7종 출시",
+      "shop": "매일경제 마켓",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56RVgtRkVqeC12bk1ON2pUVk4tZEQ4aFMxV19fSURQelM1NUFsdXVtekJBb192eURwenpja0JRY0lGUDlCUWtpeFZQeDQ2VTY5NVE?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-113a01bc75",
+      "source": "뉴스",
+      "title": "이마트 노브랜드, 세스크멘슬과 협업…샤퀴테리 활용 간편식·스낵 7종 출시",
+      "shop": "이코노뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEVzB0aFpHek11QllQV1Z6aVYzRFBkM2o1Sk9SdzN4R05nd0Y2bDBMeWhiOE5TV3NoN0YzcTlQeVFjMTJtSVhyTllwbjI0cmZaNEIxZ3V1ZTdhTXEzV2NSTFc3STlmZmJLYUpKcWRFcw?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-8335bd2ada",
+      "source": "뉴스",
+      "title": "이마트 노브랜드, 세스크멘슬과 협업…유럽 샤퀴테리 일상식으로",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDbTFBSDk5TnFrNHZTN0JUbnJWZGJsYWdHSXBNWjF4UGRpSU96NVhzNEMtQnZvTU52WU5fY0ktcVVYR3NKRnh4UExVQnd0RkY0TldCUFRLZUxQaUJxRWp6SzhLMm1uUWV2UVE?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-0a272eca83",
+      "source": "뉴스",
+      "title": "이마트 노브랜드, 세스크멘슬과 협업…샤퀴테리 활용 먹거리 7종 출시",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmWGFqTC0tLWJuazhyZFotVnpCSWNOaE9scEZsc2xHOVVmNmtncmxNZ2pib0YwOGQ1UXpUQndua0thSlphQmdMTXhLVXJ1WDhoMXJUUHMwTi1QVG5wWHRN?oc=5",
+      "published": "2026-12-24T06:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-95cfcc53cd",
+      "source": "뉴스",
+      "title": "이마트 영등포점 27일 쉰다…B1 매장 오후 10시 마감",
+      "shop": "비건뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UTkY5Z1dQTTFSU1JhYzdLTDNDVVJwLXhkWUpUaFVSeGd6QXNCdFlCMDhRNF9JMW5vRUxoYUhFX24wdEhzYS12QmFIaVpNY1ppdFVrNjN6d2ktRzVNcW5BdFAzSm5hQQ?oc=5",
+      "published": "2026-12-24T05:04+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-223d2c2b32",
+      "source": "뉴스",
+      "title": "[노트북 너머] 통합 대한항공의 새로운 비행을 응원하며",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpSXU4bWZJaGFpeGVEb0V4d0ZGaVpjZ1hSMGRUOXhEcXp2N1JqTFcwOWtOa21aSXVkQVhkdHhmd216MGstTHZFNFlFRWJDVG9lM3lMTw?oc=5",
+      "published": "2026-12-24T05:00+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
+      "id": "gn-8adaaf1887",
+      "source": "뉴스",
+      "title": "이마트-스타벅스 가면 10% 할인",
+      "shop": "동아일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yejJpMExCNzRWYl9BTXFIRTZHc1hYS3BBaXhLaE1tamllcmh1dVl6THdaY0VIMnozbklJanNpb2dFTlZTa3R6cnJ4dFhwOGdGS2FDV0QtcEZxRHlZcDlnendPdjMtUdIBZkFVX3lxTE5yejJpMExCNzRWYl9BTXFIRTZHc1hYS3BBaXhLaE1tamllcmh1dVl6THdaY0VIMnozbklJanNpb2dFTlZTa3R6cnJ4dFhwOGdGS2FDV0QtcEZxRHlZcDlnendPdjMtUQ?oc=5",
+      "published": "2026-12-24T04:30+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
     {
       "id": "gn-811c23a6dc",
       "source": "뉴스",
@@ -115,6 +247,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758641",
       "published": "2026-12-24T00:15+09:00",
       "collected": "2026-12-24T01:57+09:00"
+    },
+    {
+      "id": "gn-68657ab237",
+      "source": "뉴스",
+      "title": "JW생활건강, 수분대체음료 ‘아쿠아톡’ 출시…전국 이마트 트레이더스 입점",
+      "shop": "한국의약통신",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00amxHRGktYW0zYmlObHItNWRGOVVtaFJjS0ZYWVcxWU1WUjAyLTRPM3lGM1Boc241T0lOLXU4c0tubll1U3JHck9OSTZZdDNOWUpaZmlST0x6c1R2MEY3aHUtRHhFZmxUV3Iw?oc=5",
+      "published": "2026-12-24T00:13+09:00",
+      "collected": "2026-12-24T06:54+09:00"
     },
     {
       "id": "gn-d688ee8f77",
@@ -705,42 +849,6 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
-      "id": "gn-f7503b4416",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 2차 행사...크리스마스 홈파티·케이크·완구 할인에 '집중'",
-      "shop": "베타뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TV0pZejlUSDJKUDllNU5yaUlBZm4wRHhEbF9DS2dhN09DSmN3b0RtazN1N29rYS1TTGVrNE83T24zYTdjOGJCd0pKR1lGM3hwaHRzSmhnOE5LSTZsaEItZHRoSWg?oc=5",
-      "published": "2026-12-23T15:24+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-f9b1bce6d0",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 2차 행사…한우 30%·블랙앵거스 최대 50% 할인",
-      "shop": "뉴스퀘스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XUXJ2TTZhaGpaR1Zlc2xSR3pMT1VZbXZSRVJLcTRWam11QU1MbVRvdXZyMkY0TkpjNS0ybm0zSjZTaHdaUVhmcy1LR1Z6cTROR3Z4QkFIZ1J1ZFd3Q1RTNkM0dVY5LUpSWjlPUmJ2UQ?oc=5",
-      "published": "2026-12-23T15:18+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-10eab76fbe",
-      "source": "뉴스",
-      "title": "이마트, 창립기념 2차 할인행사…“홈파티부터 크리스마스 선물까지”",
-      "shop": "한국면세뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQmFjQUk0QWZSMENscF9KUWxPMWdLb2ZWRWR2TTFVdVNoVU9MTkU5dnBMTzk3MXpudkEtbDI5ekZ4bm4xeG4yYmFKRHZGTnVVOUFtY3FfVXJISnZfWFZDMUNkbGdZSENuMWc?oc=5",
-      "published": "2026-12-23T15:16+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
       "id": "gn-c5417a7eff",
       "source": "뉴스",
       "title": "인텔, N 시리즈부터 코어 시리즈 3까지 용도별 노트북 선택법",
@@ -753,54 +861,6 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
-      "id": "gn-4dc3c3dda6",
-      "source": "뉴스",
-      "title": "연말까지 이어지는 '이마트 창립기념 할인행사'",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVb2JUYlZFZWwxQ05Fb3BuLTYyTzllaHlybS0xQWFNVmNmUmJqSEJXWlhRdWxnUXNKemVtbmo5Vlp2aTlNMVYxNEdBcw?oc=5",
-      "published": "2026-12-23T15:08+09:00",
-      "collected": "2026-12-24T01:57+09:00"
-    },
-    {
-      "id": "gn-3ebcc665b7",
-      "source": "뉴스",
-      "title": "이마트, 창립 33주년 2차 행사 시작… 일정·할인 품목은?",
-      "shop": "금강일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80M242eVZqc09GeVU5d3hRLXB0bkNQQjF3cGtLaGVqWlpKTjQzTGJ6OG1IQmNwZV9Ic3hBd3p1VUNhdzJrY0JQZ01uRmNEYml6Wnl2V1ZXNHhtaGtTT1lndTRKLV9tdGVv?oc=5",
-      "published": "2026-12-23T15:06+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-c3909edfcb",
-      "source": "뉴스",
-      "title": "[포토]이마트, 연말 홈파티 먹거리 할인",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ZnNlVGJNRXVMUEdWYXotS283SG5oblZJZllSQVVtVUNNMG5hUWs4UWVTaUFGelBYOTV1MVFSa0Q3dGlCVWhxWWVKSEI0b3RCQzF1YzN2a2FEb0Q0V2dJNHFHc2NRcVZDSG1KX013?oc=5",
-      "published": "2026-12-23T14:55+09:00",
-      "collected": "2026-12-24T01:57+09:00"
-    },
-    {
-      "id": "gn-9ecc4a3363",
-      "source": "뉴스",
-      "title": "[포토]이마트, 창립 33주년 2차 할인 행사",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzUXFMLTdjMTdvTlJuNzhrUkc2Q3ZhUU5zaVE4TUZzTGVqOEFvcGFqY0NoMm1Ba1YyVzFaZXU0aUtpSmh5VDdEMUlNZWhfVjlOcmt1cUlHMldJSDVTbFVIM3c4dFo4Q29GNm5xUnpR?oc=5",
-      "published": "2026-12-23T14:54+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
       "id": "gn-078b11b490",
       "source": "뉴스",
       "title": "“이어폰 꽂았는데 스피커로?” 노트북 소리 출력 전환하기",
@@ -809,18 +869,6 @@
       "category": "노트북",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MU5EVUMyMjhUN2FVMFg0c0lCWFNGdk9wU3pXOFdHemd0dUVYcnBtTmcyeGcySUNWOUdYT0gzSTNOMzVxNWdQTGpLdzZ3MXZXYmNqc0c2ejhEaWx4d1NjV1had1Jtdw?oc=5",
-      "published": "2026-12-23T14:45+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-c32c8741ad",
-      "source": "뉴스",
-      "title": "JW생활건강, 수분대체음료 '아쿠아톡' 전국 이마트 트레이더스 입점",
-      "shop": "베타뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CajFONFhXS2RnOFVPM1huaXp2ZmYwdEpVWmllN255N21KTEprbnI4LXlNZzRoeW81Q0VtVGp1aUd2ZldER3JiakhJaDBoUkx5a1hZN3FUYjZHM3RCNExrSk95Z3Q?oc=5",
       "published": "2026-12-23T14:45+09:00",
       "collected": "2026-12-23T18:50+09:00"
     },
@@ -837,6 +885,18 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
+      "id": "gn-9929b2c4d5",
+      "source": "뉴스",
+      "title": "얇고 가벼울수록 좋을까…초슬림 노트북 구매 전 따져볼 5가지",
+      "shop": "디지털투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwVkZKVGd0Q1RnSzNkYTVQeW9mM1VVUnluUWdZRDNUSjhTbU1IWUh5RXJaZHgwZUJCWWVyQU11dlhhNjRVMS0wUGxZa2I5eWc3R1N6Vzl3S2M3M1Q4aHM4bTRlcEZmT0Q0aXMxVUZuQ0pPcDQ?oc=5",
+      "published": "2026-12-23T14:31+09:00",
+      "collected": "2026-12-24T06:54+09:00"
+    },
+    {
       "id": "gn-f2f8ebed04",
       "source": "뉴스",
       "title": "中비전옥스, 8.6세대 OLED 첫 고객사 확보…이달 출하",
@@ -846,30 +906,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqRUQ3TGY3LVRnak1lU2VPdnU5RUNVY3haandqcVBNOUlYc19fWjhMNlV6UnN6OVZBM0xOaXl2TGNZREVKWU9YRFNSVGdDQjVocDVVb1NPNmgwUl90dWsweF9pQWIydw?oc=5",
       "published": "2026-12-23T14:31+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-d73804f745",
-      "source": "뉴스",
-      "title": "이마트, 영업이익 늘었는데 장기근속 직원에 퇴직 권유…노조 반발",
-      "shop": "https://www.ppss.kr/",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idVR4eFNMM194SFQ3ekc0bVhOenZDYmhEeWY0SWRwTmQ2b2RDWExTeWFHZVpWRGlkTkZkZDRQUGMydnhQaEZBeEstbVdBUGUwUXVvb3AtRmRGN2xfTGFOTU1ZbHY?oc=5",
-      "published": "2026-12-23T14:28+09:00",
-      "collected": "2026-12-23T18:50+09:00"
-    },
-    {
-      "id": "gn-4e7eaad9b6",
-      "source": "뉴스",
-      "title": "주주환원 늘리고 권고사직 나선 이마트…본업 회복에도 자회사 부담",
-      "shop": "리더스팩트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRmVuT2tIVnE2TENMUUxCRnhTQUhweDdza1ZMZWNJSVlMX1NmMWFlckVmS3BzbHFqMEJtUVV5R3AxODBpeW9OWGJoLWZQa3BlOTA3MWhTV1RsbEpCb1BTZVpEeFA3TDJpdlpRX3RDVEE?oc=5",
-      "published": "2026-12-23T14:27+09:00",
       "collected": "2026-12-23T18:50+09:00"
     },
     {
@@ -885,16 +921,16 @@
       "collected": "2026-12-23T18:50+09:00"
     },
     {
-      "id": "gn-edf46ab39a",
+      "id": "gn-8899d60e62",
       "source": "뉴스",
       "title": "모두의AI 직접 써본 배경훈 부총리 “노트북·태블릿 업무 환경 개선해야”",
       "shop": "디지털데일리",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55Xy1ra2gxYlUweFBFcUdDNUdWSDdqSW5tbldjWGNMWDN6MmFySkI5TWZ0dzJjZ2ZNcHdsZUdvVW9MRTZaYW9ZODhRZG9qcDhiTU84UmJZTWRhclN0U0ZyM2Nn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NFJMNF9WMGVwcDVfdVFWLXBHNmpYRUVQNjRBdWx6NUtsVTlSXzlPVkdhYWZOYld3c2tOR3p0VTJXTnJPaGlwNWdjNy1KcC0xLTZSanItLWNPc25CeGIyeTRmVGU?oc=5",
       "published": "2026-12-23T13:00+09:00",
-      "collected": "2026-12-23T18:50+09:00"
+      "collected": "2026-12-24T06:54+09:00"
     },
     {
       "id": "gn-86caf6dec2",
@@ -1243,42 +1279,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qWFhpbXNyNS16Z1hONGcxQm4weTFCZWlrUDBQSHBBN2ZfbHhUU29MemZkOFpBRUhVUE9WWjR3WU1nU0JKY084NkpFS0xZRlpwUHpsdEw1Y19sRlVub200V0pWNTRwX1VfYlVVSQ?oc=5",
       "published": "2026-12-23T08:51+09:00",
       "collected": "2026-12-23T11:53+09:00"
-    },
-    {
-      "id": "gn-a36dbb2418",
-      "source": "뉴스",
-      "title": "[노트북 너머] 팝업 전성시대의 기회비용",
-      "shop": "이투데이",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tOG84bDFEckNiS1B5Ums1ZUpCYVFhUlA3dkhwQlBudW1NSHh5YnltUk9DWXItRVhfdkJqNndTLVM2aUlKemZTU3Fud1I2ZUEtNG1fMw?oc=5",
-      "published": "2026-12-23T05:00+09:00",
-      "collected": "2026-12-23T07:25+09:00"
-    },
-    {
-      "id": "gn-7609ff42aa",
-      "source": "뉴스",
-      "title": "[노트북을 열며] 조희대 탄핵심판 앞두고 나타난 '얌체 정치'",
-      "shop": "굿모닝충청",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HZDJtTzdWS1BvTFFvekIxM1BtYUppb1RnWVJEdlZ6SzNCZzAzeVEwc3V1V0pITFNRaWYyZ3hTT3R3SnFuR1RSWHNwdU1Td0pVNEZPMnpuS2NMNFBncXhoMmstQk5qeml4N1VqMjRNMFMxUQ?oc=5",
-      "published": "2026-12-23T03:17+09:00",
-      "collected": "2026-12-23T07:25+09:00"
-    },
-    {
-      "id": "gn-f0f720a090",
-      "source": "뉴스",
-      "title": "델, 중소·중견기업용 노트북 '프로 에센셜 14·15' 출시",
-      "shop": "매일경제 마켓",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYMExoT2hmLVl0RlBIdlM0N2hhRk5ndlpqWktiaW5SX3RfV1dZbVpseUpUUVd6Vlh6NWdYSGxNdmc4TmtST1M5anEtRnQ5SWhZaGc?oc=5",
-      "published": "2026-12-23T01:47+09:00",
-      "collected": "2026-12-23T02:30+09:00"
     },
     {
       "id": "pp-ce92b707d4",
