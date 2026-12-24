@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:39+09:00",
+  "updated": "2026-12-25T06:41+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,18 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-88b715be5e",
+      "source": "뽐뿌",
+      "title": "네이버] 컬쳐랜드상품권(모바일문화상품권) 5만원 (46,500원/무료)",
+      "shop": "",
+      "price": "46,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758841",
+      "published": "2026-12-25T02:25+09:00",
+      "collected": "2026-12-25T06:41+09:00"
+    },
     {
       "id": "gn-a4120c067a",
       "source": "뉴스",
@@ -4421,18 +4433,6 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757469",
-      "published": "2026-12-18T17:10+09:00",
-      "collected": "2026-12-18T17:54+09:00"
-    },
-    {
-      "id": "pp-da4c0781ff",
-      "source": "뽐뿌",
-      "title": "[롯데온] 신세계푸드 올반 오리 고추장불고기 2kg (임박특가) (16,480원/무료)",
-      "shop": "롯데온",
-      "price": "16,480원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757468",
       "published": "2026-12-18T17:10+09:00",
       "collected": "2026-12-18T17:54+09:00"
     },
