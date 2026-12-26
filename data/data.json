@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:08+09:00",
+  "updated": "2026-12-27T07:52+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,42 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-87c1b8bf43",
+      "source": "뉴스",
+      "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(27일) 문 여나",
+      "shop": "싱글리스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scVhGR0kyenhPa2U0dVpHMDkzQXV1SXYtSjRQQWRTdFBmelRRWkhqSzFaSDdleF9EemRWZm1OU2JLQ0VnaWk0dVRFblNpZ1V4SndZby1MVFNrYW9EVnNGQ1JhaTRVZw?oc=5",
+      "published": "2026-12-27T07:02+09:00",
+      "collected": "2026-12-27T07:52+09:00"
+    },
+    {
+      "id": "gn-ba1a98b5fa",
+      "source": "뉴스",
+      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 27일(일) 대형마트 영업하나?",
+      "shop": "한국강사신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1POHdXcmx3elNHZVhYY29QVTRQdnJBTEFlbUV3VHYyd09YblZ0S3FESkdlSDFpaENqbnUyR0w2R2pZSjNka1c0cVUybTh1clR2U0FrT1I0cUl3S0pNdUJGVmVmSXloLWw3cFdFc1o3eVc?oc=5",
+      "published": "2026-12-27T06:00+09:00",
+      "collected": "2026-12-27T07:52+09:00"
+    },
+    {
+      "id": "pp-8735153431",
+      "source": "뽐뿌",
+      "title": "[네이버] 퀘이커 오트 그래놀라 + 골든넛츠 클래식 오트 시리얼 2개 (9,900원 / 무료배송)",
+      "shop": "네이버",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759078",
+      "published": "2026-12-27T04:51+09:00",
+      "collected": "2026-12-27T07:52+09:00"
+    },
     {
       "id": "pp-cad42f4db7",
       "source": "뽐뿌",
@@ -199,6 +235,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759063",
       "published": "2026-12-27T00:11+09:00",
       "collected": "2026-12-27T04:08+09:00"
+    },
+    {
+      "id": "gn-ae778aa25a",
+      "source": "뉴스",
+      "title": "대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는날'",
+      "shop": "bnt뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzNXltQkVKcjIzdk1yN1J1Wm4xY1VLcW15YjBvd0ZiVS1Zc1dBNW1aN2lGbmp0RjlndVZvZWEyaHpDQV9scjRxa1ZvcFFlcEdWWG1vdUhDS1M1bUhseXJJTlZlSDA?oc=5",
+      "published": "2026-12-27T00:01+09:00",
+      "collected": "2026-12-27T07:52+09:00"
     },
     {
       "id": "pp-30427a7191",
@@ -775,18 +823,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758959",
       "published": "2026-12-26T06:42+09:00",
       "collected": "2026-12-26T10:44+09:00"
-    },
-    {
-      "id": "gn-45e47ad2f6",
-      "source": "뉴스",
-      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 26일(토) 대형마트 영업하나?",
-      "shop": "한국강사신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QTNyLV8xVVFodGttdEhYaklxU0VhOGs2cHlLZUlFUEo1ZTRfVzIyOXljbEQ1MHJKbDI3MUxHRmRNVTU5RW80RmFGamM2WGRUTjlHbEdzVzJPOVJmM1JGYmszckxTbzhEbmxIdlBKejQ?oc=5",
-      "published": "2026-12-26T06:00+09:00",
-      "collected": "2026-12-26T06:34+09:00"
     },
     {
       "id": "gn-bd2fd47478",
@@ -2202,30 +2238,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tNUNhb3J4VjN2alplS2R0M3FrZzlSajg2cHJLdHJWanZqbm5ESzFKM3U5T2g3MThUR1lqakJfdi14RW5Gd2ZmbGZFQTQ4RG1ZOGh5ZUwzeTJ1OHZPenVGdGR3?oc=5",
       "published": "2026-12-24T13:33+09:00",
-      "collected": "2026-12-25T01:39+09:00"
-    },
-    {
-      "id": "gn-c164fda511",
-      "source": "뉴스",
-      "title": "반값 소고기부터 9990원 치킨까지...이마트·롯데마트, 연말 홈파티 할인 격돌",
-      "shop": "테크M",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HSDdUcFZVM1NLcFdWUlZIS0Z3RzNkMi1MZHNSdXAzbF8tTHlvRVdFT3pyZ0p5VE0tNmZndGp2dEIwRlRxZnNJZk13TEdQbE5jOEdjMHRWekNqdVhUcFZqWDFaV3QzQdIBakFVX3lxTFBOcXRyZXptaEdzNDYtaHlrYVNWMmtwS1dvcHNVOUd4MU5hYXVwOE9uU0g2QW9jb3E2Sm9YVzIxMzRCcENic2RXbXdUbi1UOFM1LXpOem1uQ1ZyNkdYZG01SElVUnB6eW53N2c?oc=5",
-      "published": "2026-12-24T13:02+09:00",
-      "collected": "2026-12-25T01:39+09:00"
-    },
-    {
-      "id": "gn-703237580d",
-      "source": "뉴스",
-      "title": "정용진 신세계 회장 이마트 대표 내정…영업익 늘고 권고사직 제안 논란",
-      "shop": "CEO저널",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93MURjU0ZucVM4ZDRPblNKQ2NmcGlKQTBfMVl4NEpfUHNud3NrRGtNUkVJQndWQkxpNHF2T2hWZEJqQ3kzMDQ1eHAyeTgyT21mSHRrc2VsOFB0YVlDUDI3ZXJlZ19wSlHSAWtBVV95cUxQLXBEU1NBRTA5VGw4Sk92Y1VRMDEtS2FlQXJIcGwwdjUtTGZhcVlCaUMyZEYzcmNLd0VWaU9iZ1gzYmhFcHVHckxkRTh0eFAzSmZYOHdFX2llWDRZOTRCcE1nakZ3UkxLUU13VQ?oc=5",
-      "published": "2026-12-24T12:09+09:00",
       "collected": "2026-12-25T01:39+09:00"
     },
     {
@@ -4410,18 +4422,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757734",
       "published": "2026-12-20T13:14+09:00",
-      "collected": "2026-12-20T15:11+09:00"
-    },
-    {
-      "id": "pp-416baa15cf",
-      "source": "뽐뿌",
-      "title": "[H패션] 타미 진스 아시안 릴렉스 핏 배지 크루넥 티셔츠 (38,884원/무배)",
-      "shop": "H패션",
-      "price": "38,884원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757732",
-      "published": "2026-12-20T13:01+09:00",
       "collected": "2026-12-20T15:11+09:00"
     },
     {
