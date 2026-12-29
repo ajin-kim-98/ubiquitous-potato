@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:55+09:00",
+  "updated": "2026-12-29T11:20+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,618 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-6d70c78333",
+      "source": "뽐뿌",
+      "title": "[네이버] 캐치웰  무선청소기 자동먼지비움 CX PRO 매직타워 N 라이브 진행중 (264,000원/무료)",
+      "shop": "네이버",
+      "price": "264,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759455",
+      "published": "2026-12-29T11:15+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-a7c95fec9f",
+      "source": "뽐뿌",
+      "title": "[G마켓] 세타필 로션 473ml 3개 118ml로션 2개+50g크림+샤워글러브 증정(25,410원/무료)",
+      "shop": "G마켓",
+      "price": "25,410원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759454",
+      "published": "2026-12-29T11:13+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-c4a50b751f",
+      "source": "뽐뿌",
+      "title": "[지마켓] 시골집 고깃집 된장찌개 450g X 5팩 (13,900원/무료)",
+      "shop": "지마켓",
+      "price": "13,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759453",
+      "published": "2026-12-29T11:12+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-08fe134234",
+      "source": "뉴스",
+      "title": "이마트24, 샌드위치에 ‘QWER’ 포토카드 담는다…협업 신제품 3종 출격",
+      "shop": "마이데일리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91blR6bXN4UUhlMkduQzhOVEJmSnFiaDE3QVlVWVVTSUhMc3ppeHJXQUpHNXZSMVQ3b3JOUTV0RzNfV1hjcHZES21aRjVsSEhFcFo1TVJWcEVMbW11ckRDYm8xeEdFdw?oc=5",
+      "published": "2026-12-29T11:10+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-2e4cf10be7",
+      "source": "뉴스",
+      "title": "DB손해보험, 이마트 협업 펫보험 온라인으로 가입 채널 확대",
+      "shop": "한국면세뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wSzA2VlpOcHBlNmJLOElDVlh3dGhvQlJjMkg5TncxV3FRdE9HZkczalRtd0t4ZkMtSVNTemd3UGtSMWtBZ1loWUVPZEhfYmFURUNPUnVvaF9YZ3hlQmVTT0JFU3lIbFQ4aGc?oc=5",
+      "published": "2026-12-29T11:09+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-14b158b558",
+      "source": "뽐뿌",
+      "title": "[29CM] 고요웨어 구스 다운 자켓, 팬츠 등 ~51% 할인 (다양/무료)",
+      "shop": "29CM",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759452",
+      "published": "2026-12-29T11:08+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-64faaa73a4",
+      "source": "뽐뿌",
+      "title": "[지마켓] 제철 통영 생굴 2kg (16,100원/무배)",
+      "shop": "지마켓",
+      "price": "16,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759451",
+      "published": "2026-12-29T11:06+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-6583495669",
+      "source": "뽐뿌",
+      "title": "[G마켓] 국내산 떡국떡 1kg+1kg (8,780원/무료)",
+      "shop": "G마켓",
+      "price": "8,780원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759450",
+      "published": "2026-12-29T11:01+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-4e1c22bcc4",
+      "source": "뉴스",
+      "title": "이마트, 9~10kg급 ‘황제방어회’ 선보여…역대 최대 대방어 행사",
+      "shop": "내외경제TV",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tY2ZsZW1TNDJ2VHhRTUdkZkdHNmRldGduNENZMmVuUkRZaEpVLXJPSkhUU1ozNjl5b2VyVmdSVnZSa01VTFJGdWxkTVhHdjR5VnpiRGlmSkdUTTY1dDhpRWJYRlJQM0hIYlVz?oc=5",
+      "published": "2026-12-29T11:01+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-76d6ef548c",
+      "source": "뽐뿌",
+      "title": "[토스쇼핑] 꿀돼지 삼겹살, 1kg, 4팩 (토스페이 적용가 30,900원/무료)",
+      "shop": "토스쇼핑",
+      "price": "토스페이 적용가 30,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759449",
+      "published": "2026-12-29T11:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-f2f1b06452",
+      "source": "뉴스",
+      "title": "이마트24, 샌드위치 매출 두 자릿수 성장…‘QWER 포토카드’ 도입",
+      "shop": "내외경제TV",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JQmM1b1AzWlBnQi00LTBTdlpwblJGU1FpRDZnSWdBcXctS2hnNmRwVHZ1bEQ0U0JTTnZOUGV5cEYzLXFXeWhpenZsdjI3NmptQzd6SUs3LVY0VVc1OWplcGpfQzRqdGtkRlpB?oc=5",
+      "published": "2026-12-29T11:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-e220899778",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 씨앤케어 홈캠 A+ 500만화소 국내서버 가정용CCTV (1+1) + 전용거치대 (135,500원/무료)",
+      "shop": "오늘의집",
+      "price": "135,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759448",
+      "published": "2026-12-29T10:57+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-0764c4ce89",
+      "source": "뽐뿌",
+      "title": "[네이버] 동원샘물 무라벨 생수 500ml 60병+20병증정 (14,790원/무료)",
+      "shop": "네이버",
+      "price": "14,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759447",
+      "published": "2026-12-29T10:56+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-c14ec08f49",
+      "source": "뽐뿌",
+      "title": "[29cm] 인베노 남여공용 스웨이드 퍼 블로퍼  (19,460원/무배)",
+      "shop": "29cm",
+      "price": "19,460원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759446",
+      "published": "2026-12-29T10:45+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-ae3e2a97d7",
+      "source": "뉴스",
+      "title": "[biz똑똑] \"다시 오프라인\" 힘주는 이마트...내년이 더 기대되는 이유",
+      "shop": "논객닷컴",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTWt3ZlQwbGsyeTBZMHdYQVM2cHVhZlpTV1MwY3M1b3l3Z0UtRUJqUlV3QzFvQ1Z6enhjVG9PMlE3TFpZNnpzblV2bjNlcFAza3RDOTNSenQwVUsxY2d1N2stZGd2T2Ns?oc=5",
+      "published": "2026-12-29T10:45+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-80265a3c06",
+      "source": "뉴스",
+      "title": "삼성E&A, 올해 주가 3배 뛰었어도 호재 남았다…이마트, 홈플러스 반사수혜에 내년 영업익 93%↑ 전망 [株토피아]",
+      "shop": "파이낸셜뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KRlBRbUhDZnVscFNwOEVkbnlObUVmODBuZVNDN2ZLV2pZczAtZTVtZVdCTFpkTHp6X3ozV2hGTDZZNnFrcDlRdkRjWEtnMVhHc1ZpdTdFRHBjdw?oc=5",
+      "published": "2026-12-29T10:43+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-dfdfbfb571",
+      "source": "뽐뿌",
+      "title": "[네이버] 반건시 산청 곶감 1.5kg 50개 (22,900원/무료)",
+      "shop": "네이버",
+      "price": "22,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759445",
+      "published": "2026-12-29T10:42+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-1e70e7501c",
+      "source": "뽐뿌",
+      "title": "[토스쇼핑] 하루견과 The오리지널 20g 60봉 (29,120원 / 무료)",
+      "shop": "토스쇼핑",
+      "price": "29,120원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759444",
+      "published": "2026-12-29T10:40+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-978fe77ddb",
+      "source": "뉴스",
+      "title": "이마트 내년 영업익 90%이상 가나",
+      "shop": "중소기업신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XcVJESVBvT25SUFdyd25sdjRBV01ucF9kUHdqSmVsM0lxb2FPM25PNld4TVBJbmxEU1RYaXZyTUUzZWNoSldTN1U4N2pSekZWRnl2UWF6QmFOX283RTJ2c1FMSERXMHBhcFhpYg?oc=5",
+      "published": "2026-12-29T10:40+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-628f08c5aa",
+      "source": "뽐뿌",
+      "title": "[GS샵] 히트락 올트라이탄 보관용기 체험팩 350ml/450ml 3개 (9,900원/무료)",
+      "shop": "GS샵",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759443",
+      "published": "2026-12-29T10:39+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-91b65c14eb",
+      "source": "뉴스",
+      "title": "이마트, 새해맞이 대방어 4000마리 푼다…황제방어회 1만9990원",
+      "shop": "키즈맘",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42NzM2ZXR5WUJBeW10Z1RqbE1LUjNudTdLc2lHZk1xVE82LWZScnJnanVFcTdwTnpwUDktQkxtRGVNZ2ZLV1lsQ3JGaFd5LVVmc0VOc1Y3cnJxa3U1dk1aLVNNQmdKcDJy?oc=5",
+      "published": "2026-12-29T10:37+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-05ff438f1b",
+      "source": "뽐뿌",
+      "title": "[네이버] 남성 스포츠양말 5켤레 (4,870원/무료배송)",
+      "shop": "네이버",
+      "price": "4,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759442",
+      "published": "2026-12-29T10:35+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-59a7a103e3",
+      "source": "뉴스",
+      "title": "[분석] 이마트는 새 단장, 홈플러스는 휴업…같은 뿌리 두 마트의 엇갈린 겨울 By FinancialPost",
+      "shop": "Investing.com 한국어",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Xa29sS0lQeV9PSHFHWElpMnJiN0xya093T284UG5JN2tHeEgzc1huYUsyR1pmNlJjYi1FWXUwUzdyREJZMTJXLXIwaTBCMk5DeWJ5c3Zpd2lkcTN6eW4xM2s2ek96NTFVbk1wSW1oY2g?oc=5",
+      "published": "2026-12-29T10:33+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "pp-1c87b70e22",
+      "source": "뽐뿌",
+      "title": "[자사몰] 프롬비 이지컷 프로 LED 보풀제거기 외 다양 (9,800원~/7만이상무료)",
+      "shop": "자사몰",
+      "price": "9,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759441",
+      "published": "2026-12-29T10:29+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-11f3ba46fd",
+      "source": "뉴스",
+      "title": "이마트, 10개월간 직접 키운 대방어 할인 판매",
+      "shop": "전남일보|진일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqOWh3YjBxUy0weXlyejBBRWYtQXdDdjlPNkJiWXpPcWNKMW02VWxGTkw4ZXdRT2VFS3oxQVo2RExMa08wWW9nbERPRjR4RmZhYjhwV0lUWE1Qa0VjUmtWaUJxbHFKMnU5TWN4T3lISQ?oc=5",
+      "published": "2026-12-29T10:28+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-defcc7deb6",
+      "source": "뉴스",
+      "title": "DB손해보험, 이마트 전용 ‘올라! 펫보험’ 온라인 가입서비스 개시",
+      "shop": "인더뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRnZiZms1UnBrVXhsQ1VvMllwSDdjcWdJZWNkVkNyM1pYZzhxeGJIWFRzNmlTZjN6QWxMcURnNnlodE9FMXh4MmdhZ2d0UHZicDdIcloxekRsbGNQQ19hTzZCcU8?oc=5",
+      "published": "2026-12-29T10:28+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-240a309c54",
+      "source": "뉴스",
+      "title": "NH투자 \"이마트 내년 영업이익 93% 증가 전망, 홈플러스 부진에 반사이익 본격화\"",
+      "shop": "비즈니스포스트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oODdSbGNLdnNpWlotSFdVSXBSQW5hZnU1V1c4Mk9naFhSMmJjTEZwak4zQmFWNmhSR25yeUpkZzIxQVdDV282cEVndGxzSmE1Um93UW1DZkluTFlXN09OT1A3QXpTU0xMTFZmbC03NWx2blk?oc=5",
+      "published": "2026-12-29T10:27+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-5845ff20a8",
+      "source": "뉴스",
+      "title": "이마트, 10개월 키운 대방어 푼다…4000마리 역대 최대 물량",
+      "shop": "m.thepowernews.co.kr",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xS1B6Y2huUVNzdllDaEF4a2czaDViZ3hGd2FQX2UzQXlpZEk5UmpXOFUwZkV2Z01ETE9md0xZYm5sSjI3RzJ1T3dKbkVxQVhTOEdFeERKQnI5UlhiR29pdDdpOFRGdmNYbDdxdmExV2gwOTIyc3lvOENVcEhyZw?oc=5",
+      "published": "2026-12-29T10:26+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-cf32283151",
+      "source": "뉴스",
+      "title": "[유통] 이마트, 31일부터 대방어 할인 판매…9~10㎏ '황제방어회' 1만9,990원",
+      "shop": "리뷰타임스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SM3EyRXdXTktILWQ0NTZERmJhcWQ0M2d4NWF3OFNaVFFCc2FDdzlkeWFSamhydmhUX1BReEFydGp1QkdNdm9IZ3BObzdqTndicXY5NmNyY3J0WnJ6bVBQd29UWFR1UFhxRHZTVWlETEs?oc=5",
+      "published": "2026-12-29T10:24+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-28c1f47f72",
+      "source": "뉴스",
+      "title": "이마트, 9~10kg급 대방어 4000마리 푼다",
+      "shop": "워크투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRVJZT1R5cUktUE9vN05PVlBXWXY1XzlpamRBaUdZWThPRGtuVjhfWXc1V1RfVnlaQUdNd0g5ZEsyMl9kSm9xM2kwdXF1SEk1ZlZSekc5WnM2TjJjdVllN0JSdWxnS1hvSUtFbg?oc=5",
+      "published": "2026-12-29T10:23+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-45896f20df",
+      "source": "뉴스",
+      "title": "DB손보, 이마트 협업 '올라! 펫보험' 온라인 가입 서비스 개시",
+      "shop": "데일리안",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZWR4LUtHYTFjbHdVSjBlZk9paVFRX0JraW5SWEhtRXJnR1hRc2dyckVKbVFIY0NpNXdnN3hjcmo1N2hpc1NQTUtHWUplenZvU014U0xVX3JqcWNUbWpWaWNrMWpvbUg5MEwwd2VZbG1EZEwyRXBIbVljeDMyOWhQSG4tNzIxd01yS05EX1dfTndOWFE1dFRVZEQ2QkdIS0NYQ2VxMFFnWHltQ1JkdlNtbW9vekt6dTc3VHFwV0pkRlhlaFRKMFJ3U01zZzI1MFNVb2VGMGVBYnhyMDN0clA0M2xzNVRXWU9raHVSOUlEaUdySGZmZEFwWkxScXBKNzc2MEd3?oc=5",
+      "published": "2026-12-29T10:21+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-588d2a7756",
+      "source": "뉴스",
+      "title": "DB손보, 이마트 전용 펫보험 온라인 판매 개시",
+      "shop": "라이센스뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMmJYMksyLVlrT2phdzNrMFdJeUJNZG9ORXVFek5fZUJZbV9fbklQUzUxN3BpSDZNS1NsN3ZDdGY4UkxoSGtkWW1KZGh6MElwR1YtQzRSTDBaX3hoUHNzVmkwNzFPRlBlRTMw?oc=5",
+      "published": "2026-12-29T10:20+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-09e0b8b4ac",
+      "source": "뉴스",
+      "title": "이마트24, 샌드위치 성장세 QWER 협업으로 이어간다",
+      "shop": "뉴스락",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XaFdYMGtGZUhwQnJXTzd3TW82cVNuRmc1Zi1ET19Ma3FNZl9JVEVELUZNRzh2eklSb1hLaHltNDNnNkxhVEhjV24zbkhKbUFNYkl1Qk9kaG1uSENHSjdtQWVIY0JUMUxwVlZpbQ?oc=5",
+      "published": "2026-12-29T10:14+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-fc958395c4",
+      "source": "뉴스",
+      "title": "10개월을 기다린 대(大)방어 프로젝트 출격! 이마트, 9~10kg급 ‘황제방어회’ 선보여… 역대 최대 규모 대방어 행사",
+      "shop": "신세계그룹 뉴스룸",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM21QSWFoY2g3MUF6UTI3RTJEN0tYQ2VTSzNEVkVlb3ZjZG5jTjN2Qi05SUNISEl5enVjcmlsUWwweVUwNzFoUnVhM1dqOUROTkZVbW9qQ28wLTVQeXJCaUh0Q19pbmVkYU5FbEM3bWJWYzVFSDNjN3dNRGIxLWpickg3R2NOSVNWWlJ0eGk5RG1ZUQ?oc=5",
+      "published": "2026-12-29T10:14+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-7df0a7faf6",
+      "source": "뉴스",
+      "title": "“맛과 품질로 경쟁력 높이고, 팬덤 마케팅으로 고객층 넓힌다!” 이마트24 샌드위치, 두 자릿수 성장세… ‘QWER 포토카드’로 흥행 이어간다!",
+      "shop": "신세계그룹 뉴스룸",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdXRya3pOSUlBR2k1TDJjcGZnWVA1azc1SW80cmR2TFZxT0d5ZVZwRzlkRzloRHZIN2puWlV3YTlVUlQ1emFMa0ZMWnRQd2s5Zlpob1NlTlhrdzRTOVYwWlE5SDROV0dyVC1BdlI5TGdIN0JkZi1ITm9BemQ0UEJHMnZJcWM2QjNoRDNz?oc=5",
+      "published": "2026-12-29T10:14+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-168c59333e",
+      "source": "뉴스",
+      "title": "[위클리오늘] 이마트, GS리테일(12.29)",
+      "shop": "위클리오늘",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sQjZyTWR0cVVwWGlUejNoZHpYX01kbzBUNU9SNzlQREZrSk9EZ1pPSmd3U3hndWZsLWswN0puMTRCeVhuN25SZjJrNm5leGNjdzRKbjRjcGVFWGthT21tcnFsdXhNcl96QnM0Rzd3?oc=5",
+      "published": "2026-12-29T10:09+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-daf2c9367d",
+      "source": "뉴스",
+      "title": "이마트, 자회사 실적 불확실성 개선 기대",
+      "shop": "알파경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBabjlWVjFTd1JrV3I1ZGtPTVpuQ1RHbTdZRlFFN0h3eExXSDRjREJPYzNrMGkxSzJQZVE1ZVpCOFZpTjBfbXQzMDRzSEhUZmotVVZqWVBTN0JBX0pKamRWUmVmWDJZMTlaZmcyQm9R?oc=5",
+      "published": "2026-12-29T10:03+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-722c40d4f6",
+      "source": "뉴스",
+      "title": "외식비 부담에 뜬 편의점 샌드위치…이마트24, QWER 팬덤까지 잡는다",
+      "shop": "조세일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CME1DSjJ6WGxIbGYyUnBoOWt0OFVGUnBPR0tPNFBhVkFqckVIMklCd0lzWTV0VVJ6SkFEZG9IX3hvTUtlVEdSamVvZGxQcFBkYVNOc2U0VjhpV1BCajlWWDE0QmNyMlFITklVU3RjQjZHeDhC?oc=5",
+      "published": "2026-12-29T10:01+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-7762020a0a",
+      "source": "뉴스",
+      "title": "“열달 키운 대방어 맛보세요”… 이마트, 역대급 4000마리 푼다",
+      "shop": "뉴스웰",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IWnJTUmptWmxXdWtId01nZmxMVElseXZpZXNxNUEyRHlIUV9TVHdZNFBJTUxZV1IzeWVZRlVKeG9NTVBla1JEamItUUh5dHFtZGZJazVjdWd6clUyaEgtZmQxLUZQYlREQ2tlXw?oc=5",
+      "published": "2026-12-29T10:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-1d6bb3bfcf",
+      "source": "뉴스",
+      "title": "이마트, 10개월 축양한 대방어 푼다…역대 최대 4000마리 물량 확보",
+      "shop": "스마트경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBc1loaU0tLXA5OGdyOGlkOXpyQTlQbGh2bVpuYjAxTGpNRTRiaVV3Vk94clNhYnRCOU1lNHQ5b2VwLXZ4Mm5JbC13cFJfNXVZRFpjcEJNVWF3bnRkMGVlM3ZKTzlfc0pyWnRjazVXVFA?oc=5",
+      "published": "2026-12-29T09:56+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-96011b6af7",
+      "source": "뉴스",
+      "title": "NH證 \"이마트, 내년부터 실적 개선…홈플러스 영업 악화 반사수혜\"",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qVGYxckVQdjdzUFNUMFAzSVQ1MEMzcjhyNU9USW5zR3Y2ejF6QWx4Q0lnRGpHczFEemxQcjFSVFBJWEVxdjlnTTVZMGExZGhRXzJJeVJxdlBiNDQ?oc=5",
+      "published": "2026-12-29T09:56+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-9453333d08",
+      "source": "뉴스",
+      "title": "이마트, 10개월간 키운 대방어 등 4000마리 푼다",
+      "shop": "이투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WWTB4OGxDUVJYNEFkak43ajNHVGgtUEE1bDd2RFF5a09EYjg3cDBIVnVhbWF1cGxOc3F2Tnc5cHZDczQ2c3dxNlVrX00tNjFfRkViUA?oc=5",
+      "published": "2026-12-29T09:47+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-82a186ef5f",
+      "source": "뉴스",
+      "title": "이마트24, 샌드위치 경쟁력 높인다…QWER 협업도 확대",
+      "shop": "뉴시스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDZ1lmekhVTEhhZVFPZE1aUWVCTmVhc1R0em1fNWhMU1NkUUZ0X1dLWDJHZDdMMTY0eHJpd0E3OVZuYUlrRDlMdkpkTnRISldlQzRBR0J2TWExajNuVTM4SdIBeEFVX3lxTE1udDRZWG9Pc0Y2VUE4aVVlalJwTUZQQUNXVFpTTDRreHlMcXVoSVM4cy0xUkdNRjdxRjkybXBUOGhlOWVZdzhtam1CdDNrTktUUklhVUF6UlNKN25vT2VQTDNYSVZITzNzOUtlTHFJamtTUDVLdnRyNg?oc=5",
+      "published": "2026-12-29T09:41+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-3a4a3149dd",
+      "source": "뉴스",
+      "title": "아너 'Win H7 2026' 게이밍 노트북 출시, RTX 5060 탑재",
+      "shop": "디지털포커스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4teVBMeTI2SFluM1ZtTWNOZjlZOFlGMjJ3RUdBSFh3dE96Z3FSenJ0YVJ5ZGVoZmVzakhOeUx6WE9tYnk0QWpRaF9xZVl4Y1BWWUduaWk4Mkc4cjJEcnkxOW1qLWJQTkU1dUtUUm1xWjQ?oc=5",
+      "published": "2026-12-29T09:39+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-9c45011d7b",
+      "source": "뉴스",
+      "title": "정종표의 DB손해보험, 이마트 전용 펫보험 온라인 가입 서비스 출시",
+      "shop": "팍스경제TV",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90VHRZZHFSTVdYT3p6R1FpaWdWQW5mZ0tuOFlQYjZlQjQxOW1QcGhHa2N2a2xKRVctdUVURWZILS1TSEUwMGN3VGVNV0JRRFhVTVRydGR0OXFBcXlhdjczTkd3LURzYWc?oc=5",
+      "published": "2026-12-29T09:31+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-463ba2b322",
+      "source": "뉴스",
+      "title": "[유통딜리버리] 이마트ㆍCUㆍGS리테일ㆍ이마트24ㆍ쿠팡",
+      "shop": "대한경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlNnF5NlBORzM0NVFFenRaZFRhYnJFRFZpS3Rsbmw5Wm1JSEZ3a2hFR1pabzNtaFJScnRyd1loTXltSTY1dkdXQ2RWaFZtUzJjajNDS2ZpdVhhZU9QbVpGWEE5MXVlWkV2djM5dVZmRGZ6SXc?oc=5",
+      "published": "2026-12-29T09:29+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-d9b5aae0da",
+      "source": "뉴스",
+      "title": "“사무실도 OLED 세대교체 바람” … 삼성D·LGD, 사무용 OLED 모니터 영토 확장",
+      "shop": "CEO스코어데일리",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYcVBvLUJEeGM0bnZZZHlOeTVPMDV4Nm5XRmc5bWM2dzJHNVlyZHh4dmFOd2pHcG1ZaUMyQlZBQ0V0ckZJb1l5T29aTjktQnFOLV9BdWVxTkNROVVzQzB4OU5JOElWMVdG?oc=5",
+      "published": "2026-12-29T09:08+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-a11b1cf13d",
+      "source": "뉴스",
+      "title": "맥북 네오, 599달러에서 699달러로 올랐는데도 가디언 올해의 노트북에 뽑혔다",
+      "shop": "위키트리",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoZWkta2dWVkl3bTJSa1NnOXotMDd1Vnk1UlJHT1YwV2VZbF9NcVdGaGZJa1diUjdsTXdmaXM1Q3o2MGQ2MjdRaG1OQWthUGpkaGNvS0p3?oc=5",
+      "published": "2026-12-29T08:03+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-db804c41f7",
+      "source": "뉴스",
+      "title": "[PLAY IT] 기름때까지 집요하게…다이슨 로봇청소기 `뉴로비` 써보니",
+      "shop": "디지털데일리",
+      "price": "",
+      "category": "다이슨",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hSHNIWWpMX0xXbFN6eDBnbW4tbDI5OTFtRFpUUWhmTVdWbmdrRnF4ZnFCdjlSZERwWkY1eDBhRDFlY3dTazBYVXprVEdYeVgtZjJnSUpWTTFkd182ZnZTaVBXQ04?oc=5",
+      "published": "2026-12-29T06:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-f975587bb6",
+      "source": "뉴스",
+      "title": "[노트북 너머] 코스닥 정상화, 퇴출만으로는 부족하다",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfeU54M3hLNmF3aElDTTlaNl9zVElzTklIdHBhc20tWU4xRWRDcVQxQW1yQUcxOGFNR0VyUjFUalRTcVVVVDYyMkZxNzZScmVPemI2Tg?oc=5",
+      "published": "2026-12-29T06:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
+    {
+      "id": "gn-f067fb9bd3",
+      "source": "뉴스",
+      "title": "LG전자, CES 야심작 990g '그램 프로' 中 위탁생산",
+      "shop": "www.ebn.co.kr",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QWEstODcyU2JUZDQyMnA2ZDdSX2RLbFhFMEt0alRqM1B1NWlJSWxNYkJKcDVFbjVVU1M3Nk8tcmV3TVRTZmxuMmtJUWxwZGhhaTZXUGs4TnNCQlkzR1ByTVI5YnlvR2Uw?oc=5",
+      "published": "2026-12-29T06:00+09:00",
+      "collected": "2026-12-29T11:20+09:00"
+    },
     {
       "id": "gn-bb188ab29e",
       "source": "뉴스",
@@ -297,18 +909,6 @@
       "collected": "2026-12-29T03:55+09:00"
     },
     {
-      "id": "gn-ab238b057c",
-      "source": "뉴스",
-      "title": "정용진 “승계자 아닌 창업자로”…성장 결실 주주와 나눈다",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qbDZwOEJoVTlJNHRRcDRJRjVidDlBSVc5emh3WlBJakhXTEFnU1NXanhzYURnNmQ5QzNvTFNSUy1tYmtNMlJIcktkaHFNbkNXdm15RTdkbk1jZHp4cGtpbnVBeXFDRjZBUnYwRlJR?oc=5",
-      "published": "2026-12-28T17:51+09:00",
-      "collected": "2026-12-29T03:55+09:00"
-    },
-    {
       "id": "gn-89ab6f54c5",
       "source": "뉴스",
       "title": "노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월",
@@ -453,18 +1053,6 @@
       "collected": "2026-12-28T16:59+09:00"
     },
     {
-      "id": "gn-4e791af3a4",
-      "source": "뉴스",
-      "title": "‘고객’ 외치던 정용진 회장, 새해 ‘주주’ 우대 이유",
-      "shop": "지디넷코리아",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xUXZVcEpFbV9VQ0RlNUlIaU5WYVhjRFBPd0NNM2R1b0V0NWM3cWJQOXBYZUdhdEk2aHJLWnNhNE5vbEtPZXNTRDRvMnpuTGlFWEhJN1pB?oc=5",
-      "published": "2026-12-28T16:21+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
       "id": "gn-3a27014fa2",
       "source": "뉴스",
       "title": "초경량·로컬 AI·수리 편의성 ‘삼박자’…비즈니스 AI PC ‘HP 엘리트북 8 G2iW 14’",
@@ -474,18 +1062,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HQ1pzbFZ3NFMwcEUwdWE5WVkzZm02QThOcmxZZTlWdHBXcHV2NnozeFFTS2dqYlRFVDNyLVV2TjBDd19LeDN4Z1B5Mmw5dWVybjFSLTJ3?oc=5",
       "published": "2026-12-28T16:20+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-0abffb593d",
-      "source": "뉴스",
-      "title": "정용진 “신세계, 주주 친화 기업으로”… AI·공간 혁신에 창업자 각오 다진 신년사",
-      "shop": "이코노미톡뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtOWlJZC10Q3lXT0pTSlAzcjU0YmEzbmo3ZnJNYThiUDZQaHZkLXVpZ1lzdTg2dzZQTXkyRF9YelhEN2hsNklBZ0FPXzJTc19UbFJrZV9MeWZmem40d2Y0OWNZOVhRRGlScjB0SC1R?oc=5",
-      "published": "2026-12-28T16:17+09:00",
       "collected": "2026-12-28T16:59+09:00"
     },
     {
@@ -573,18 +1149,6 @@
       "collected": "2026-12-28T16:59+09:00"
     },
     {
-      "id": "gn-f6e3f57f8b",
-      "source": "뉴스",
-      "title": "롯데백화점부터 이마트까지…유통·식품업계, ‘감원’ 칼바람 매섭다",
-      "shop": "인사이트코리아",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PaHVHcTJsSklDWm9hTFVfZ3VNR0gzTzA0WF9falFualMyX3BTd1F4S05jTUtMbnN5WnpuUkpFbFFrRDlIRGtMS0pwUHJTVERncmxwWnc3OGVJNHV2emZ6QlZnUDdiY2hZaF9UWS1WcDdVOWvSAXdBVV95cUxNa2I0TFY3cUlVNVU2UGNqcDA5emJ1aTdvdlduSnc1a05FSzJyOHBEbmhGekh3eUpndnByN3BpZWdiOFY0X2FjTmtuR1BMY1hlOWV6Ukg3UnJZaHN1Zm1sRTIyVU81UzhMVGhLZ1IzMEFXc2lzYnh4TQ?oc=5",
-      "published": "2026-12-28T15:41+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
       "id": "gn-8fad246311",
       "source": "뉴스",
       "title": "교도소 접견 때 변호사 노트북·휴대전화 반입 금지…헌재 “기본권 침해 아냐”",
@@ -609,30 +1173,6 @@
       "collected": "2026-12-28T16:59+09:00"
     },
     {
-      "id": "gn-4e63b8c166",
-      "source": "뉴스",
-      "title": "정용진 \"승계자 아닌 창업자 자세\"…이마트 배당 20%↑",
-      "shop": "뉴스톱",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SNlhnaWw0cHUxaHB4alZoMjg5VW1BZU51c1NNRkt4bFlSd0NfZjR4cUlKZ3VObFA1TEY5OUpqVWo1WHB0dlVxVnRIdmRxVHNzYjA4R3VzUEk4WHhBdXc?oc=5",
-      "published": "2026-12-28T15:21+09:00",
-      "collected": "2026-12-29T03:55+09:00"
-    },
-    {
-      "id": "gn-dc731b3d39",
-      "source": "뉴스",
-      "title": "실적 개선에도 '장기근속' 권고사직…이마트의 인력 셈법",
-      "shop": "중앙이코노미뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNlVpcjVETE5RalVxcmI4czEzbHJqSzFiZTFpeExzTkpRNDhqZFp1RG9LOVBYYXJsUzdsQmNqTkpkc29TZ0lDQVhYa2s3NXBQRGhkNGVucnZnZVRiVTBxN3ppejdBV3pSWGNISWtDOUc0QQ?oc=5",
-      "published": "2026-12-28T15:06+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
       "id": "gn-adc86cb98f",
       "source": "뉴스",
       "title": "변호인 접견 때 휴대폰·노트북 반입 막자 헌법소원...헌재 \"합헌\"",
@@ -654,18 +1194,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bk92ZjVqV1VBNnVneFNNbU1xYjJaRlR0bDNSb0pLQ3dNaTlCSW9vb3NESlh3NUFUZ21sUEJMYnZWOUNkOTF0bFpvcC1rc3pNenRmanZSR25SZXk4Mm5LYkhLaFBPNXV6T0RwaA?oc=5",
       "published": "2026-12-28T14:45+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-8a776c3da4",
-      "source": "뉴스",
-      "title": "쿠팡트래블, 내달 3일까지 여행상품 세일...롯데-이마트는 오프라인 할인 경쟁",
-      "shop": "오피니언뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5teVdjY2VrdUtYSHctbGNIYzc3RlE2RzZZUnR1ZkxYcHRROWZNWmN6emoxUXlYTGxtWFN0ME1zVHFRd2RSMnZRQmRXSExzRXR0cjJHbWlQYS1YcnVRX09jX0pBTlY2RW5aYnljNkN0WWc?oc=5",
-      "published": "2026-12-28T14:20+09:00",
       "collected": "2026-12-28T16:59+09:00"
     },
     {
@@ -753,138 +1281,6 @@
       "collected": "2026-12-28T16:59+09:00"
     },
     {
-      "id": "gn-efaf364678",
-      "source": "뉴스",
-      "title": "헌재 \"변호인 접견에 휴대전화·노트북 반입 금지 합헌\"",
-      "shop": "더팩트",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdG1ZRENxSm9LTzNmTXZqZXN0Y2ZPcndTYUdRSUhfR09JbE1uaVo2OVpoUVBza2JfdWFsUTRPNkcxLXhyV3MycmQ5ZDMyUzlaSlkxZkdB0gFQQVVfeXFMT3Z4Z3N5anBUR1lNcjd2OFB3MmY4Y1Fna0dUdDNCNk1JZW5hOHdzRTc3NWFGVXhjOThla3FIa1V0Zk1HUUtBV1Bod08zckVZOFU?oc=5",
-      "published": "2026-12-28T12:00+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-a28af9b06a",
-      "source": "뉴스",
-      "title": "수형자 접견에 전화·노트북 금지…헌재 \"변호인이라고 예외 없어\"",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTm1yaWI0VDJnallZVHRNZy0yVUpzRE1SMC1hc01rS1lVTV9iY3RzVHZpdURJeXdlY0R3RGgydDlZUEFWRXFEYm5JMFZDeTk1QUNWUGlfRlhPWjRVQnJmcdIBeEFVX3lxTE9vbzc0aUZDd1d0Vm1zaFBlVGRXSHk3dl83Wkk5cUFtcVpqa2JiMDBkd0wzSnRKU1pZUE8xUVYtdklQQW1qZGxYSzFjUENpTjJPNFU4SGwzVDV4NVVTcW1MTXBRVmRTVzRFeTF0R2M1RGhfQlptR0VSSQ?oc=5",
-      "published": "2026-12-28T12:00+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-7d79d1bfa4",
-      "source": "뉴스",
-      "title": "헌재 \"교도소 변호인 접견 때 휴대폰·노트북 반입 금지, 합헌\"",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZnFEYkNWOTF0MEFveU8xTFh2YlYwTUV1UXVyOUtUeVZRR2lLeUltQ191X0Z0aTBBaUIwZ0VRNkpKemNadWlGeWtDY0RyZ3ppYVdtcUd6Qk90ejlCN0ZfQWdINmRncXVKb2hV0gFwQVVfeXFMUENpUTNtVFEwM0ZxbnpkTVNhYURRbmF6RW1tM3VieUFmZTIxN0dFN2JRd1diU1FwaTJpQXBDb2J6X0F2RFNDd3E3bUVxbVlzWFdkV2cxVWlMNE5abTNqS2pzN1lOSk5VMFRWWEM5YkJBcw?oc=5",
-      "published": "2026-12-28T12:00+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-a97d59c0e4",
-      "source": "뉴스",
-      "title": "수감자 접견시 변호인 휴대전화·노트북 반입금지…헌재 \"합헌\"",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YVmNfaTFSYk5paDFqSW5KdndwZTdMcDBWZEpfOVJZcEV5Z1R0MzdTMkJmQm5lTkNiWEdvWmdmOEYzekFVWWpSREkxYWp1b0NDUVZ3cnZpOGhJbFXSAWBBVV95cUxNVDFoaWNjbTNjZE9CNkdpNnpXNjNvcy1GbldDRGRvM0FQYVB3bF9lbEIzTTRjMWktRWxRYzhPWWtlaHJGVVExbE83SnozYjlDMHBwVjJCSmNJYjNfZFBJdXg?oc=5",
-      "published": "2026-12-28T12:00+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-0f332dc060",
-      "source": "뉴스",
-      "title": "정용진 신세계그룹 회장 \"2027년은 주주 친화 기업으로 거듭나야\"",
-      "shop": "파이낸셜포스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pQ3hycWtNdmstSE02ZlVlR2x6LXJ3bFNjaTVlLVM3ZlNQSGg1MHNOSGJkVDB2SkxWT3ZaaFJKNGtpeFlOR01Idm5LbWVyNUV1QkVoQkRRbnp0OVpwR1BWX1J2RFE5bkF6VEthajdIS2tuaEp6?oc=5",
-      "published": "2026-12-28T11:54+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-2eef178b5b",
-      "source": "뉴스",
-      "title": "주주 친화·AI 재설계 내건 정용진 신년사···2월 이마트 실적이 가늠자",
-      "shop": "뉴스프리존",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ucVBiZlRYV3NjRTh3WWVKMTAxakFGZzl1X0pFZnRldnZuQ3pPTXAxUmRMWEQ4QzNhTXZTS2JyRFJFelluTFg2UDllRlZxcGxKUWtwR0NRbDREWmc0MXFiMUFybjlYY0xIZjRsRWJGckhoenfSAXdBVV95cUxQb1lwTnk1N3dqZzlrMFVRcnlQc0NWUHp0TDMzYndQVV9HWlpPTXI0cE9RQUc0dWE2OWVpWmZoWVM5M1Fncll5NmYwM09QaXl3YkVNVmlwV1pTTWtQZlYtc0l6a0tsYkZ4LUpVN0U2c2g0WHNrNmplOA?oc=5",
-      "published": "2026-12-28T11:48+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-424406a116",
-      "source": "뉴스",
-      "title": "내년 디스플레이시장 제자리걸음…반도체 호황의 역설",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40ZTRJd29vb0RCWVZZMm5XVzUwamt2bF9NeDZFck95Nk1XRzFhVDhOd2ZfelNGODRBVHg3YWlmbTlDSmZwdTBxN2ZOOFhDRWNqZTRxNUk3T2ZEYWvSAWBBVV95cUxPOEhlc05pV0pZZmRBOGpuRWcxZ3BIUUhzOXREakxqRGVtSUdOTnViMkZXQ2YzVTBIR1Yyc05TaDB0clprWUNuR2RaeTN3YlUyMzFTMnNETjBNQ0VsV01NaXg?oc=5",
-      "published": "2026-12-28T11:42+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-9049d329d0",
-      "source": "뉴스",
-      "title": "[신년사] 정용진 신세계그룹 회장 \"승계자 아닌 창업자로\"",
-      "shop": "자본시장뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aWdIUmdKWHM4RTRTR3pETXBEUm5yQXc2X3FOa0ZNQ2tuOTBuUERHcnRqTDA0RmYtZnpHdVcxZmx0WFNVbk04NG56VUxlRXo5Sks5aFA3QnptWENyc3hFR0lJWERPTmYt?oc=5",
-      "published": "2026-12-28T11:30+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-03a7023040",
-      "source": "뉴스",
-      "title": "정용진 \"승계자 아닌 창업자 자세로\"…이마트 대폭 손질 착수, 내부 긴장 고조",
-      "shop": "디지털데일리",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EVjdkZzdmR2VLRzE4aFJRLXBYTDMtaDZTMTZ6MEE4MUxyMkIxX2ZyMjVLU0ZFdWR5N0JmcUhpdF8tQldlVV9VbHdoVElXM3ZwanlSdjFWclFOZU05X3JJa2FB?oc=5",
-      "published": "2026-12-28T10:45+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-86559c1ab2",
-      "source": "뉴스",
-      "title": "\"고맙고 또 고맙다\"…정용진 신세계 회장, 백화점·이마트 성과에 화답",
-      "shop": "위키리크스한국",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JV0RuVkc0UFpES2JyTFJGMElvckk0M2pPTVhSdHhHd2ZORXNBN0tWSzRZeHRmTFVDWTEyZ21QR2FPTG9YQnpEOE5VSGJnSkpjc2hlVy1jWV85alZLcFdEUEcyVk1HcXJELS1LWW9ZRjU?oc=5",
-      "published": "2026-12-28T10:30+09:00",
-      "collected": "2026-12-28T16:59+09:00"
-    },
-    {
-      "id": "gn-dd33c3f987",
-      "source": "뉴스",
-      "title": "[디깅노트] 이마트·신세계, 비상금 '삼성생명'은 여전히 필요한가",
-      "shop": "Daum",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YQ0s0YWRnWHVZbGhDRGFMVndlSnFZRVd5VXlIMFZhSUw0eDVzYjltanMxUGN0bmMtTXdReUpJeFpSVjBrY3c?oc=5",
-      "published": "2026-12-28T10:13+09:00",
-      "collected": "2026-12-29T03:55+09:00"
-    },
-    {
       "id": "pp-e81e9f477e",
       "source": "뽐뿌",
       "title": "[지마켓] (4+2 구성) 뷰.카 VU.CA 구취케어 치약. 9980원 무배",
@@ -921,18 +1317,6 @@
       "collected": "2026-12-28T09:57+09:00"
     },
     {
-      "id": "gn-f843c80a4c",
-      "source": "뉴스",
-      "title": "[Weekly 편의점] CU·GS25·세븐일레븐·이마트24",
-      "shop": "오늘경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ub1gwUTIwTTRvbjlGNjkwMmZqNU1PVUdaZjRCRDFBRE9MbTExeVZkNnlRY1pZblhzMjFuZ3BaalpRaXpiU2xrMjJaMUI5Qzg4dlV1Yml5OWVBS1JCNTJZUndPcVhYTU40ZDE1RmVOMUxPckU?oc=5",
-      "published": "2026-12-28T09:35+09:00",
-      "collected": "2026-12-28T09:57+09:00"
-    },
-    {
       "id": "pp-7e3cebf7fe",
       "source": "뽐뿌",
       "title": "[오늘의집]PTC 온풍기 가정용 저전력 전기히터 외 (42,330원/무료)",
@@ -954,18 +1338,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759215",
       "published": "2026-12-28T09:28+09:00",
-      "collected": "2026-12-28T09:57+09:00"
-    },
-    {
-      "id": "gn-b718c01fcf",
-      "source": "뉴스",
-      "title": "이마트 첫 5조 찍었는데…정용진이 ‘억울하다면’ 꺼낸 이유",
-      "shop": "세계일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16VVpteF95QlpGRnlvVW1EWEdfMDJxRWk3Mk1DNUZsTG9BNTYzWW5GWGJpV24zcmFZUENGYlpIOU9FdXRZbThqbzdqOWlxV1lDQlRZZ1Rlb3NBWHJNMUNDWlhUdlJ1T3pjWmI4?oc=5",
-      "published": "2026-12-28T09:23+09:00",
       "collected": "2026-12-28T09:57+09:00"
     },
     {
@@ -1027,18 +1399,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzhyMHczSFlKMkFVaW53VldoRGtET3ltMV9Ydk5jY3VHeF9mVEdnSXhERkw2ZFBpZ2UxRnBHcE5GWjg5TDZlSWhQT1dfMDVMLVZ5eG1fbGoyNE9aS2hoeVNkUEFnamVocnh0TUlPMERDR2tCbjluUG1CQzdOZjduQXUxX002dVhrX0xub3RR?oc=5",
       "published": "2026-12-28T08:25+09:00",
       "collected": "2026-12-28T09:57+09:00"
-    },
-    {
-      "id": "gn-e2b440223d",
-      "source": "뉴스",
-      "title": "“멀리 안 가도 돼”...SSM 출격한 ‘이마트판 다이소’",
-      "shop": "서울경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1Umpyem95Y2l4WDNuU1ZJaW1pcEFRcG5TRmNIc2NVQ25ySDVGSDhMOEtJNkN2RS1mWWl1V3hVS1ZoV2JESkJERmFnMno4Uno4MlHSAVNBVV95cUxPME85eWtvV0ZvYlRUZVFKWTFmLUJZX2pWY2ttZGs5TkVNS29PWGFwTFNLWWdla2NVdVVpeGxNZEJBdTEyX2RlYlJRQzE5NXRvZ0d2Yw?oc=5",
-      "published": "2026-12-28T06:00+09:00",
-      "collected": "2026-12-28T16:59+09:00"
     },
     {
       "id": "pp-386d838553",
@@ -1233,18 +1593,6 @@
       "collected": "2026-12-28T01:36+09:00"
     },
     {
-      "id": "gn-0a8f5aebe4",
-      "source": "뉴스",
-      "title": "[포토뉴스] 한파엔 홈파티 어때요",
-      "shop": "부산일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nSWFBWjhDRlk4VlRGNkd0TE1KMWhyNF9oWWc4eXE4M0pPaVVIeGplSnNLY0VtVDlOcDVvWTBuZk9xTmEtS1FnYmllaWh2Q1ZzLXRfbTQ2UVJ0NjRkLUVGRGtfZElVSTNCbkUwcGdnSWhZUloy?oc=5",
-      "published": "2026-12-27T18:16+09:00",
-      "collected": "2026-12-28T01:36+09:00"
-    },
-    {
       "id": "pp-a54fd30c52",
       "source": "뽐뿌",
       "title": "[공식홈페이지] 지오다노 겨울용 추리닝바지 (14,800원/무료)",
@@ -1422,42 +1770,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759144",
       "published": "2026-12-27T17:10+09:00",
-      "collected": "2026-12-27T18:24+09:00"
-    },
-    {
-      "id": "gn-648651e172",
-      "source": "뉴스",
-      "title": "\"33년 고객 사랑에 반값으로\" 이마트, 창립기념 할인행사",
-      "shop": "경북도민일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lMGVnSWUxLXFfLW83b1BSX0ZnV2JUMkZubWVtOWRiT0M4dnVvWXpGQ29MU0dsdFdqMkNPVDNkaFZGYWxnRm9sZVhNQ2pLbDZNTlJuaTJDZGVvdDRvdUc3LVRLeHhTUVlZUnc?oc=5",
-      "published": "2026-12-27T15:22+09:00",
-      "collected": "2026-12-27T18:24+09:00"
-    },
-    {
-      "id": "gn-3871fb5cf2",
-      "source": "뉴스",
-      "title": "창고형 할인점에 엇갈린 승부수…이마트 '확장'·롯데마트 '내실'",
-      "shop": "데일리한국",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZQVY3REZhOFlycEVMcXAtNi1hX2RwZTVuNlhHNlNBYng4RWtLdmRYcFZUQzNKNVhUakF1WmJVZmhFLVh1NkM1V1ZLQnZ5OTh5ZkxRMUk3ai1MUWZIVXVoSnFHQ1drV01sQ3dTUHNpa9IBc0FVX3lxTE8yMmc2YmVibzU0SzJjaVBSclk3ck50ZW5XNlRsUjRMc3gyYzBhZVQ1dEd1N3dkYk9BQTRTVkRFOGQxQk5tSW9kZFFUeUYwcFltQ3RjSndRSGFIV1Z0dUZGeHFybzJkRkVDcHRHcTdDRWdXQnc?oc=5",
-      "published": "2026-12-27T15:00+09:00",
-      "collected": "2026-12-28T09:57+09:00"
-    },
-    {
-      "id": "gn-8154ec5523",
-      "source": "뉴스",
-      "title": "[단독] ‘이마트판 다이소’ 집 앞까지…와우샵, 이마트에브리데이에 입점",
-      "shop": "서울경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vX3BIYjluN1NTZ0RCN1ZCbEFVQzRORFhIRnZIWGtRTXlMWlFWbE5zUFhiSmZhVUljcmhEejR2SWRBWWVnMDE3V1psTmJvLWsxd0HSAVNBVV95cUxPU0NITlN3YURCbDdIQ01mc0Jhd0pUYkRwT2RKNVB0Yk1xMzR4a3pucmxhQjZ0c3NXX3lkcXhjNTBKM1FZaDFwZVRQaTBWWlMzMUpITQ?oc=5",
-      "published": "2026-12-27T13:14+09:00",
       "collected": "2026-12-27T18:24+09:00"
     },
     {
@@ -1639,30 +1951,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759092",
       "published": "2026-12-27T10:00+09:00",
       "collected": "2026-12-27T11:29+09:00"
-    },
-    {
-      "id": "gn-87c1b8bf43",
-      "source": "뉴스",
-      "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(27일) 문 여나",
-      "shop": "싱글리스트",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scVhGR0kyenhPa2U0dVpHMDkzQXV1SXYtSjRQQWRTdFBmelRRWkhqSzFaSDdleF9EemRWZm1OU2JLQ0VnaWk0dVRFblNpZ1V4SndZby1MVFNrYW9EVnNGQ1JhaTRVZw?oc=5",
-      "published": "2026-12-27T07:02+09:00",
-      "collected": "2026-12-27T07:52+09:00"
-    },
-    {
-      "id": "gn-ba1a98b5fa",
-      "source": "뉴스",
-      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 27일(일) 대형마트 영업하나?",
-      "shop": "한국강사신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1POHdXcmx3elNHZVhYY29QVTRQdnJBTEFlbUV3VHYyd09YblZ0S3FESkdlSDFpaENqbnUyR0w2R2pZSjNka1c0cVUybTh1clR2U0FrT1I0cUl3S0pNdUJGVmVmSXloLWw3cFdFc1o3eVc?oc=5",
-      "published": "2026-12-27T06:00+09:00",
-      "collected": "2026-12-27T07:52+09:00"
     },
     {
       "id": "gn-58fe3cb3f5",
@@ -1869,18 +2157,6 @@
       "collected": "2026-12-27T04:08+09:00"
     },
     {
-      "id": "gn-ae778aa25a",
-      "source": "뉴스",
-      "title": "대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는날'",
-      "shop": "bnt뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzNXltQkVKcjIzdk1yN1J1Wm4xY1VLcW15YjBvd0ZiVS1Zc1dBNW1aN2lGbmp0RjlndVZvZWEyaHpDQV9scjRxa1ZvcFFlcEdWWG1vdUhDS1M1bUhseXJJTlZlSDA?oc=5",
-      "published": "2026-12-27T00:01+09:00",
-      "collected": "2026-12-27T07:52+09:00"
-    },
-    {
       "id": "pp-30427a7191",
       "source": "뽐뿌",
       "title": "[PS스토어] 파이널 판타지 7 리버스 PS5 스탠다드 85% 할인 (9,420원)",
@@ -2034,18 +2310,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759044",
       "published": "2026-12-26T20:54+09:00",
-      "collected": "2026-12-26T23:39+09:00"
-    },
-    {
-      "id": "gn-5e03800967",
-      "source": "뉴스",
-      "title": "이마트, 동서울터미널과 센터필드에 1조원대 투자하는 이유",
-      "shop": "한국AI부동산신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40MkNKaldzWDl5dllFcTBBNmFkS3ItQ3lRNTlLRUlJeVI3VG4xZ3R0blVheGJwMG0yYUR4eVVyc2dsdl9sWVp2OHJ2X3Q?oc=5",
-      "published": "2026-12-26T20:50+09:00",
       "collected": "2026-12-26T23:39+09:00"
     },
     {
@@ -2325,18 +2589,6 @@
       "collected": "2026-12-26T10:44+09:00"
     },
     {
-      "id": "gn-c68bbb5efc",
-      "source": "뉴스",
-      "title": "[주말 장보기] 연말 홈파티 준비는 이마트·롯데마트…한우·삼겹살 최대 40% 할인",
-      "shop": "키즈맘",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiYmFBUFctNXU2UnJTOG12X2xtUGZJbUpCb25WY3FrQXV2TTlpMzB2UzRiWGdrdEdpcWc4dlVnd3V1ZHh2RUE5M1hmaTRoNDF6cThGXzFBU3RTTWw1QTZOT2UycGh0U052?oc=5",
-      "published": "2026-12-26T09:19+09:00",
-      "collected": "2026-12-26T10:44+09:00"
-    },
-    {
       "id": "pp-4a9d210bde",
       "source": "뽐뿌",
       "title": "[지마켓] 피치업 아르기닌 6000 단백질 에너지 젤리 1+1 (17,550원/무료)",
@@ -2589,18 +2841,6 @@
       "collected": "2026-12-26T01:29+09:00"
     },
     {
-      "id": "gn-ec3cd9886e",
-      "source": "뉴스",
-      "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '홈파티 할인전'",
-      "shop": "bnt뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TOE01S2hTZ0VlaVJ4T2Z0UTN5d2ZLbGZOcnoyc1g5aDBOY25kYVFSaGN4ZjdaVXlzNUdQX0FCSEMyTlFTZEpvcVpwUzVzT2VnWlQzb0hVVi05dThEVnhCMWNzMHM?oc=5",
-      "published": "2026-12-26T00:01+09:00",
-      "collected": "2026-12-26T01:29+09:00"
-    },
-    {
       "id": "pp-6c0b8c2fb2",
       "source": "뽐뿌",
       "title": "[카카오] 통영 어리굴젓 400g (11,900원/무배)",
@@ -2634,18 +2874,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758906",
       "published": "2026-12-25T17:26+09:00",
-      "collected": "2026-12-25T17:55+09:00"
-    },
-    {
-      "id": "gn-7531e5fe26",
-      "source": "뉴스",
-      "title": "수입육 매출 31.7% 늘었다···이마트, 연말 홈파티 장보기 수요 공략",
-      "shop": "폴리뉴스 Polinews",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qY1lwMk5jNlNsWFZudGpib3AydkQwR1lPdzJvd1BjYnlocXhKZHFpNk9maGtONmM1YjNMTE1yb0VDTUpEbnFGVHA2Z2hmeXB2ZGFvN0l4ZlZLeWlhVzMwY1g2cmZuS0h0RzZ5NTFR?oc=5",
-      "published": "2026-12-25T17:18+09:00",
       "collected": "2026-12-25T17:55+09:00"
     },
     {
@@ -2793,18 +3021,6 @@
       "collected": "2026-12-25T17:55+09:00"
     },
     {
-      "id": "gn-fcb5a7efe4",
-      "source": "뉴스",
-      "title": "이마트, 장기근속 직원 권고사직…기본급 40개월분 지급",
-      "shop": "서울경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFY3dTT3l5c0NrT2VkY0Ixbmpkczd6V2ZjVC1CcDNYV21QQVRNQ1Q0QmZaZmZEam1yMVNFZGRsRjhBbG9aTjFSTlRlQVViYVdqaFHSAVNBVV95cUxNbjZxV0FCbW9OV05FRE5mWUJFa1VNbDZ6cWRSVEtfV25BQ3dJbWdhenRyZnhjaG5qemVFdFJZczE2MUlYVjgzczFUVGNvcXRBY1dGTQ?oc=5",
-      "published": "2026-12-25T11:00+09:00",
-      "collected": "2026-12-26T01:29+09:00"
-    },
-    {
       "id": "pp-4ac1b4808b",
       "source": "뽐뿌",
       "title": "[지그재그] 조말론 블랙베리 앤 베이 코롱 100ml (카드124,900원/무료)",
@@ -2827,18 +3043,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758859",
       "published": "2026-12-25T10:36+09:00",
       "collected": "2026-12-25T10:56+09:00"
-    },
-    {
-      "id": "gn-3a304e0b84",
-      "source": "뉴스",
-      "title": "[대형마트 휴무일] 롯데마트, 이마트, 홈플러스, 코스트코 휴무일",
-      "shop": "더쎈뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50aEdEWjQ1aWwwaTVDZVlVZlpibEo2cHo0a3FfSGF1ejBEUW5LN0hHREJHY3VhN0ZnT1VabHRpbi1oUE1ZbnRkc3VneEJ1X0RGNUM0cGhURDh3T1pJcDNzcFAta25raEpv?oc=5",
-      "published": "2026-12-25T10:28+09:00",
-      "collected": "2026-12-25T17:55+09:00"
     },
     {
       "id": "pp-02543f8043",
@@ -2911,18 +3115,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758853",
       "published": "2026-12-25T10:03+09:00",
       "collected": "2026-12-25T10:56+09:00"
-    },
-    {
-      "id": "gn-a70a31804d",
-      "source": "뉴스",
-      "title": "[기자수첩] 닫히는 지갑…이마트의 내수 베팅 통할까",
-      "shop": "미래경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSmpFcjZHNFVReXc2b1Nad1NFdW5rWlBjc09vbUJRUHFvenNNQ1lmZjdYYm9mb3U0MVF6WTltZUtodWtCbE5yMFRzWHpBcU1FUjFyS0ZOcGhwaHFIWGwtNmR4UlpJVS1ndGN2eg?oc=5",
-      "published": "2026-12-25T10:00+09:00",
-      "collected": "2026-12-26T01:29+09:00"
     },
     {
       "id": "pp-f7121823f5",
@@ -4221,114 +4413,6 @@
       "collected": "2026-12-22T19:02+09:00"
     },
     {
-      "id": "pp-8411524e34",
-      "source": "뽐뿌",
-      "title": "[롯데온] 홍천 비발디파크 26/27시즌 리프트&렌탈&스노위&오션월드 (29,470원/무료)",
-      "shop": "롯데온",
-      "price": "29,470원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758295",
-      "published": "2026-12-22T18:27+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-865bc090d3",
-      "source": "뽐뿌",
-      "title": "[네이버] 인스타360 Luna Ultra 스텔라 화이트, 크리에이터 번들 (1,190,000원/무료)",
-      "shop": "네이버",
-      "price": "1,190,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758294",
-      "published": "2026-12-22T18:26+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-ecea4b839c",
-      "source": "뽐뿌",
-      "title": "[11번가] 위즐 아몬드 쿠키 660ml, 3개 (11,970원/무료)",
-      "shop": "11번가",
-      "price": "11,970원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758293",
-      "published": "2026-12-22T18:23+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-ae72bb14b4",
-      "source": "뽐뿌",
-      "title": "[공홈] 지오다노 기모 카고 데님 팬츠 (27,400원/무배)",
-      "shop": "공홈",
-      "price": "27,400원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758292",
-      "published": "2026-12-22T18:23+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-f18c0d51e6",
-      "source": "뽐뿌",
-      "title": "[쿠팡] 풋패드 각질제거 케어보습 힐링양말 (4,600원/무료)",
-      "shop": "쿠팡",
-      "price": "4,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758291",
-      "published": "2026-12-22T18:16+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-a003fada10",
-      "source": "뽐뿌",
-      "title": "[쿠팡] 오리코 3포트 3in1 5Gbps 인터넷 RJ45 멀티허브 (9,600원/무료)",
-      "shop": "쿠팡",
-      "price": "9,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758289",
-      "published": "2026-12-22T18:11+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-b7eb473cac",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 롯데 인기 콘+샌드+바 24~32개 세트 골라담기 (20,570원/무료)",
-      "shop": "오늘의집",
-      "price": "20,570원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758288",
-      "published": "2026-12-22T18:09+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-ad273d257c",
-      "source": "뽐뿌",
-      "title": "[카카오]아우라 초고농축 섬유유연제 5.7L(15,100원/무배)",
-      "shop": "카카오",
-      "price": "15,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758287",
-      "published": "2026-12-22T18:08+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-30fd5cb01e",
-      "source": "뽐뿌",
-      "title": "[네이버] 26년 햅쌀 밥맛좋은 새청무(특등급) 10kg (27,570원/무료)",
-      "shop": "네이버",
-      "price": "27,570원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758286",
-      "published": "2026-12-22T18:07+09:00",
-      "collected": "2026-12-22T19:02+09:00"
-    },
-    {
       "id": "gn-481aab5e29",
       "source": "뉴스",
       "title": "쿠우쿠우 블루레일, 연말 럭키박스 이벤트…애플워치·다이슨 경품 증정",
@@ -4339,78 +4423,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MmFqbVdBMXV0RU9KTG9HbEJwcl91ak5MZXdUaFpYVjBJV2FHRllxMUppWjFmcFdKTHZDaXRSNC1ZLXkwTGhHcHFWWWpDRHdKLVRxVkxpZU5vbjRJUktmelp0S21xeG03a19Bb0ptSHI?oc=5",
       "published": "2026-12-22T13:10+09:00",
       "collected": "2026-12-22T19:02+09:00"
-    },
-    {
-      "id": "pp-99f6a19b38",
-      "source": "뽐뿌",
-      "title": "에픽게임즈 무료게임.Demonic Mahjong",
-      "shop": "",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758180",
-      "published": "2026-12-22T11:55+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "pp-c18fb460f4",
-      "source": "뽐뿌",
-      "title": "[11번가] 닥터페퍼제로 350ml 24캔 (T멤버십 적용가 11,410원/무료)",
-      "shop": "11번가",
-      "price": "T멤버십 적용가 11,410원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758179",
-      "published": "2026-12-22T11:54+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "pp-ab0c54dadc",
-      "source": "뽐뿌",
-      "title": "[네이버] 삼양1963 131g, 16입+우지면기 증정(22,140원/무료배송)",
-      "shop": "네이버",
-      "price": "22,140원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758178",
-      "published": "2026-12-22T11:53+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "pp-bece3c05d2",
-      "source": "뽐뿌",
-      "title": "[남도장터] 화순 산지직송 생표고버섯 동고 하품 1kg (5,750원/무료)",
-      "shop": "남도장터",
-      "price": "5,750원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758177",
-      "published": "2026-12-22T11:44+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "pp-94e5917a6c",
-      "source": "뽐뿌",
-      "title": "[롯데온] 국내산 세척사과 5kg 한입소과 가정용 특품 (11,250원/무료)",
-      "shop": "롯데온",
-      "price": "11,250원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758176",
-      "published": "2026-12-22T11:43+09:00",
-      "collected": "2026-12-22T11:56+09:00"
-    },
-    {
-      "id": "pp-ebcb7b00a6",
-      "source": "뽐뿌",
-      "title": "[지마켓] 북메카 겨울방학 준비 영어원서 특가전 마인크래프트 2001 스티커 (9,900원~/무료)",
-      "shop": "지마켓",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758175",
-      "published": "2026-12-22T11:32+09:00",
-      "collected": "2026-12-22T11:56+09:00"
     },
     {
       "id": "gn-f5c87e28ad",
@@ -4674,18 +4686,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0SEpjUHhoc3R5UmRfUTdVVmt0ZUdXQ0RiUG14Rkg0SWJrZGcwY054YXJPUFJOcE5KVFBycUVMLXVOU01XUXhUY3h2akxaQ2V3VkcycUhQWmdLNDUzUEF5a19XVVRncG5DRGJr?oc=5",
       "published": "2026-12-08T11:18+09:00",
-      "collected": "2026-12-08T12:03+09:00"
-    },
-    {
-      "id": "gn-bce859fa7e",
-      "source": "뉴스",
-      "title": "경기특사경, 성인용품점 불법 발기부전치료제 판매 20곳 적발",
-      "shop": "프레시안",
-      "price": "",
-      "category": "다이슨",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdHZJdlVubHVWbEZwQlNZaFJCejJpc3FHVkZqUkN5azZLY2F1RWlzRVR2UWM3S2pQa3hUVUdxaEFQSjdlVG9LVmhCT3kwbXdVeC00RnFzd0IzRl9yMDFEVHk4eGNUSmtqajR3?oc=5",
-      "published": "2026-12-08T09:32+09:00",
       "collected": "2026-12-08T12:03+09:00"
     }
   ]
