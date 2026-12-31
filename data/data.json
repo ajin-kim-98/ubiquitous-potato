@@ -1,13 +1,246 @@
 {
-  "updated": "2026-12-31T15:05+09:00",
+  "updated": "2026-12-31T23:24+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-41865baf97",
+      "source": "뉴스",
+      "title": "메인보드부터 UMPC까지 직접 시연…MSI, 1월 ‘엠익데’ 개최",
+      "shop": "CNET Korea",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eEF0ZDZvcVRpWVVMMWJLM3pxYjMtRXgzSDdtYmxfRXhEZDd2cDFSMWxSVzl5NFF1R3JlS0tFckRqTDdfWUZLUG9BaHpia2JsZTdDM2FCTEM0dw?oc=5",
+      "published": "2026-12-31T21:32+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-13ab14c935",
+      "source": "뉴스",
+      "title": "로지텍, 전국 이마트 매장서 ‘PRO X SUPERLIGHT 2 SE’ 럭키박스 출시",
+      "shop": "CNET Korea",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lNm9QZklnUHNMZ196eDAwUzBVX2c1SGRrOHdMX3ZhMk8tczIwS195UmozUnFSSXFFRUU4MV9ZU1FpLXozaDZEWjFPOFdoaE1NeUhrZlJ1WQ?oc=5",
+      "published": "2026-12-31T21:25+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-fbe7258342",
+      "source": "뉴스",
+      "title": "“건강을 선물하는 시대” 이마트 자연주의, 설 선물 선택지 넓힌다",
+      "shop": "신세계그룹 뉴스룸",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1NoeEo3M3NScWNjeXU2clBoUzFuQ1ZIeTRuNmVNcVdNeVdzUmtfalNNUS1LTWZXcWZrRkxlTjRWU2tFaHlocXYzRUV5eUNVOTdVZGxXbFZiWmZzWEJBUm9jbU05UVBvWVBsUlc5UUUyY0tsVEJTdTJ1LTFFelczaDY0M0c4VGFObktsUF9TUHdWQmh6VUZveXM2UjBobldt?oc=5",
+      "published": "2026-12-31T19:35+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-bce0bd796e",
+      "source": "뉴스",
+      "title": "“방어회·한우 등심 등 신선 먹거리부터 겨울철 인기 간식까지 최대 50% 할인” 이마트, 한층 진화한 2027년 첫 ‘고래잇 페스타’ 포문",
+      "shop": "신세계그룹 뉴스룸",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFkRmd1aE5iWkoybzdVZEJKVklGazlEWEJoRThPWFRsMUMyMm9EUWlrNXBNZ3pWelIyLWJMakgxR25IWWJHN1kyaU5hX25TMmlIWHUybnVRM3NkUEdMN1hRZDM3ckxibnJOYkxOVXBhSmF5X2ItX3RjdEFvaHZMa2RGcTNXMGxyUkJ5T3Y2ZXRfLTRvQTIw?oc=5",
+      "published": "2026-12-31T19:32+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-6dcd511f6a",
+      "source": "뉴스",
+      "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
+      "shop": "연합뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55czNHSGFwQ1daTlluU2psVnd5QzVqX045VC10UEdtLXZzYzZfWWUxbTAxald5NXhsYnlZLUJXQVVBb3FfVFFUSTU1R3pEbHI4YkwxN3hfdm54R2vSAWBBVV95cUxPT0ZZNGZGM1ZZY19sM1RQMXhwZ0VaT0dPemEtclA0TjhmcWJIT0lKMm4tOThlWGxLMmFxSTdvcUlpRllvYTZObDhpSnY5aGFmYmZXUXNLVk5SbXVNTmI0cFk?oc=5",
+      "published": "2026-12-31T18:31+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-0f96a61d01",
+      "source": "뉴스",
+      "title": "딱 4일만 '반값' 파격 할인…이마트서 못 챙기면 손해보는 '할인 상품'",
+      "shop": "위키트리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMTBYQ0s0QnN6bmdoSXNEZC1SMGxsUGV2eFJVMXRuYVdIekdUbkpocElMcGZRc2dPa0JsQnZSU0dNUHBFSjZ1MEFfalFlMUJnVy1tOEhR?oc=5",
+      "published": "2026-12-31T18:18+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-a2d44514c1",
+      "source": "뉴스",
+      "title": "[연말결산 / 10대 그룹⑩] 정용진·정유경의 신세계, 백화점 웃고 스타벅스 울었다",
+      "shop": "자본시장뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZ2cwcDZzTjEzVjNSR0RJY05jRUhJWEROTEF3QVRWdFN1b0ItSTVDLVdHQlpxaFJWdUdTdE1nOGZLZFMyOTQzOW9KT3RuTndKLU92NmVJUEljalJUNmRrcWpGdW1oYVJ0?oc=5",
+      "published": "2026-12-31T18:00+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-64836cfad4",
+      "source": "뉴스",
+      "title": "ASUS TUF 게이밍 노트북 사면 정품 백팩…에스라이즈, 11번가 새해 십일절 참여",
+      "shop": "뉴스탭",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QU1rMDVidnF2VmVEU3RMMFZNekNtQ3lsQW1NR0dfZ2FOd1QyMGgybzlLX2JrajBvMktsRTBGMVRRbUNDTHFqUG1LeHhpVkc5cHV4bFpTMEJiZUNLdG1uWmtSN3lnQl9GbFNBcQ?oc=5",
+      "published": "2026-12-31T17:51+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-5f9b188b97",
+      "source": "뉴스",
+      "title": "이마트, 동네 슈퍼까지 ‘와우샵’…유통망 앞세워 다이소 추격",
+      "shop": "서울경제TV",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96OHFiUGRjelUwbkdmZzdmamt6Nkt2NE1TV0p3SEdEdDV3RlVQbnJ2NjJSSjZYU3pxc1JyQ0VMNXZzUjVVd0RiOE5EdzZNSC1HdXptY1J0S0hjQ1d0dHdYQnpVNkQ?oc=5",
+      "published": "2026-12-31T17:48+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-b5e7b21032",
+      "source": "뉴스",
+      "title": "컴퓨터 시장, AI 메모리와 초경량 노트북으로 재편",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LOGxCQU0xc3NVaVJnazZ5NkN0aTRza2tWal8zTjZZNE1yRFFxMzJyaVd4OG10MWVJekZMeXpSOVA2djBGNDZENU9pQQ?oc=5",
+      "published": "2026-12-31T16:49+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-8ec1bc9309",
+      "source": "뉴스",
+      "title": "새해 스마트폰·노트북 가격 또 오른다…끝나지 않는 '칩플레이션'",
+      "shop": "매일경제 마켓",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KR1gwT1dKc3lINlNuOXZRSWJOZWFZaFNwTms2NjcxM3dza01qRE1qRVNkQUVPcWw2THpVOThxRHI4b0NZM1VJNGJnUmhKZkVfTkE?oc=5",
+      "published": "2026-12-31T16:38+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-2c97fa0122",
+      "source": "뉴스",
+      "title": "MSI, 붉은 양의 해 맞아 신제품 체험 소통 행사 ‘MSI 익스피리언스 데이’ 참가자 모집",
+      "shop": "케이벤치",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFbUZHd00zcDQ0UVRMR0lzczhsV041cDNiZUJCN19QME8yYVhXQ3hpTlNlaDNlZThqeHUyT3hnS0c4a1VVRTFDag?oc=5",
+      "published": "2026-12-31T16:22+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-66a96c17b9",
+      "source": "뉴스",
+      "title": "[2026 재계 결산⑩] 신세계, 백화점 강남점 4조 시대…이마트 오프라인 경쟁력 강화",
+      "shop": "더트래커",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ReHB0Wm1CTzJNSVFvMkJJb0U3WFY2WUFDaUswSGZNUVRDcFFPWDVxdW53SE1EOVYwRW5Pc3lzZVFiNS1mMDlPY2hmeWctUWY2OTBkYmpUaHM?oc=5",
+      "published": "2026-12-31T16:00+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-08bae71459",
+      "source": "뉴스",
+      "title": "로지텍 G, 전국 이마트 매장서 ‘PRO X SUPERLIGHT 2 SE 럭키박스 프로모션’ 진행",
+      "shop": "고카넷",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FOFVYSWdjcDdhcWdWbFRwUG1uUHAtbnNGQ2w5RjVZMDQwNGNlMWFqU2pBQUIwWTR1MFJkcnJFbHFNWkRva3Axc2Y4LXhkaUlQUnU0S3ljUWxSeU0?oc=5",
+      "published": "2026-12-31T16:00+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-6832625da7",
+      "source": "뉴스",
+      "title": "[노트북 너머] 여수산단의 멈춘 시계... 한화솔루션 여수 공장 또 '자가 측정' 위반",
+      "shop": "이투데이",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQ21UelNhMlFJWE51V2ZyNmJBT1FBbnB0aHpGVXRxSWhyb19lTF8xX0JMT3ZjdXJIRnh6RmMtYTF0S3JEODdqdzAzUjZJaXltdmEtNQ?oc=5",
+      "published": "2026-12-31T15:26+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-37614e90a4",
+      "source": "뉴스",
+      "title": "LG ‘그램 프로’ 초경량 승부수...17형에 RTX 5060 넣고 1570g",
+      "shop": "ABC뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMYW9HSFJpc19neTVOOFJFX1VFdjU1VXZ0aWpGRGJEOXAwTzU1elNILWVFenU4WVNvR01JMGpQVFdvRkh6a2sxdUlJX25iSlVMRi1UQ1N6dXNJWjBYd3drUnJaZ9IBZ0FVX3lxTE1mM3lQa1RmLWpWQTVRdFRjcV90QllGTkY0cXRvUG5OWEZoci1CX0trcEdHUWdGTHNTYjNoRVpReGI1TkJITlBFMnVrMDY1aW4zcWNlZDRjcG9CNXAyVlh3SW1OSTlkYU0?oc=5",
+      "published": "2026-12-31T15:23+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-8e004d27b2",
+      "source": "뉴스",
+      "title": "'명절 선물에도 웰니스 열풍'…이마트, 자연주의 선물세트 확대",
+      "shop": "CNB뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXNHd6R21WTUNkTHNFbXFsN2FzaHk5Nm5QVGx0bWp3aV9fQk13azUzQjdDcXdyTXNXaXZpTUxyb0dGTUdCTEZKdjBZN2ZhbUtqTzYyWjIyWmNjWUtpUDNJeURkQnFqenZGTjRZ?oc=5",
+      "published": "2026-12-31T15:18+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-90bab2a812",
+      "source": "뉴스",
+      "title": "익산소방서, 연말연시 대비 이마트 익산점 화재안전 현장지도",
+      "shop": "익산시민뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKV1FnZUpqaV8yU2tvQmd0M3hsVFJUZEJUbEFSUE9KQ1kzZ00xUjlMNWhtN201OXIyeXJnek1hWGo5VVZCUWJ2UkJzNk9HZjM4a1VJdGJ6UW9XNEdta2tDNzV6eFNWMXhsd2xz?oc=5",
+      "published": "2026-12-31T15:15+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-030ea0f749",
+      "source": "뉴스",
+      "title": "이마트, 설 선물세트에 웰니스 트렌드 반영…자연주의 라인업 강화",
+      "shop": "BBS불교방송",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeDlCOTdSVDJtSjBJdmF4WFFIdE5oeHdzVDRJbWZZa2NZaVdNdjM4SGRqRkhrdUV2ZDNpT21MV2kwTGRnbWZnZnN0b2dFS2pXcEd5V1N3aUU3am1qNzhzTHM1bzFuVm44TThz?oc=5",
+      "published": "2026-12-31T15:08+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
     {
       "id": "pp-aaedb5183f",
       "source": "뽐뿌",
@@ -69,6 +302,18 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
+      "id": "gn-70c52409bf",
+      "source": "뉴스",
+      "title": "GS25 새해 국제택배 운임 인상…이마트24 서비스 종료",
+      "shop": "동행일보",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKSHBOZVhVMjRzUERqOFR5eWJiYWlyMDRkQ1A3bTlRRldiTE40N3lkV3A0UTliT2xjTDdNaFJxTFpHNEVZVlZiTWtBdVJJWm9aQW8zZWQyUGJYUmpqbFVURWFhSG8zU1Rm?oc=5",
+      "published": "2026-12-31T14:11+09:00",
+      "collected": "2026-12-31T15:05+09:00"
+    },
+    {
       "id": "pp-161500ba45",
       "source": "뽐뿌",
       "title": "[지마켓]센소다인 오리지날 플러스+후레쉬 플러스+멀티케어 EX (11,400원/무료)",
@@ -81,16 +326,16 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
-      "id": "gn-70c52409bf",
+      "id": "gn-74f8c0cb6f",
       "source": "뉴스",
-      "title": "GS25 새해 국제택배 운임 인상…이마트24 서비스 종료",
-      "shop": "동행일보",
+      "title": "ASUS, 구형 노트북 239개 모델 사용 중단 권고…심각한 보안 취약점 발견",
+      "shop": "케이벤치",
       "price": "",
-      "category": "이마트",
+      "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKSHBOZVhVMjRzUERqOFR5eWJiYWlyMDRkQ1A3bTlRRldiTE40N3lkV3A0UTliT2xjTDdNaFJxTFpHNEVZVlZiTWtBdVJJWm9aQW8zZWQyUGJYUmpqbFVURWFhSG8zU1Rm?oc=5",
-      "published": "2026-12-31T14:11+09:00",
-      "collected": "2026-12-31T15:05+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84bUdPWVN1YzFkZFNLNnduR0pnQ0hIN25XSHNobHowUXdOdnc4Y0RJeUFFQ003N1RQbG16bng0NHY1MXk1aTNyTA?oc=5",
+      "published": "2026-12-31T14:01+09:00",
+      "collected": "2026-12-31T23:24+09:00"
     },
     {
       "id": "pp-3c9ed8f48b",
@@ -105,6 +350,18 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
+      "id": "gn-8b09b7a33c",
+      "source": "뉴스",
+      "title": "태영코스메틱, 이마트 ‘와우샵’ 5개점·온라인몰 입점",
+      "shop": "livesnews.com",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZmo1NU1WVlhjUUlWcV85bzBGNkVhcUhaQ2kwem40THQzempyeVBLM2gyaUFWdFZrX1FhMlA4VkgxVmFaVVd0Nmo4RVJud1RBVmN5cjdOZnc5UUdQaWRNWjZn?oc=5",
+      "published": "2026-12-31T13:58+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
       "id": "gn-97fff45872",
       "source": "뉴스",
       "title": "새해 마케팅 나선 유통가, 이마트 고래잇 페스타",
@@ -115,6 +372,42 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnWGxYS3NpM2NkU2UtVnNFbGRXYkFhRG5ocEJ6eGNLZ2tCSXdNNklKZVI3T3kxeDNCT0x3dm9GZi1NMDAzaklWMUtMSQ?oc=5",
       "published": "2026-12-31T13:47+09:00",
       "collected": "2026-12-31T15:05+09:00"
+    },
+    {
+      "id": "gn-db31dc473f",
+      "source": "뉴스",
+      "title": "이마트, 2027년 새해 맞이 '고래잇 페스타'",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9najA5RmpVdm9XcUFrR0tnWVE0d25QLVAtWW4tNGg1VkxZVUM4ZHJ5RjlFeExTSTJodGdmSHhIcXNXT3RRR2luZWRBZw?oc=5",
+      "published": "2026-12-31T13:47+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-d19c42b933",
+      "source": "뉴스",
+      "title": "이마트 '고래잇 페스타' 등 유통가 새해 마케팅",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5cnNkNGV5UE55TFZncVlVU1pTcUJaVFhYMi1jZnhQZnJMdzBBdUhkMkxFbWJ1cHJfdE1OUGJVZW5FYzNYUzZKckNnOA?oc=5",
+      "published": "2026-12-31T13:47+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-1d6246b669",
+      "source": "뉴스",
+      "title": "이마트 '고래잇 페스타' 줄서서 입장",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hX2w5am5GZmdGRllMWjVkNkdQNzk2Ykg4c3lUVVFxd05yTXoxOWdxOHM2eDZ1WjVTbE44YmlRemYxNi02Z2oyNWVTRQ?oc=5",
+      "published": "2026-12-31T13:47+09:00",
+      "collected": "2026-12-31T23:24+09:00"
     },
     {
       "id": "pp-ef10e3948a",
@@ -417,150 +710,6 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
-      "id": "gn-2812fd1d0f",
-      "source": "뉴스",
-      "title": "이마트 ‘자연주의’, 설 선물세트 사전예약…프리미엄·가성비 모두 잡는다",
-      "shop": "투데이e코노믹",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZcmtOc2lkNXVSckk2QUstSUNCcnIycnFqMXVEZUpFaU1PelBSeksyTl9wUWp3SWpRZFlaZ25LMFVBazZ5ODVhNTBkLWpDc0V5Z2FpN092cUtoVG80Vzh1SDFvVF83ckU?oc=5",
-      "published": "2026-12-31T10:10+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-58c8766067",
-      "source": "뉴스",
-      "title": "이마트, 명절 선물도 웰니스 열풍…‘자연주의’ 설 선물세트 확대",
-      "shop": "매일일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZSFM3NDRDNHVITmlPWnF0WFlGU3JhSUtubXk1MUQzT05DUnEzLS1KZ3A0X2VVUXFMREFSQno1Y3UxanFUVmgyTU1PTTZLaDdYcWxOUVRKbGR3clhyUGV4Q0lnVnY?oc=5",
-      "published": "2026-12-31T10:09+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-ddc328b592",
-      "source": "뉴스",
-      "title": "다이소와 골목상권 놓고 한판 승부…이마트 '와우샵' 초저가 시장 공략",
-      "shop": "Queen 이코노미퀸",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5czlOY1o5VGJwM3BwYllNSDhpaWlTMWFHWVRXNlJpNzNTai15Qmg4NWJDS2lqM3VWNXA0MEtwRm5TZ045U1ZCRDJNM18zVjJlWEJEckt4bld2cHRnWldKdW81cnBybXZVZ3c?oc=5",
-      "published": "2026-12-31T09:48+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-8772b875e9",
-      "source": "뉴스",
-      "title": "로지텍 G, 이마트 38개 매장서 게이밍 마우스 한정 판매",
-      "shop": "로이슈",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FNXlnYmZ0Y3VwNGZZbXRCajJiTkVYampmWVAzUXljQ0JuVTFmaklhQVZnVXNuakxEUmxlWjdwZHNXbUR5TWlIUlN2MWRhdVdnRURPNDZWd19tQW44QXJMWFJ1aWN6VDJCUWNtSm9rN1h2dWhRS3FhV0tn?oc=5",
-      "published": "2026-12-31T09:47+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-4950ba7705",
-      "source": "뉴스",
-      "title": "13만원대 무선 게이밍 마우스에 경품까지…로지텍, 이마트 38곳서 럭키박스 1000개 판매",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWUx1a3NZM29MXzhZbFpPRU5ETktORzI3VTg5UFpES2lUOUxYWk45dTAtOXZlTlRacGlFUnlmSm9UTU1SZ2E3VWV6bzR4SzQ5al9KT2VUUXdaRkNCVVc0Q3dNN21aaXExVFBLSg?oc=5",
-      "published": "2026-12-31T09:44+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-d33cebb1ac",
-      "source": "뉴스",
-      "title": "\"설 선물도 웰니스\"…이마트, 자연주의 세트 확대",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XcEtiSWpjUlo1MVowOVpWR2NILWFuakZPUzh3YkdqNjFpSFF4NlFlLUVUSm02d2szbXNRa3hCWlB1UHVLMlVvalhJZXFra2paMElXY1VKWm96VWpTX2QtbVc4bzZQRV9JMnfSAW9BVV95cUxPd0FUbUQ1eG1wb1ViM2phMEhVMFBuX0JkN1pwSVotNnlSeVZnOUF6MTRWbldrYkIyZzI5U0U3bW5fQjBzR0t2U1JuODFvc2VGTXROVVJrak1DTjliT1NVRDNOM2pjT0pua25uellaTDA?oc=5",
-      "published": "2026-12-31T09:44+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-a891b1cabb",
-      "source": "뉴스",
-      "title": "명절 선물에도 웰니스 열풍…이마트 '자연주의', 설 선물세트 확대",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pbllNcEhaTjE4TWRuOVJrNmszOHFSMjFuS3NBQnJJQTlnUkk3d0JMUU5JdUdRcHlocWhISWNaeVcybnVGb2QwRjlOS0dfaDlJTVNSRDZTNmhSUQ?oc=5",
-      "published": "2026-12-31T09:29+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-ddc0019b06",
-      "source": "뉴스",
-      "title": "[유통갤러리] 이마트, ‘웰니스’ 열풍에 자연주의 설 선물세트 확대…최대 35% 할인 外",
-      "shop": "뷰어스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lWEllaGRyblZEb2dBbnM4SFRKdjdxZ3JiQ01fNVU4dHNNX0IwaHYzYTZxd1dyQ01MaFNUdnFYV0VaNWdscEczczE0bmtoaU5Va2NWZElaU1A?oc=5",
-      "published": "2026-12-31T09:28+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-158a6a24b1",
-      "source": "뉴스",
-      "title": "설 선물도 ‘웰니스’가 대세…이마트, ‘자연주의’ 선물세트 확대",
-      "shop": "헤럴드경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQT2lFSE1XbEFkRWxmVzVTLTRsTTZreEprT3RBenpfQXN2QUN3YlJmYVMyajlScVFmejZlckRhQnkwWXI2OEQteF9OWmJ4ODdlTVI4UWd3?oc=5",
-      "published": "2026-12-31T09:25+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-f907119ff8",
-      "source": "뉴스",
-      "title": "이마트 자연주의, 설 선물 선택지 넓힌다",
-      "shop": "부산일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZi1GQS1EUUhBWl9MQW5ONE1jaXlLZGxrRWJWLW16TXd2cHdMZGJMMHZ3VlJfTmctdWhGQkV5SlFaN0pUajFsMDhEc3Q2ZElwZU4ySTlIbDVjRHkxd0dWaEZ6elAzTHhvcFdlZjdKb0hZSVZQ?oc=5",
-      "published": "2026-12-31T09:10+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-29bbed18cf",
-      "source": "뉴스",
-      "title": "롯데마트·이마트·홈플러스익스프레스·G마켓·11번가, 새해 첫 할인전 돌입",
-      "shop": "뉴스투데이",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sWGpIUHgzZWFMS1JPNUtIY2p1RWl6SjZlRlltb2QyT3VzZW4xelFtOVBUTVh3RW43ZnZPZS1yVWZKdVlrWmQ4SXBkWk8yZU12b2FROXlLaGZvRjVYVGc?oc=5",
-      "published": "2026-12-31T09:10+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-c4c32c8ff8",
-      "source": "뉴스",
-      "title": "[모닝 리포트] \"유통업 비중확대…BGF리테일·이마트 매수\"",
-      "shop": "뉴스핌",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iUmJvZFM2czBNX19md0hPbVFlT05qTkhFNWxWR1N1VDZpOXFTUjQ3ck1QNk5tRzN6RlFxbk03SmxkOFZyTjZWSk5zU0M4OFYycWFTNzV1ZVYzZ25k?oc=5",
-      "published": "2026-12-31T09:07+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
       "id": "gn-670d958b85",
       "source": "뉴스",
       "title": "노트북 절전모드 해제 후 와이파이가 끊긴다면? 기가요의 연결 점검 가이드",
@@ -583,42 +732,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759800",
       "published": "2026-12-31T08:53+09:00",
       "collected": "2026-12-31T09:00+09:00"
-    },
-    {
-      "id": "gn-7727da00ca",
-      "source": "뉴스",
-      "title": "이마트 '와우샵' 동네 슈퍼로 확대…다이소 추격 속도",
-      "shop": "동행일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUc3pBYTFqLVVuTXhjRzU4YmstMGNOc01pSHpoTFBsOUF3Q0FSUlRhRDhCUHRZUGZNaHdOckVrXzF4VHVZSmxtako5WldndnUyZjdhX1VUbFRTa1NCWWVIOG9rSjQ1VVZt?oc=5",
-      "published": "2026-12-31T08:37+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-b3d5e05380",
-      "source": "뉴스",
-      "title": "이마트, 설 선물도 웰니스…자연주의 프리미엄 라인업 강화",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSHdkc1R6NlgtZzVRUWZOdW93T24tUkQzV2RHTlhjRlljaWVnX05CMTN1ZV9WX20zMnJKeE1td0NnNmprVmFRVEJVTnJrdV9PTFpNVVFNZmR6eTJ1TFNBWQ?oc=5",
-      "published": "2026-12-31T08:35+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-149a89ee0a",
-      "source": "뉴스",
-      "title": "정용진號 이마트, 온·오프라인 ’통합커머스’ 구축 By EBN",
-      "shop": "Investing.com 한국어",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pa2NBZFF6SUhYN2wwZUl3cGVVcEQ2Z2hEMzhUcHQ0TG8xNXVQd2VQRlJQZFZtYmlOTXlPeGFqdk5UdkdvUC04eG9pUlZESkpPdFg2Q29GSlZDT2ZrenpGZVRQNTF2aGY4MS1reThHckQ?oc=5",
-      "published": "2026-12-31T08:29+09:00",
-      "collected": "2026-12-31T15:05+09:00"
     },
     {
       "id": "pp-cdf3e820a8",
@@ -669,16 +782,28 @@
       "collected": "2026-12-31T09:00+09:00"
     },
     {
-      "id": "gn-2ab4a7ef08",
+      "id": "gn-a1bab815cf",
+      "source": "뉴스",
+      "title": "[리뷰] 에이수스 프로아트 P16: 최대 48GB 그래픽 메모리로 로컬 AI까지",
+      "shop": "CNET Korea",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMWdNY0QxeE1DUWdOcEstd2ZBaFowcEZIeURGNHhFbDhfenJoUTFvay1BVkhOU0VTZTl2VkJSd3NtYmpGTjFxNzFpbk5wVk9CZVdqb1BKSlhwZw?oc=5",
+      "published": "2026-12-31T07:18+09:00",
+      "collected": "2026-12-31T23:24+09:00"
+    },
+    {
+      "id": "gn-0ca14e0c80",
       "source": "뉴스",
       "title": "[노트북 너머] 침대 밑에 괴물이 있다는 트럼프에게",
       "shop": "이투데이",
       "price": "",
       "category": "노트북",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVlEySnJxWHBldFFmZm5LOGtRSFNXWTZJZmFJWVM0MHF6VTR0eUZ2YzFnMUcyektwTUZMUlhfaGowei1JdDMwcEJIeWV4Q3ZPWklqRFBqYTNGYVFzRzFmMkVMU25EWVR2ejdr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PZ25Odmd3WlNqUC1TLWxMZVZpdU1SdVowTWx6OHB2T3YxN3B0aG9uMHB0SU5FeF94UnZzZ2l0dnVfTWxMdzVnaEhEOHB4c0dQTVRyWg?oc=5",
       "published": "2026-12-31T06:00+09:00",
-      "collected": "2026-12-31T09:00+09:00"
+      "collected": "2026-12-31T23:24+09:00"
     },
     {
       "id": "gn-b57755828c",
@@ -1209,18 +1334,6 @@
       "collected": "2026-12-30T20:13+09:00"
     },
     {
-      "id": "gn-efa87ee312",
-      "source": "뉴스",
-      "title": "삼성전자 노트북5 NT550E·NT551E 구매 가이드 살펴보기",
-      "shop": "재경일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YVUpfN0tRTm51T2dFYUlaNkN5ejhjV1RiX0Jkdjcwa0djUlhGTGpybE1XTTIwMnlMTXNKU1J4dXRLM1Q4V1pPUWVMaw?oc=5",
-      "published": "2026-12-30T12:44+09:00",
-      "collected": "2026-12-30T20:13+09:00"
-    },
-    {
       "id": "pp-7d9044488a",
       "source": "뽐뿌",
       "title": "[G마켓] 모나리자 소프트리 순수 천연펄프 3겹 화장지 30m 60롤 (23,900원/무배)",
@@ -1401,30 +1514,6 @@
       "collected": "2026-12-30T12:28+09:00"
     },
     {
-      "id": "gn-816dd02270",
-      "source": "뉴스",
-      "title": "세랄루미늄 적용한 초경량 AI 노트북, 에이수스 Zenbook 14 UX3480AA [연중기획-IT트렌드 캐처]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrZHFjcHVWcnJvaWtpbjFRWE4wSDc2OWozdWNvdlNjakVTa2hHMGt4aEoycjJmQXJZSFhkUk9sak8zYVBwa3hXY2ZGTGkwREFvc0R0N1hGWVJ5eXYweHlKQ3Zla2VrQjJJNHlZ?oc=5",
-      "published": "2026-12-30T10:55+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-b5a4732d7f",
-      "source": "뉴스",
-      "title": "[노트북을 열며] 민주당 윤리심판원의 이중잣대",
-      "shop": "굿모닝충청",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tTWpxWS1fY2pvWW9lVTExZmJJMHNpbExJbzBJZHd1bDdzWVEtMHYwWXBNbXdzaTJ2bDAyNVl5Zk1FbnBFVXloZnZTUFI2ZUYxTmZETUduQ3JlMzN5TXFBUGVaQnRJc1EtNXY1Q1UtWGtvUQ?oc=5",
-      "published": "2026-12-30T10:10+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
       "id": "gn-7a9fb49d4d",
       "source": "뉴스",
       "title": "롯데하이마트, 새해 첫 세일 시작…다이슨 0원 구독 이벤트",
@@ -1435,78 +1524,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRzAyQlhuTWdDUzdYakd2TFVEZDE3NlZadWMwUkI5d29fUlhhd2NQNVIxWXFYaVNidUFRMXNJRHhKcUV3WXFSejdqYWxoc0RKT3FVOTdvVUJVOUhGNzBGbHRUWU1QSnhtc1JPeg?oc=5",
       "published": "2026-12-30T10:03+09:00",
       "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-7aea7a7064",
-      "source": "뉴스",
-      "title": "ASUS, CES 2027서 차세대 게이밍 그래픽카드·게이밍 노트북 공개",
-      "shop": "캠페인 인사이트",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlTHZqVFRCVWI5cTAwZlJhaU5LYXRWWlFubi1IeHlJaEgwTFg0cDVfR0JBRDU3bUdZODlWZS1Jb1piUEFiRm5yQWlwdUdOYkhwX1R3bGJmekZ6VFZjcFFGdzFRRTRpZTRIUnRYMGVnZTVsUy00?oc=5",
-      "published": "2026-12-30T09:47+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-84139a91b2",
-      "source": "뉴스",
-      "title": "Geekom 'A10 Mega' 미니PC, 메모리 192GB로 늘어나",
-      "shop": "디지털포커스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2dkduNHpfX0lBTFlPdTBaWG14LWZ2Z2tfZGVrQ2taQVJyUTFXLU8xSmp1NlU5R1QzVndQbF9zTkttYWRqWGdza0pTTTVqd3Z6cGliN24wWWJDdWVndXBONExTOFU5WkRmTVRnTEFLb2c?oc=5",
-      "published": "2026-12-30T09:38+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-7145417368",
-      "source": "뉴스",
-      "title": "레노버 ThinkBook 6-in-1 유출, 분리형 키보드",
-      "shop": "디지털포커스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVWYyT0hnVUx1M08xWjF6azhjT05PT3NkX1ljajBoRkMzV3BMNmpLTUpMRUdoYzhTUlJ6TnVVOGlQNXFGcUdYWEQ1VEs1OXp3RUxvY2p6d3RFTHFyZUdyYU1ocTZpZEZQRTJpVDI1el8?oc=5",
-      "published": "2026-12-30T08:15+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-a1f4c49915",
-      "source": "뉴스",
-      "title": "[예규‧판례] 헌재 “변호인 접견 때 휴대전화·노트북 반입 금지, 기본권 침해아냐”",
-      "shop": "조세금융신문",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdEY1OC1mT1RodHJaT0Y1cnI0SGVfbEJJR3RBaWF6V2xJM1lkRVhpelpHYk1McEw3QlptNWFYTDFNWDBQLVNOMV9qa3BIUXFWb2x6OEVXeEFLS1RONkJTblN1SzRZdw?oc=5",
-      "published": "2026-12-30T08:00+09:00",
-      "collected": "2026-12-30T12:28+09:00"
-    },
-    {
-      "id": "gn-c62d14e511",
-      "source": "뉴스",
-      "title": "[내가 쓰는 반도체②] 이어폰부터 노트북까지…알고 보니 퀄컴",
-      "shop": "월요신문",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01UzFuNDFvdEVKaTFWN3BONlQ4VC1XV3FTLVpmMjBzamdTaFlZdmtmdjNZbnExZFhVVHRTZzF4ZHpDZVdxVWRtMDlCcWNrcVJKNzZuRHM0WHViZzFCSTcwTTBSdWVRNzkzSXc?oc=5",
-      "published": "2026-12-30T07:05+09:00",
-      "collected": "2026-12-30T07:52+09:00"
-    },
-    {
-      "id": "gn-a571851e4d",
-      "source": "뉴스",
-      "title": "2026 노트북 거치대 추천, 가성비 끝판왕 모델 5선",
-      "shop": "재경일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yNHc2ODlIV0xEQmkySG9sSFlUd1psUXh1dE9xMDZJZWhTSHYzVTZLb2RKaWlTNmVndS1Qc0Rfb055T3FQdzZKU0FQbw?oc=5",
-      "published": "2026-12-30T06:32+09:00",
-      "collected": "2026-12-30T07:52+09:00"
     },
     {
       "id": "pp-778647aff3",
@@ -1531,18 +1548,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759621",
       "published": "2026-12-30T04:22+09:00",
       "collected": "2026-12-30T07:52+09:00"
-    },
-    {
-      "id": "gn-f4bee167da",
-      "source": "뉴스",
-      "title": "반석전자, 레노버 게이밍 노트북 구매 시 공기청정기 증정 행사",
-      "shop": "다나와 자동차",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBaUtCcmZiMW1hbEx5R1VIYWRSbWZadnAzNjh4bzdqRTRlVklRS0ZtakVvWlRyYWx6cmZaNV9DUTNsMllNZ2YwMk1tNkpubW5LeEIzcE1EYjFRcUd0eUE?oc=5",
-      "published": "2026-12-30T02:27+09:00",
-      "collected": "2026-12-30T20:13+09:00"
     },
     {
       "id": "pp-48ea227271",
