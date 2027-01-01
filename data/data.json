@@ -1,13 +1,162 @@
 {
-  "updated": "2027-01-01T10:52+09:00",
+  "updated": "2027-01-01T18:39+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-bc1d48307a",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 유기동물 위한 나눔 잇는다",
+      "shop": "이뉴스투데이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qdnIyQnp4OWVhNWFtbXpoNFI3R0dPSW52N2xNRmMtUE5rWUgtbEpyUHM3RnFhVVRZTTdjMDR3dFFLV3kydnJITmN2ZWxqc0pfazBTWUM4Ull6bnQyUE9zeElnTjl5Z1NiWnoyVDVWQzF0Z9IBdEFVX3lxTFBQU2hqeGpOUGV2TW0wZG9pQllYN19iZWdiS1JYXzdSSVprYVVwdkZURFNzaUhUVElYVk04SWY5Q2lsN3FlY2p1bWg1WEM5TWZBY3V5OFk1a3FCeWx2TG5UbFRtdkNlSmNSbVdncmVfYWtSZTdl?oc=5",
+      "published": "2027-01-01T18:20+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-c190bb4c66",
+      "source": "뉴스",
+      "title": "“웹캠이 아래를 향한다면”…노트북 받침대 높이 맞추기",
+      "shop": "비건뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XekMtdGdEUnExT1RjRm0xTEFJMllCTnpJak54UE5JdEVxZWk5RXRfNHVzT2ZXcU9xcnBsdng1TFprby04RlV6QTVEUDd2Z0tPSUhoNjh4ZnZpaTlBUnROTG5jbHZ0QQ?oc=5",
+      "published": "2027-01-01T18:10+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-7115341f12",
+      "source": "뉴스",
+      "title": "이마트 ‘몰리스’, 유기동물 보호소에 사료 2.6톤 기부...하림펫푸드와 4년째 동행",
+      "shop": "코리아리포트",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEaUE2dWJETHVDNWVpUlRRQkJXdDZISnJPTkhIOFQwWlYydHRWa0h5elJfem5XbHp2ODcxZkxuRG1jdUtRRUZHaThpb3VZaEdXN0dXX001UzFadnZBa1UwYTFmb0F2cGh3RWRONHF5Vng?oc=5",
+      "published": "2027-01-01T17:55+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-ec1918caac",
+      "source": "뉴스",
+      "title": "이마트가 작정했다…2027년 맞아 30롤 한 팩 사면 한 팩 더 주는 '생필품' 정체",
+      "shop": "위키트리",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUVpwelVaU1hnWjRlTlpLVGlreTNPNkJMRm9ldXc3eE9mZndZdjB5Qzd6eUhiWGNqaG93YWdldGY1YU9iT1ZYZ0ZIdGJYMDlCbUtrRlBn?oc=5",
+      "published": "2027-01-01T16:46+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-77f8746a5e",
+      "source": "뉴스",
+      "title": "내가 원하는 맥은 리눅스다",
+      "shop": "GeekNews",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Cb0lhemMwTDBvVXRIYi1GZ0M0d2tDR2o1eDJ1Y1JIc3Nzb1ktYWRReWs2TkVyZ0x1OEVQMnlKMTdEMHlVRzZYdGhmMA?oc=5",
+      "published": "2027-01-01T16:01+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-6e5de54537",
+      "source": "뉴스",
+      "title": "한우 반값에 ‘금 1돈’ 복권까지…유통가, 새해 첫날부터 세일 대전",
+      "shop": "서울경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GV0dWZE5Eb0FvWmpYelM1SW5fY2d3MmZhMXQ5ckdiUFF2N1J2VU90TWhSOUZnWEdMcmJYWGFyZWt2RVRuNnVkRTRIQlBVdVE1UmfSAVNBVV95cUxPQ3dyWTM4UnhkcnNHbnpULUFTYkdqdVlVR0Z5dW1QY0k2N0wxMmhwWXVhRmJtT2ZjTDNkaTk5bE1RZnV1anJUeDM4ejlqUGJTd2s0dw?oc=5",
+      "published": "2027-01-01T16:00+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-4de32e4b19",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 유기동물 보호소에 사료 2.6톤 기부…4년째 나눔",
+      "shop": "이로운넷",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nYXlZeXNOdEJ1TGVwQWhOcjVRZ3FQbW5wZ041UGZCRzc1dDJLX2g3NlZ5bmtVNTdQMWJpaVlWT3VLZXIwRUVIZGVrc2d3QVAxRzY0XzJaMW5MUnlfUXI3dmdiSVRaUlk?oc=5",
+      "published": "2027-01-01T14:57+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-7205379468",
+      "source": "뉴스",
+      "title": "이마트 몰리스-하림펫푸드, 유기동물 사료 기부…4년째 나눔 실천",
+      "shop": "파이낸셜신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56MDloSEJuZ2lMQl9fRnVxODFKZ0t2STFVanZ0X293aV9wZERyVDdDcEdFNkRMVE1fWTZrNDJnazM1Z2pYUlRhc2ZwaDVUR2lYaU13U2x4M3lxT044SVlhYjRqVVJQU0RrWlNR?oc=5",
+      "published": "2027-01-01T14:47+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-3c1543d8b4",
+      "source": "뉴스",
+      "title": "PC용 D램값 9개월 만에 상승 멈춰…낸드는 두 달 새 21% 하락",
+      "shop": "조선일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEVZZHhlWFNpejhCcmVDNFZoTzlRVzBab2tBSTM5bTc1MzZ4eGVrZWVZalZkN0R2UWd6X2JmblBOY2VDdzktekNtSk91ektaYmg5ZWFiUi1KUW5WYm42NmRNRHFrUnA2d0llRUt6c2tzTjlrZUozVktPMGFwNDMySWlpcw?oc=5",
+      "published": "2027-01-01T14:04+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-7702ed7a7f",
+      "source": "뉴스",
+      "title": "삼성 NT551 노트북 구매 가이드, 사양과 특징 살펴보기",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53ejZQX0ZVd25vX21QQ3hucHU3b2I4OHZIaVpHUHZFdmY2cDJPeFY0cVpJLUUzM00yeUd4eVF5MlNPQmpkdXVwVDctYw?oc=5",
+      "published": "2027-01-01T12:41+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-91830eb01d",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 사료 2.6톤 기부…유기동물과 4년째 동행",
+      "shop": "자본시장뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2YnJsU2txNUZEaDVQeFZoMHNnSXplblNhakdUWUJOb2RHSl9JMVczcUVVNlk5bWlHMWZIU1FEQnJkbnJPRWI1RTVCeXdUM2VfcHB4Mm1QOHF5NE04ZGNTZ1l3U1hGRWl1?oc=5",
+      "published": "2027-01-01T11:45+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
+      "id": "gn-1636c2e5fe",
+      "source": "뉴스",
+      "title": "눈보라에 노트북이 흥건히 젖을 만큼 추운 순간이었습니다. 올해 마지막 날, 이들이 어떤 마음으로 계단에 서 있는 건지 문득 궁금했습니다. 정치권이 어떤 답을 내놓을까요.",
+      "shop": "쿠키뉴스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Q2kzdVZpbmpGYXBXMnBndkhlRUR2Sll4VTFBeU14bzV4T1NLZU5kdk02MU4yeGxyZUVQaWRETzZaRzZZU3BlWlEzR05IUmlFRlNBRzE1aXE?oc=5",
+      "published": "2027-01-01T11:33+09:00",
+      "collected": "2027-01-01T06:01+09:00"
+    },
     {
       "id": "pp-66b3b327dc",
       "source": "뽐뿌",
@@ -45,6 +194,18 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
+      "id": "gn-9760d254bf",
+      "source": "뉴스",
+      "title": "[新회계제도 시대 개막] 정용진 복귀 첫해…회계 변수에 요동칠 이마트 성적표 : 네이버 블로그",
+      "shop": "Naver Blog",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWW0zZERNVGpMN3Y2aFpQclRVaWlqSnlidnhJdGdxNE5DNXZORVRBbTU0NFkzZEVJemdka2tYQTJrRGVvZy1DOG9MSVQtVDBkZ1luY1ZId2Q1aHlCYUk5TjRDb2t6TDF0M0ZXOHIwVGc2bzVzUWVLSF84blFSeEZXZDNnZks3ZmNvNGFjOHM2NA?oc=5",
+      "published": "2027-01-01T10:38+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
       "id": "pp-783322e0b5",
       "source": "뽐뿌",
       "title": "[29cm] 샤카웨어 7.5oz 맥스 헤비웨이트 가먼트 다이드 티셔츠 White (7,960원/무료)",
@@ -67,6 +228,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759960",
       "published": "2027-01-01T10:32+09:00",
       "collected": "2027-01-01T10:52+09:00"
+    },
+    {
+      "id": "gn-00efc81eb7",
+      "source": "뉴스",
+      "title": "이마트·하림 맞손...2027년도 유기동물 나눔 이어간다",
+      "shop": "테크M",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRGRfbmFRVzZpVVpURDcyNU1Eb19LWnFyRm1ka1c3eTBYemZTRUVqTFJLcGxnb1NjY29VaUNQZjMxRG9peC1VTlpaSE1faWZPY0puSC1VWjhSekk4aDdGY1dpVERKUdIBakFVX3lxTE5TZGhWam9pRXpqelVNY1MzbmRNanhBclFNNlRneUtzS1B1cHdKQm9SMHRkZGxONG5fWVRsMzMzZHJxUURubmJMc1lmNHlpdHNaQWdXdDdXLVlQcHdkNkZfd1JaS0hyZW1NSEE?oc=5",
+      "published": "2027-01-01T10:17+09:00",
+      "collected": "2027-01-01T18:39+09:00"
     },
     {
       "id": "pp-201e0bd619",
@@ -225,6 +398,18 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
+      "id": "gn-4c8ae77cc1",
+      "source": "뉴스",
+      "title": "“이런 것까지 아끼나“…아파트 ’비상 콘센트’에 노트북 충전을",
+      "shop": "연합뉴스TV",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13OEpmcmlfWG1CUmhldXo4U3ExN0QwcW9TRV9oVmFISVNDdkR1VVdmWnY0LXJGVURRSDJFbHN5U0RGZjBuY0pDcUx6RHFOajR2QkUzQ1ROZWxKZkxJaW1aMVl6Vzk1d1E?oc=5",
+      "published": "2027-01-01T09:00+09:00",
+      "collected": "2027-01-01T10:52+09:00"
+    },
+    {
       "id": "gn-fe0ed09cb2",
       "source": "뉴스",
       "title": "인텔 데이터 수집 앱, 노트북 SSD에 하루 11.5GB 기록",
@@ -234,18 +419,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvLS11aF9zZ0w0a2hsUGNPZjRYVlRWcUtZUTFxSUNDNEZPTURSVXI0akU2REVzVjQxWXhrQUdrNmNCLWJpd013c3dWaVI5bU9HNDlzdVJHZHlzZ1N0WGFFcHJoQlJKRFF1TDJaNHNQTlo?oc=5",
       "published": "2027-01-01T08:57+09:00",
-      "collected": "2027-01-01T10:52+09:00"
-    },
-    {
-      "id": "gn-4c8ae77cc1",
-      "source": "뉴스",
-      "title": "“이런 것까지 아끼나“…아파트 ’비상 콘센트’에 노트북 충전을",
-      "shop": "연합뉴스TV",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13OEpmcmlfWG1CUmhldXo4U3ExN0QwcW9TRV9oVmFISVNDdkR1VVdmWnY0LXJGVURRSDJFbHN5U0RGZjBuY0pDcUx6RHFOajR2QkUzQ1ROZWxKZkxJaW1aMVl6Vzk1d1E?oc=5",
-      "published": "2027-01-01T08:53+09:00",
       "collected": "2027-01-01T10:52+09:00"
     },
     {
@@ -297,6 +470,18 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
+      "id": "gn-a15e55b29a",
+      "source": "뉴스",
+      "title": "롯데하이마트, 1월 가전 할인…다이슨·밥솥 ‘0원 구독’",
+      "shop": "재경일보",
+      "price": "",
+      "category": "다이슨",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SYldxSzNrdUs4Z0xhWWRiVm9BWmFIbjdDUjV5RW9BN1Y3MUszdUwtcEFwWUhTQVRjWURGTnNtNUlCTFNRLTZwT2tmNA?oc=5",
+      "published": "2027-01-01T07:14+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
       "id": "gn-d230a03569",
       "source": "뉴스",
       "title": "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 지원",
@@ -321,18 +506,6 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
-      "id": "gn-8850583254",
-      "source": "뉴스",
-      "title": "이마트 몰리스, 유기동물 보호소에 사료 2.6톤 기부…하림펫푸드와 4년째 후원",
-      "shop": "더트래커",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nNEo3OW04by1RRFpDU1I3QkxtRGh1RmdVTDE4VUdrRnpEUm14SzdCMTRmODZVanlEVEJYOXduTXZVOXpMTWVYaE9VV1Jud3d3a1hUSl9YUEg?oc=5",
-      "published": "2027-01-01T06:00+09:00",
-      "collected": "2027-01-01T10:52+09:00"
-    },
-    {
       "id": "gn-d56234c5a8",
       "source": "뉴스",
       "title": "이마트 몰리스·하림펫푸드, 코리안독스에 사료 2.6톤 기부…임직원 봉사도",
@@ -343,6 +516,18 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yQkhwWVRzck9aTldJSHMwdVVSRjFvUG5wbENVY05ySGhWR3RnUVpZYllwNkE1UWNhMlV2VnZ6T0ZGR05UREVUNkI1b09ScGxZV1hqbEVlcmNlWHZyWnlSYXZCdFF4N282WUNJdldWSQ?oc=5",
       "published": "2027-01-01T06:00+09:00",
       "collected": "2027-01-01T10:52+09:00"
+    },
+    {
+      "id": "gn-146e618d64",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 반려동물 사랑에서 생명존중으로…4년째 이어온 유기동물 돌봄",
+      "shop": "이코노미사이언스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ydlJGWXJFbnFpM19XWE1LT3JFSzRKLUdrQVZrVmZldGRPcHl0X0hoUXNLbkYwMkVLS2oxaEhKZExJbEtBUHl0VFUwMkFZMmh5ZEozdmF4UlBHUHNxMy1YaThjc25MYWVyUkgzM205cw?oc=5",
+      "published": "2027-01-01T06:00+09:00",
+      "collected": "2027-01-01T18:39+09:00"
     },
     {
       "id": "gn-77de8a212e",
@@ -585,6 +770,18 @@
       "collected": "2026-12-31T23:24+09:00"
     },
     {
+      "id": "gn-5c6181ef1f",
+      "source": "뉴스",
+      "title": "이마트, 설 맞아 웰니스 '자연주의' 선물세트 라인업 강화",
+      "shop": "마일드경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LeTV0Q2Z6M2lPajFTY3pVR1lwUVR1aExyZVBiSy1NMXQ3MzI3WmFQdkozS0Zxcmx4eUJaNmQwVmpCQ3RrTWpPNHg3N1dscWZpRXpzY1EwMkpWTHlfQlp6cDhtZTJKVWt6TVBr?oc=5",
+      "published": "2026-12-31T20:44+09:00",
+      "collected": "2027-01-01T18:39+09:00"
+    },
+    {
       "id": "gn-fbe7258342",
       "source": "뉴스",
       "title": "“건강을 선물하는 시대” 이마트 자연주의, 설 선물 선택지 넓힌다",
@@ -621,18 +818,6 @@
       "collected": "2026-12-31T23:24+09:00"
     },
     {
-      "id": "gn-aac4c650fa",
-      "source": "뉴스",
-      "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
-      "shop": "매일경제 마켓",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lYkFWeE9mRUhLcjVQekRYb09YUVctVHRDR182bmZVRTUzRG9MQ3cyckFOYm9rRmFWeDZYcVhSMnV5UG9DUEhrSzdhVFNpcGo3WkE?oc=5",
-      "published": "2026-12-31T18:31+09:00",
-      "collected": "2027-01-01T10:52+09:00"
-    },
-    {
       "id": "gn-0f96a61d01",
       "source": "뉴스",
       "title": "딱 4일만 '반값' 파격 할인…이마트서 못 챙기면 손해보는 '할인 상품'",
@@ -643,18 +828,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMTBYQ0s0QnN6bmdoSXNEZC1SMGxsUGV2eFJVMXRuYVdIekdUbkpocElMcGZRc2dPa0JsQnZSU0dNUHBFSjZ1MEFfalFlMUJnVy1tOEhR?oc=5",
       "published": "2026-12-31T18:18+09:00",
       "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-1636c2e5fe",
-      "source": "뉴스",
-      "title": "눈보라에 노트북이 흥건히 젖을 만큼 추운 순간이었습니다. 올해 마지막 날, 이들이 어떤 마음으로 계단에 서 있는 건지 문득 궁금했습니다. 정치권이 어떤 답을 내놓을까요.",
-      "shop": "쿠키뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56Q2kzdVZpbmpGYXBXMnBndkhlRUR2Sll4VTFBeU14bzV4T1NLZU5kdk02MU4yeGxyZUVQaWRETzZaRzZZU3BlWlEzR05IUmlFRlNBRzE1aXE?oc=5",
-      "published": "2026-12-31T18:16+09:00",
-      "collected": "2027-01-01T06:01+09:00"
     },
     {
       "id": "gn-a2d44514c1",
@@ -777,42 +950,6 @@
       "collected": "2026-12-31T23:24+09:00"
     },
     {
-      "id": "gn-8e004d27b2",
-      "source": "뉴스",
-      "title": "'명절 선물에도 웰니스 열풍'…이마트, 자연주의 선물세트 확대",
-      "shop": "CNB뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXNHd6R21WTUNkTHNFbXFsN2FzaHk5Nm5QVGx0bWp3aV9fQk13azUzQjdDcXdyTXNXaXZpTUxyb0dGTUdCTEZKdjBZN2ZhbUtqTzYyWjIyWmNjWUtpUDNJeURkQnFqenZGTjRZ?oc=5",
-      "published": "2026-12-31T15:18+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-90bab2a812",
-      "source": "뉴스",
-      "title": "익산소방서, 연말연시 대비 이마트 익산점 화재안전 현장지도",
-      "shop": "익산시민뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKV1FnZUpqaV8yU2tvQmd0M3hsVFJUZEJUbEFSUE9KQ1kzZ00xUjlMNWhtN201OXIyeXJnek1hWGo5VVZCUWJ2UkJzNk9HZjM4a1VJdGJ6UW9XNEdta2tDNzV6eFNWMXhsd2xz?oc=5",
-      "published": "2026-12-31T15:15+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-030ea0f749",
-      "source": "뉴스",
-      "title": "이마트, 설 선물세트에 웰니스 트렌드 반영…자연주의 라인업 강화",
-      "shop": "BBS불교방송",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeDlCOTdSVDJtSjBJdmF4WFFIdE5oeHdzVDRJbWZZa2NZaVdNdjM4SGRqRkhrdUV2ZDNpT21MV2kwTGRnbWZnZnN0b2dFS2pXcEd5V1N3aUU3am1qNzhzTHM1bzFuVm44TThz?oc=5",
-      "published": "2026-12-31T15:08+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
       "id": "pp-aaedb5183f",
       "source": "뽐뿌",
       "title": "[오늘의집] 스텐 304 집게 3종 세트(핀셋+스탠드+가위형) (6,989원/무료)",
@@ -861,30 +998,6 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
-      "id": "gn-7e5aa3ca98",
-      "source": "뉴스",
-      "title": "[똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케아, 쿠쿠, 일룸, 코웨이, 올더뮤, CJ올리브영, 라네즈, 레고랜드",
-      "shop": "에너지경제신문",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZkRtV3MtOEt2amxmSU8xRlJBWTAxdm4wWk9JaHVUNzFpUmFXSDBQaUVFX0UtZm51MDR6Q3RWMFhoWXRudHFGdE1taWRQTWR2OUNEOTU1aHNIRms?oc=5",
-      "published": "2026-12-31T14:30+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-70c52409bf",
-      "source": "뉴스",
-      "title": "GS25 새해 국제택배 운임 인상…이마트24 서비스 종료",
-      "shop": "동행일보",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKSHBOZVhVMjRzUERqOFR5eWJiYWlyMDRkQ1A3bTlRRldiTE40N3lkV3A0UTliT2xjTDdNaFJxTFpHNEVZVlZiTWtBdVJJWm9aQW8zZWQyUGJYUmpqbFVURWFhSG8zU1Rm?oc=5",
-      "published": "2026-12-31T14:11+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
       "id": "pp-161500ba45",
       "source": "뽐뿌",
       "title": "[지마켓]센소다인 오리지날 플러스+후레쉬 플러스+멀티케어 EX (11,400원/무료)",
@@ -919,66 +1032,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759833",
       "published": "2026-12-31T14:01+09:00",
       "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-8b09b7a33c",
-      "source": "뉴스",
-      "title": "태영코스메틱, 이마트 ‘와우샵’ 5개점·온라인몰 입점",
-      "shop": "livesnews.com",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZmo1NU1WVlhjUUlWcV85bzBGNkVhcUhaQ2kwem40THQzempyeVBLM2gyaUFWdFZrX1FhMlA4VkgxVmFaVVd0Nmo4RVJud1RBVmN5cjdOZnc5UUdQaWRNWjZn?oc=5",
-      "published": "2026-12-31T13:58+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-97fff45872",
-      "source": "뉴스",
-      "title": "새해 마케팅 나선 유통가, 이마트 고래잇 페스타",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnWGxYS3NpM2NkU2UtVnNFbGRXYkFhRG5ocEJ6eGNLZ2tCSXdNNklKZVI3T3kxeDNCT0x3dm9GZi1NMDAzaklWMUtMSQ?oc=5",
-      "published": "2026-12-31T13:47+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-db31dc473f",
-      "source": "뉴스",
-      "title": "이마트, 2027년 새해 맞이 '고래잇 페스타'",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9najA5RmpVdm9XcUFrR0tnWVE0d25QLVAtWW4tNGg1VkxZVUM4ZHJ5RjlFeExTSTJodGdmSHhIcXNXT3RRR2luZWRBZw?oc=5",
-      "published": "2026-12-31T13:47+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-d19c42b933",
-      "source": "뉴스",
-      "title": "이마트 '고래잇 페스타' 등 유통가 새해 마케팅",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5cnNkNGV5UE55TFZncVlVU1pTcUJaVFhYMi1jZnhQZnJMdzBBdUhkMkxFbWJ1cHJfdE1OUGJVZW5FYzNYUzZKckNnOA?oc=5",
-      "published": "2026-12-31T13:47+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-1d6246b669",
-      "source": "뉴스",
-      "title": "이마트 '고래잇 페스타' 줄서서 입장",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hX2w5am5GZmdGRllMWjVkNkdQNzk2Ykg4c3lUVVFxd05yTXoxOWdxOHM2eDZ1WjVTbE44YmlRemYxNi02Z2oyNWVTRQ?oc=5",
-      "published": "2026-12-31T13:47+09:00",
-      "collected": "2026-12-31T23:24+09:00"
     },
     {
       "id": "pp-ef10e3948a",
@@ -1257,30 +1310,6 @@
       "collected": "2026-12-31T09:00+09:00"
     },
     {
-      "id": "gn-0f51f51e04",
-      "source": "뉴스",
-      "title": "시험장에 ‘벽돌 노트북’까지 등장…하버드마저 AI에 흔들린다 [팩플]",
-      "shop": "중앙일보",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwdkpCUlJSMWV0WjJkZklETnNjUFBjYzhibFJrSGkxMGhXd2VDNFVpQWxhQUxmTmpSWkppcjgzbVVNN0tnWVFMWXVYMGF6b1JKcEVKY3h3?oc=5",
-      "published": "2026-12-31T05:00+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-4b4f95621c",
-      "source": "뉴스",
-      "title": "LG 그램 프로 17, RTX 5060 넣고도 1,570g…MSI보다 930g 가볍다",
-      "shop": "위키트리",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iY0o4TnpoMjZ3ZVpWQ1lNdklBcTF2Q3ZJVktfalRLRjBEUmYydmdqcUMtQXI5cVZrSzQ5bF9TbEJ4T012bEQxakxWRFBGUExGODgya1pR?oc=5",
-      "published": "2026-12-31T03:34+09:00",
-      "collected": "2026-12-31T09:00+09:00"
-    },
-    {
       "id": "pp-46c2fd17c3",
       "source": "뽐뿌",
       "title": "[에픽게임즈] Another Crab's Treasure (무료/무료)",
@@ -1362,18 +1391,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759791",
       "published": "2026-12-31T00:09+09:00",
-      "collected": "2026-12-31T03:34+09:00"
-    },
-    {
-      "id": "gn-3582fdd39f",
-      "source": "뉴스",
-      "title": "에이수스, 구형 노트북 239종 사용 중단 권고했다가 문구 수정",
-      "shop": "Martin Cid Magazine",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM1ZjQU1XTEYzZ1Z1alBfclh1c09iVkR0MjA4emw5UHdjZkpCVjZfWGVuTTJOY0JPcU5ZT1NjV2ZVU0VKa3ZBZGFXN0dHcmJXVEc1QkZ0dU80VlY4dVZrS0JhT2lYaEp6WU5hajJ1NlFxcll2ZnNFaC1OSmM5c3RsS2JlVktTem1QdnBCblVKejZZWEprOTVOT0ZIRzBEQUY4ckk5a3FOdUNRMEljcjFzMUFsYzVBRmVZUWRJWlhEMGlFWldkT2JCQy1ndFVsN181MVlqZE9lUEJ5ZF81cWNMLWpMTzZMZmxlLVY5VG1tSExLZURsQkRsbS1PWllWWTJ4a1dNRw?oc=5",
-      "published": "2026-12-31T00:05+09:00",
       "collected": "2026-12-31T03:34+09:00"
     },
     {
@@ -2457,16 +2474,16 @@
       "collected": "2026-12-29T11:20+09:00"
     },
     {
-      "id": "gn-db804c41f7",
+      "id": "gn-2ee36e5733",
       "source": "뉴스",
       "title": "[PLAY IT] 기름때까지 집요하게…다이슨 로봇청소기 `뉴로비` 써보니",
       "shop": "디지털데일리",
       "price": "",
       "category": "다이슨",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hSHNIWWpMX0xXbFN6eDBnbW4tbDI5OTFtRFpUUWhmTVdWbmdrRnF4ZnFCdjlSZERwWkY1eDBhRDFlY3dTazBYVXprVEdYeVgtZjJnSUpWTTFkd182ZnZTaVBXQ04?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTkx1X2pHaVZ6a1RsTVZETTdZVy1KaFdGOGdlLVZTcWpPVXRtcloyaU1GM1FndFFlYlVzNkRHSEdtWUU4ZGtEQVowRldGUTdzM21zX2pKZ2tvbW95LUttR093?oc=5",
       "published": "2026-12-29T06:00+09:00",
-      "collected": "2026-12-29T11:20+09:00"
+      "collected": "2027-01-01T18:39+09:00"
     },
     {
       "id": "pp-45669e20a9",
@@ -4674,18 +4691,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xMmU1YzFCYnEyRG1JbzhxcE11RTQ4WlBMbnFmdWx3cWljNU9NWmplbTRQVUhrSEhkd21QUkY4cEdRN2FHNmkwX21mem5FODdaR0hYQ3dQT19hN25SRDE5N1lxUDNWRHROaGc?oc=5",
       "published": "2026-12-09T15:23+09:00",
-      "collected": "2026-12-09T21:40+09:00"
-    },
-    {
-      "id": "gn-8c728dd14b",
-      "source": "뉴스",
-      "title": "제임스 다이슨 어워드 국내 개최 10년… 출품작 1200건 넘어",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "다이슨",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEp4cU1QazFOSGZOQlJ5dmlGeEpyaDdPeTFjb1Mzd1QwWEZMYXNyRVlnNkx5WmZWcUpMdm5pWDZZOTdydkg0TU4tUXhaMFFPMGl0bWtZb2M0R1FUOE1tZ1pYM3RydnNiOTlmdk5yMFY4Rk9RYUxXQm44dUI1VFNjR2lR0gGWAUFVX3lxTE9RYnVjTU9aTnJ0OC05ODF0Z3JJc1dUdlVMTDZXdzFwNkE0Q0psTFpuWWpOQTB5eW0tQlRxT1NqaDNPX3NEdkNsZllqZU0zblVDV3lYN0U4aFU0WS1TbUhLY09qb2lmbUtiU3VJb3Y3TGc2MjY1a3dSaGNPWFJ6R2hkUHBINC1WcTVQZVlYbExlRWJnTXpHQQ?oc=5",
-      "published": "2026-12-09T15:08+09:00",
       "collected": "2026-12-09T21:40+09:00"
     }
   ]
