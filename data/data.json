@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:47+09:00",
+  "updated": "2027-01-02T07:56+09:00",
   "note": "",
   "queries": [
     "다이슨",
@@ -8,6 +8,90 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-feaef24c44",
+      "source": "뉴스",
+      "title": "레노버 '리전 Y7000X' 명조 에디션 중국 예약, 14,799위안",
+      "shop": "디지털포커스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSmg3d2RGLXlpNllqX3AzMTl1cUZ5QVVxaTIyaXBycHZ2ZGxxTG1DV1A0ZFI4LWVnQmpObUNaUVlxMEg1cVpGTTE5aGVfeURrNmJrWmhPLVV1SVl0TlJCQmtaNVhJZTNwc3lMVGpWbHU?oc=5",
+      "published": "2027-01-02T07:29+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-105eda5b13",
+      "source": "뉴스",
+      "title": "에이수스 TUF 게이밍 F14 2027, 노바레이크·OLED 유출",
+      "shop": "디지털포커스",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yejFhZ0ZKRVhaRjJMNVdjSlZ3QkVkaDdnd2l2U1p5ZVpwV0JHMm9aeDhhYnBpenAza09UTFJNX3Y3aTB1cE1hcFpqRFdaUkg5V1Bzb0JCZlZ4QmsyOUNMN2I0Yk55dlFiVjBGZ2piQXE?oc=5",
+      "published": "2027-01-02T07:07+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-c9416f1e69",
+      "source": "뉴스",
+      "title": "AI가 일할수록 폰·노트북값 뛴다…현실이 된 ‘칩플레이션’ [트랜D]",
+      "shop": "중앙일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzaDBMN3NvaVVuajJFNHl1QTYwOUwzeWtPRjVnMVQzZUM4V3BMMUg1dGRnNTRuTXhQZkxPazB1eFNobG9qTFpLM0NvMzVxWXBlWDJIX0x3?oc=5",
+      "published": "2027-01-02T07:00+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-d23b50b622",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 유기동물 사료 2.6톤 기부…4년째 나눔 실천",
+      "shop": "핀포인트뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jeHU5NEVHcllDRG1fLWotc2VQaGFEb1BVVVdUakx1ekRHZGZfTVotVDgxbGdDUFlnOGQ2VnRrTm96TmlzYnJYT002Qk5Db3VXT0hlYVZKSW9wR3hhakk4a212cHR0ZHFnTE1jVF9KRmxTQzg?oc=5",
+      "published": "2027-01-02T06:30+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-1e059c3b48",
+      "source": "뉴스",
+      "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 2일(토) 대형마트 영업하나?",
+      "shop": "한국강사신문",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZWG1sLVRxQ0NOemRDdm5TNDF4RHhjSHN2RlNaWTlpUzlsWjBrcE1IUldIY2lnTXBHQk9TbGduX2RBLWhxY2FCZWNoa0NLRzFXdU5EdjM5ek9UWnMtZk5rUjFyeWk2QzhZcHNwc0xTUHg?oc=5",
+      "published": "2027-01-02T06:00+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-f06914baef",
+      "source": "뉴스",
+      "title": "맥북 네오 2세대, 2027년 2~3월 A19 프로·램 12GB 탑재설…외관은 색상만 손질",
+      "shop": "위키트리",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PTkl6TFFsRHlFN0NYbnpYOU1temlBLXRCYTV6cXdJX1AtNVpTMjd4TnVKZ0M1a185a0h2Y0VYQWZobXBWX3JOYmtoMFV4ZWM0MlBaZVNB?oc=5",
+      "published": "2027-01-02T05:26+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
+      "id": "gn-374facc855",
+      "source": "뉴스",
+      "title": "이마트, 설 맞아 웰니스 PL ‘자연주의’ 강화",
+      "shop": "글로벌뉴스통신GNA",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVDZGUmsxUWpqM1RTakJkTDRKME5MNW8xY0Y4N2NROEpfYW41aTJMZWE4WVk4TnR4bTA3R2dXbzZKQk5ZSEtRd1FnVHdqT2RlaU9jR0swSHRwc2RjR1hYZkNUSlJudW10aXg4eTVYcW5VM3Jr?oc=5",
+      "published": "2027-01-02T03:58+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
     {
       "id": "gn-8faf68d729",
       "source": "뉴스",
@@ -259,6 +343,18 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rcFItaEZJc3phMGs2T21TYUJXN1F1cERNRkFJcnk2emVEa2lBMDJ6REFvUzdHallQbEg3OFVrWmdZV2JCM2NSeEgxb2I3cE5sM2RnVw?oc=5",
       "published": "2027-01-01T21:08+09:00",
       "collected": "2027-01-02T02:47+09:00"
+    },
+    {
+      "id": "gn-3c27b6f1aa",
+      "source": "뉴스",
+      "title": "[뉴스워커_이마트] 하림펫푸드와 유기동물 사료 2.6톤 기부…보호소 봉사도",
+      "shop": "뉴스워커",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiS3pfbHVVWWFxRjhkaWxfRXhJdy0zYURWekM0LUFUNXhYUFZ5MG9hWTRfR1JnQzI4d2NzXzJzaVVENEVZb1pBanNvZzFZWHh5eFdKNmsxSzRQYXpTemRQUXJSNmswbm83V2dhSTNfR1nSAXRBVV95cUxNMkRYNUpQemI2R2Jxd3FWVGVsOFpQX3d4V2o1Q1doeEdzVkRuck9vTTliOUZNSHBmeERfN1gzem1sSTJ2RHNYX21BREJyVVhkRDkybFBqb2RpUUZYdWpxb09Lb0tTVmF2N3p5M0dPZzc5eHFveQ?oc=5",
+      "published": "2027-01-01T18:45+09:00",
+      "collected": "2027-01-02T07:56+09:00"
     },
     {
       "id": "gn-bc1d48307a",
@@ -657,6 +753,18 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
+      "id": "gn-5947655c30",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 하림펫푸드와 유기동물 4년째 후원",
+      "shop": "아시아에이",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrVmNnM3V4VE4xN19BY0gwbFUwaE9EajZLT1BpM0pOSFNjUFNIQmhnRjZ5djNoc3N4RjdvZDd6YjhLZDlSSXVxSTRnY3hoWVUxdC1NQWIxblBSNktpazVmWGpmRzhYZm1jalHSAW5BVV95cUxNMUVYV0o4ZzYzdkxZdFJVTzFnZG9Hc0MxaUJlUTdpZ3drN2dTREJxNU9VVzZydDdTTG9XUVl0TUZGUE1KTDlOLTRQTDBuVFRTaEFheXV0UWdZbVBVSHJDUnRlOVNRVmlDVHNYdnJmZw?oc=5",
+      "published": "2027-01-01T09:08+09:00",
+      "collected": "2027-01-02T07:56+09:00"
+    },
+    {
       "id": "gn-4c8ae77cc1",
       "source": "뉴스",
       "title": "“이런 것까지 아끼나“…아파트 ’비상 콘센트’에 노트북 충전을",
@@ -763,6 +871,18 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14dUVUM0ZHM0dyLXZMb2Fmd3RhZlVoODdnYWQzcWJFLXpSNjhhdl9uRUQ4Yk9Ma1RVQVJoaW1YWG1Pei1URThfcXM0aTJ3bE5YNGlyWFdGdXFoaTZva0hKd2dfaVFOWTJOV2FEcTZn?oc=5",
       "published": "2027-01-01T06:00+09:00",
       "collected": "2027-01-01T10:52+09:00"
+    },
+    {
+      "id": "gn-3fb44e0aa8",
+      "source": "뉴스",
+      "title": "이마트·하림펫푸드, 용인 ‘코리안독스’에 4년째 사료 기부·봉사",
+      "shop": "팝콘뉴스",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93OWwtV19JNHB0OG02UnFjSkFtb3RwNnI5SjRWLWJreWdILVUtaWJKS21uRFJrRVdOY1dUaWl6NWlEXzl2eEl0Wk5zVEZVLWE2VDExSVQtZUluSHJDSHFvZ3R2TVNnYzRiU2dlZmZn0gFyQVVfeXFMTjN5bGVzYzl1TnpJZDRNSmlHZW80Rl9rVWxOWjBDeWFBcFNSZEZhSjd4RUxKbVdZcmxfbjFUR2R1Sm5FV2YzVTNHaUsxelFwWlpXMTd0TTBaU1NTS1BuZ0dtNjdWQnpEbE1aRF9mMlRWblZB?oc=5",
+      "published": "2027-01-01T06:00+09:00",
+      "collected": "2027-01-02T07:56+09:00"
     },
     {
       "id": "gn-d56234c5a8",
@@ -1026,78 +1146,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lNm9QZklnUHNMZ196eDAwUzBVX2c1SGRrOHdMX3ZhMk8tczIwS195UmozUnFSSXFFRUU4MV9ZU1FpLXozaDZEWjFPOFdoaE1NeUhrZlJ1WQ?oc=5",
       "published": "2026-12-31T21:25+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-5c6181ef1f",
-      "source": "뉴스",
-      "title": "이마트, 설 맞아 웰니스 '자연주의' 선물세트 라인업 강화",
-      "shop": "마일드경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LeTV0Q2Z6M2lPajFTY3pVR1lwUVR1aExyZVBiSy1NMXQ3MzI3WmFQdkozS0Zxcmx4eUJaNmQwVmpCQ3RrTWpPNHg3N1dscWZpRXpzY1EwMkpWTHlfQlp6cDhtZTJKVWt6TVBr?oc=5",
-      "published": "2026-12-31T20:44+09:00",
-      "collected": "2027-01-01T18:39+09:00"
-    },
-    {
-      "id": "gn-fbe7258342",
-      "source": "뉴스",
-      "title": "“건강을 선물하는 시대” 이마트 자연주의, 설 선물 선택지 넓힌다",
-      "shop": "신세계그룹 뉴스룸",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1NoeEo3M3NScWNjeXU2clBoUzFuQ1ZIeTRuNmVNcVdNeVdzUmtfalNNUS1LTWZXcWZrRkxlTjRWU2tFaHlocXYzRUV5eUNVOTdVZGxXbFZiWmZzWEJBUm9jbU05UVBvWVBsUlc5UUUyY0tsVEJTdTJ1LTFFelczaDY0M0c4VGFObktsUF9TUHdWQmh6VUZveXM2UjBobldt?oc=5",
-      "published": "2026-12-31T19:35+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-f841d4d293",
-      "source": "뉴스",
-      "title": "설·추석 매출 최대 45% 껑충...이마트 자연주의, 웰니스 선물세트 선택지 넓힌다",
-      "shop": "테크M",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jTFJ4U2dIV0x6TEFGSTdUdC1CWjBIend1WE5BYmJ0QjdGT3VSMjIzZ1gyLVhtQWZmTlRlMXFPUzZQUTVoVmQwci1tYXItd0FVMUJwaEt4TThKOFJXS1h5S1h3Y2JVZ9IBakFVX3lxTE45SDExVkM5TlY0U2w4VmpmVFY0SkFwZzlvUGlscjhLU1BUbnZzSjh3SE1hbGpJTzBwdUNwRGNyWTJKbXU0ODBrN0hvc3ZDWVFDMXNad0ZJS3o4VGZnTU93YWZ4c05NNDhUaXc?oc=5",
-      "published": "2026-12-31T19:32+09:00",
-      "collected": "2027-01-01T10:52+09:00"
-    },
-    {
-      "id": "gn-bce0bd796e",
-      "source": "뉴스",
-      "title": "“방어회·한우 등심 등 신선 먹거리부터 겨울철 인기 간식까지 최대 50% 할인” 이마트, 한층 진화한 2027년 첫 ‘고래잇 페스타’ 포문",
-      "shop": "신세계그룹 뉴스룸",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFkRmd1aE5iWkoybzdVZEJKVklGazlEWEJoRThPWFRsMUMyMm9EUWlrNXBNZ3pWelIyLWJMakgxR25IWWJHN1kyaU5hX25TMmlIWHUybnVRM3NkUEdMN1hRZDM3ckxibnJOYkxOVXBhSmF5X2ItX3RjdEFvaHZMa2RGcTNXMGxyUkJ5T3Y2ZXRfLTRvQTIw?oc=5",
-      "published": "2026-12-31T19:32+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-0f96a61d01",
-      "source": "뉴스",
-      "title": "딱 4일만 '반값' 파격 할인…이마트서 못 챙기면 손해보는 '할인 상품'",
-      "shop": "위키트리",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMTBYQ0s0QnN6bmdoSXNEZC1SMGxsUGV2eFJVMXRuYVdIekdUbkpocElMcGZRc2dPa0JsQnZSU0dNUHBFSjZ1MEFfalFlMUJnVy1tOEhR?oc=5",
-      "published": "2026-12-31T18:18+09:00",
-      "collected": "2026-12-31T23:24+09:00"
-    },
-    {
-      "id": "gn-a2d44514c1",
-      "source": "뉴스",
-      "title": "[연말결산 / 10대 그룹⑩] 정용진·정유경의 신세계, 백화점 웃고 스타벅스 울었다",
-      "shop": "자본시장뉴스",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZ2cwcDZzTjEzVjNSR0RJY05jRUhJWEROTEF3QVRWdFN1b0ItSTVDLVdHQlpxaFJWdUdTdE1nOGZLZFMyOTQzOW9KT3RuTndKLU92NmVJUEljalJUNmRrcWpGdW1oYVJ0?oc=5",
-      "published": "2026-12-31T18:00+09:00",
       "collected": "2026-12-31T23:24+09:00"
     },
     {
@@ -1413,18 +1461,6 @@
       "collected": "2026-12-31T15:05+09:00"
     },
     {
-      "id": "gn-0616168485",
-      "source": "뉴스",
-      "title": "노트북 절전모드 해제 후 와이파이가 끊긴다면? 기가요의 연결 점검 가이드",
-      "shop": "뉴스N연합",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kRThJOEJENEJfY1lFYWtHZVJjNjBaSUdOUnJJTEMxV1c3ZnJWWWhKOFFRZ2lLTDE2ZFpYcEVNek00YzE0ZnNNX2xB?oc=5",
-      "published": "2026-12-31T10:22+09:00",
-      "collected": "2027-01-01T06:01+09:00"
-    },
-    {
       "id": "pp-5610e3aa3f",
       "source": "뽐뿌",
       "title": "[톡딜]하빗 클립 버즈 오픈형 블루투스 이어폰 TW980 (28,900원/무료)",
@@ -1446,42 +1482,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759799",
       "published": "2026-12-31T08:23+09:00",
-      "collected": "2026-12-31T09:00+09:00"
-    },
-    {
-      "id": "gn-fbebf9268f",
-      "source": "뉴스",
-      "title": "LG전자, 950g 노트북 그램 프로 CES 공개 예정…AI로 회의 요약",
-      "shop": "AI 매터스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uQW8tZ1Qzdy1kMVlCX1F5VTh4X0pyckdvY2J0VmpONElXODVHTXNfMmw5OGpHOEZBS2JBVXZQLU4weEFOTkRnZmJCT3ZfMHgyb04tag?oc=5",
-      "published": "2026-12-31T08:08+09:00",
-      "collected": "2026-12-31T09:00+09:00"
-    },
-    {
-      "id": "gn-dda4966da5",
-      "source": "뉴스",
-      "title": "“바닥에 바로 닿지 않게”…배낭 속 ‘떠 있는’ 노트북 주머니",
-      "shop": "비건뉴스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50blFXdDJpVm9ITjRDYll3WDRGVFFVa0hYa3NSOV94bUFSc0pOX3c3WGcyM3VFM29JLUt2UVc5QkJkdWV2dEVuQXppdFh2bm5TdnNNY3BsSGpwV1VLZ216LWlKZmFpUQ?oc=5",
-      "published": "2026-12-31T07:42+09:00",
-      "collected": "2026-12-31T09:00+09:00"
-    },
-    {
-      "id": "gn-fd47197a66",
-      "source": "뉴스",
-      "title": "Frore AirJet Mini G3 공개, 1세대보다 성능 2배 이상",
-      "shop": "디지털포커스",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qc1VYeTlISFVCZmd0TTdFOXVyekVoOWU2MnZ3VVB5bENLVTJfNU04TDdwQ0JOUm1CSTBlc3pVZUJTSnhZSmhLcU0wdTRSS29tSWtRaFZ1Z2x0NnhlUW04UF9UbXZmeWFhNXVYa0JpTWY?oc=5",
-      "published": "2026-12-31T07:29+09:00",
       "collected": "2026-12-31T09:00+09:00"
     },
     {
