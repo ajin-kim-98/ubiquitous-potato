@@ -1,13 +1,42 @@
 {
-  "updated": "2027-01-02T07:56+09:00",
+  "updated": "2027-01-02T12:23+09:00",
   "note": "",
   "queries": [
     "다이슨",
     "노트북",
     "이마트"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-7af00ccc84",
+      "source": "뉴스",
+      "title": "시장에는 1천만 VND 미만의 노트북이 부족합니다.",
+      "shop": "Vietnam.vn",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxNXlQdkZpQ2hKd2YxMWF6OGlDc0xlbGszd1prXzlHT1d5RTVWbGxqXzljSEhlR1RLWkNucXBSZldUQ0U3TzZ5RTFLdVZ4bjZ6bG54MnZsZUYySUJMdjNEMGo1ZW42Y3FNZmppOFROd3JBeDQ0UUY4WWl6aG0?oc=5",
+      "published": "2027-01-02T10:52+09:00",
+      "collected": "2027-01-02T12:23+09:00"
+    },
+    {
+      "id": "gn-40eaa90ce5",
+      "source": "뉴스",
+      "title": "애플 맥북프로 A1707 중고 15.4인치 스펙 및 구매 가이드",
+      "shop": "재경일보",
+      "price": "",
+      "category": "노트북",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9feVQ0ckd2OW9SWkRHeXA0TUZxZW14MFFTVEpRQXl0RXZiNTZKc216S0lxLWlPb1pmdHl0ZUwxWGYzVXctWHhWeHdOMA?oc=5",
+      "published": "2027-01-02T10:41+09:00",
+      "collected": "2027-01-02T12:23+09:00"
+    },
     {
       "id": "gn-feaef24c44",
       "source": "뉴스",
@@ -357,16 +386,16 @@
       "collected": "2027-01-02T07:56+09:00"
     },
     {
-      "id": "gn-bc1d48307a",
+      "id": "gn-2160cfc353",
       "source": "뉴스",
       "title": "이마트 몰리스, 유기동물 위한 나눔 잇는다",
       "shop": "이뉴스투데이",
       "price": "",
       "category": "이마트",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qdnIyQnp4OWVhNWFtbXpoNFI3R0dPSW52N2xNRmMtUE5rWUgtbEpyUHM3RnFhVVRZTTdjMDR3dFFLV3kydnJITmN2ZWxqc0pfazBTWUM4Ull6bnQyUE9zeElnTjl5Z1NiWnoyVDVWQzF0Z9IBdEFVX3lxTFBQU2hqeGpOUGV2TW0wZG9pQllYN19iZWdiS1JYXzdSSVprYVVwdkZURFNzaUhUVElYVk04SWY5Q2lsN3FlY2p1bWg1WEM5TWZBY3V5OFk1a3FCeWx2TG5UbFRtdkNlSmNSbVdncmVfYWtSZTdl?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10WHlfTHZDQ3hEaWp3QXdXem5QT2NicGVOS1NQRXFpUzRwWG5RNFFDT016cGttQ2w0dVJsMnpjUm95aGNRMWhnd21vSUZfRGJiQXprN2M1cnNvUW14S0xWY3NpZi0zQ1FvTXZQSnA1ZFTSAXRBVV95cUxQUFNoanhqTlBldk1tMGRvaUJZWDdfYmVnYktSWF83Uklaa2FVcHZGVERTc2lIVFRJWFZNOElmOUNpbDdxZWNqdW1oNVhDOU1mQWN1eThZNWtxQnlsdkxuVGxUbXZDZUpjUm1XZ3JlX2FrUmU3ZQ?oc=5",
       "published": "2027-01-01T18:20+09:00",
-      "collected": "2027-01-01T18:39+09:00"
+      "collected": "2027-01-02T12:23+09:00"
     },
     {
       "id": "gn-c190bb4c66",
@@ -813,18 +842,6 @@
       "collected": "2027-01-01T10:52+09:00"
     },
     {
-      "id": "gn-684a73605f",
-      "source": "뉴스",
-      "title": "이마트 몰리스, 하림펫푸드와 유기동물 지원…사료 2.6톤 기부",
-      "shop": "스마트경제",
-      "price": "",
-      "category": "이마트",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zeU1mel9ScnBZaVFzX0lIMEdRc1c0czBGUFgtT1Zvcnk2WnZJeXVDbWZBQzFZWVBzZmRiSUFQalFQUWFwdlBvbzRUM3RJUW5ZOXFWTGlIU0FIN2MxZVE5YkJGNHlaLWhUU0MxdXJCMA?oc=5",
-      "published": "2027-01-01T08:00+09:00",
-      "collected": "2027-01-01T10:52+09:00"
-    },
-    {
       "id": "gn-ff1060a0ff",
       "source": "뉴스",
       "title": "'반값 한우'부터 떡국까지…새해 장바구니 할인전",
@@ -833,6 +850,18 @@
       "category": "이마트",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBacm1BOWlNMTNma2ItUjN0dlBSNkhMUUh0ZFdWRFlMUk1Sb1VES016OUhHbm1HZTd6UDZxR0JRZUNrU3AwR1psZjFUWlAxYXZqSk9rUVRTdGdaenJ6WkowblhaWHVpYTdkTTRyQVh4YkM?oc=5",
+      "published": "2027-01-01T08:00+09:00",
+      "collected": "2027-01-01T10:52+09:00"
+    },
+    {
+      "id": "gn-684a73605f",
+      "source": "뉴스",
+      "title": "이마트 몰리스, 하림펫푸드와 유기동물 지원…사료 2.6톤 기부",
+      "shop": "스마트경제",
+      "price": "",
+      "category": "이마트",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zeU1mel9ScnBZaVFzX0lIMEdRc1c0czBGUFgtT1Zvcnk2WnZJeXVDbWZBQzFZWVBzZmRiSUFQalFQUWFwdlBvbzRUM3RJUW5ZOXFWTGlIU0FIN2MxZVE5YkJGNHlaLWhUU0MxdXJCMA?oc=5",
       "published": "2027-01-01T08:00+09:00",
       "collected": "2027-01-01T10:52+09:00"
     },
@@ -1434,30 +1463,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759823",
       "published": "2026-12-31T11:58+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-c707b453d2",
-      "source": "뉴스",
-      "title": "AMD 22코어 메두사 포인트 CES 2027서 공개? 노트북 제조사 티저 공개",
-      "shop": "보드나라",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzd0EyQ2RHNjdhOW5WSmVETmRXdm0xNUlvZ2Y5bXZYUFZNNTU2XzJTTXNENGVzY0FkSlJ6MkkxdDJ0QW9XX3ctWE13a2ExRlFhNFA5cXdYOWdGZFNMUzJsWm0xNA?oc=5",
-      "published": "2026-12-31T10:50+09:00",
-      "collected": "2026-12-31T15:05+09:00"
-    },
-    {
-      "id": "gn-f8967af1fa",
-      "source": "뉴스",
-      "title": "ASUS 노트북 239개 모델 터치패드 드라이버 보안 취약점 발견",
-      "shop": "보드나라",
-      "price": "",
-      "category": "노트북",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWnh4Vi0xVmtwS0hjeTJRUkpUX2M2TEdablJYTkt0LWhXcnAwRVBGaHVtai1iXzZjWVd5cW1vbnVfTkpJaDVLMXBDbDBubzJXZXlBOUJWZGpjVzlDaWdCTDh1OA?oc=5",
-      "published": "2026-12-31T10:23+09:00",
       "collected": "2026-12-31T15:05+09:00"
     },
     {
